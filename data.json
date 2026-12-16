@@ -302,11 +302,11 @@
       "author": "@AllenReder",
       "kind": "frontend",
       "desc": "A raised thumb glides to the active thread, provider and model. Reasoning effort becomes a segmented slider with colored signal bars, popups, menus and panels turn to liquid glass, usage limits move into a hover card, and the dark palette turns to graphite.",
-      "repo": "https://github.com/AllenReder/t3code-custom-frontend",
+      "repo": "https://github.com/AllenReder/t3code-liquid-glass-frontend",
       "links": [
         [
           "Source",
-          "https://github.com/AllenReder/t3code-custom-frontend"
+          "https://github.com/AllenReder/t3code-liquid-glass-frontend"
         ],
         [
           "T3 Swap listing",
