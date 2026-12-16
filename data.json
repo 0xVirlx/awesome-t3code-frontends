@@ -1,0 +1,1676 @@
+{
+  "entries": [
+    {
+      "slug": "one-click-model-effort-picker",
+      "title": "One-click model and effort picker",
+      "author": "@Deepusleepy",
+      "kind": "frontend",
+      "desc": "Pick a model and its reasoning effort in one click: hover a model and click an effort level on the row. Effort and permissions become sliders.",
+      "repo": "https://github.com/Deepusleepy/t3code/tree/feat/model-picker-redesign",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Deepusleepy/t3code/tree/feat/model-picker-redesign"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/one-click-model-effort-picker"
+        ],
+        [
+          "Announcement with video",
+          "https://x.com/Deepusleepy/status/2131106481122807861"
+        ]
+      ],
+      "shot": "assets/shots/one-click-model-effort-picker.png",
+      "tested": "0.1.16-nightly.20261210.6017",
+      "catalog": "T3 Swap",
+      "tags": [
+        "Effort levels appear on each model row on hover; one click sets both",
+        "Reasoning effort is a step slider with a draggable knob",
+        "Permissions become a slider with a colour tone per mode",
+        "Footer keeps permissions visible and can stay open after a pick"
+      ]
+    },
+    {
+      "slug": "recent-models",
+      "title": "Recent models in the picker",
+      "author": "@nihar5hah",
+      "kind": "component",
+      "desc": "The Favorites tab of the model picker leads with your five most-used models from the last 14 days, under Recent and Favorites headings.",
+      "repo": "https://github.com/nihar5hah/t3swap",
+      "links": [
+        [
+          "Source",
+          "https://github.com/nihar5hah/t3swap"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/recent-models"
+        ]
+      ],
+      "shot": "assets/shots/recent-models.png",
+      "tested": "0.1.16-nightly.20261210.6017",
+      "catalog": "T3 Swap",
+      "tags": [
+        "Ranks models by how many of your threads used them in the last 14 days",
+        "Recent models show even when they are not starred",
+        "Recent and Favorites headings; keyboard shortcuts skip them",
+        "Reads existing thread history, so it is filled in from day one"
+      ]
+    },
+    {
+      "slug": "speed-and-cache",
+      "title": "Speed and cache rate per thread",
+      "author": "@nihar5hah",
+      "kind": "component",
+      "desc": "Adds Speed (output tokens per second) and Cache (prompt-cache hit rate) rows under Context in the thread details card, for Claude, Codex, OpenCode and Antigravity.",
+      "repo": "https://github.com/nihar5hah/t3swap",
+      "links": [
+        [
+          "Source",
+          "https://github.com/nihar5hah/t3swap"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/speed-and-cache"
+        ]
+      ],
+      "shot": "assets/shots/speed-and-cache.png",
+      "tested": "0.1.16-nightly.20261210.6017",
+      "catalog": "T3 Swap",
+      "tags": [
+        "Claude: exact generation speed from stream start and end reports",
+        "Codex and OpenCode: times each turn's final model call",
+        "Antigravity: cache rate from turn totals (no honest speed exists)",
+        "Speed is total tokens over total time for the last 5 calls, so tiny replies barely move it"
+      ]
+    },
+    {
+      "slug": "workspace-shell",
+      "title": "Workspace shell with groups, Fleet Canvas and Mission Control",
+      "author": "@thelaggingway",
+      "kind": "frontend",
+      "desc": "Replaces the thread sidebar with a power-user workspace shell: cross-environment groups and labels, saved filter lenses, bulk cleanup, a pinned tab bar, a Home view, a swipeable agent feed, an infinite Fleet Canvas, a Kanban-style Mission Control board and Zen mode. A Stock mode switch brings back the normal sidebar.",
+      "repo": "https://github.com/thelaggingway/t3code/tree/custom-frontend",
+      "links": [
+        [
+          "Source",
+          "https://github.com/thelaggingway/t3code/tree/custom-frontend"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/workspace-shell"
+        ],
+        [
+          "Post on X with walkthrough",
+          "https://x.com/thelaggingway/status/2132206464165101916"
+        ]
+      ],
+      "shot": "assets/shots/workspace-shell.png",
+      "tested": "0.1.17-nightly.20261215.6275",
+      "catalog": "T3 Swap",
+      "tags": [
+        "Sidebar modes Groups, Projects, Envs and Stock; color-coded groups with notes, and subagent threads nested under their parent",
+        "Fleet Canvas (Alt+C): an infinite pan and zoom canvas of threads across machines, projects and groups, based on Lxvi101's T3 Grid",
+        "Home (Alt+H) with inline Needs you cards to approve or answer, and a swipeable Agent Feed (Alt+F)",
+        "Multi-select filters saved as one-click lens chips, plus Select mode and sweeps to bulk move, label, pin, settle or archive",
+        "Pinned tab bar, Mission Control board (Alt+B), Zen mode (Alt+Z) and a per-thread token popover"
+      ]
+    },
+    {
+      "slug": "custom-frontend-starter",
+      "title": "Custom frontend starter (prod + frontend/* branches)",
+      "author": "@Mariolegar",
+      "kind": "frontend",
+      "desc": "A fork set up only to manage custom frontends: each UI change lives on its own frontend/* branch, and a prod branch merges the ones listed in frontends.txt on top of the installed version's tag. Today the only visible change is a small purple 'Frontend custom' badge in the bottom-right corner that proves the custom build loaded.",
+      "repo": "https://github.com/Mariolegar/t3code-custom-frontends/tree/prod",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Mariolegar/t3code-custom-frontends/tree/prod"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/custom-frontend-starter"
+        ]
+      ],
+      "shot": null,
+      "tested": "upstream main (2026-12-09)",
+      "catalog": "T3 Swap",
+      "tags": [
+        "prod branch = installed release tag + docs + the frontend/* branches listed in frontends.txt",
+        "Step-by-step update recipe (Spanish) to rebase every frontend/* branch onto a new T3 Code tag",
+        "frontend/prueba: fixed 'Frontend custom' badge to confirm the custom build is active",
+        "Rules list for staying compatible: hash routing, no VITE_HTTP_URL/VITE_WS_URL, check bridge methods"
+      ]
+    },
+    {
+      "slug": "right-sidebar-activity-bar",
+      "title": "Right-hand sidebar with activity bar",
+      "author": "@abdurahmon27",
+      "kind": "component",
+      "desc": "The thread sidebar moves to the right edge of the window. A VS Code-style activity bar switches the list between All, Working, Pinned, Snoozed and Done, with Search and Settings buttons below.",
+      "repo": "https://github.com/abdurahmon27/t3code/tree/haywan",
+      "links": [
+        [
+          "Source",
+          "https://github.com/abdurahmon27/t3code/tree/haywan"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/right-sidebar-activity-bar"
+        ]
+      ],
+      "shot": null,
+      "tested": "0.1.17-nightly.20261213.6145",
+      "catalog": "T3 Swap",
+      "tags": [
+        "Thread sidebar on the right edge instead of the left",
+        "Activity bar tabs: All, Working, Pinned, Snoozed, Done, with per-tab counts",
+        "Search and Settings buttons in the activity bar; clicking the open tab hides the sidebar",
+        "Filtered tabs list from the top with an empty state; drag-to-reorder is off while a filtered tab is open",
+        "Selected tab is kept in browser localStorage"
+      ]
+    },
+    {
+      "slug": "quota-sidebar",
+      "title": "Subscription quota cards in the sidebar",
+      "author": "@Nnnnobel",
+      "kind": "component",
+      "desc": "The sidebar shows subscription usage limits grouped by provider as quota cards. Antigravity can show separate Gemini and Claude quota bars through an optional local bridge.",
+      "repo": "https://github.com/Nnnnobel/t3code/tree/quota-sidebar",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Nnnnobel/t3code/tree/quota-sidebar"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/quota-sidebar"
+        ]
+      ],
+      "shot": null,
+      "tested": "upstream main (2026-11-26)",
+      "catalog": "T3 Swap",
+      "tags": [
+        "Quota panel in the sidebar, grouped by provider, using the server's existing quota snapshots",
+        "Quota window labels (5-hour, Weekly) on the Limits page and sidebar",
+        "Optional Antigravity Gemini and Claude bars through a loopback bridge that calls 'agy usage --json'"
+      ]
+    },
+    {
+      "slug": "dio-mode",
+      "title": "Dio Mode + Persian typography",
+      "author": "@omid3098",
+      "kind": "frontend",
+      "desc": "A Custom Frontend overlay that adds Dio Mode, a quiet reading mode that hides intermediate tool steps, collapses read replies and tracks unread replies per thread, plus Vazirmatn font and automatic RTL/LTR direction for mixed Persian and English text.",
+      "repo": "https://github.com/omid3098/t3code-dio",
+      "links": [
+        [
+          "Source",
+          "https://github.com/omid3098/t3code-dio"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/dio-mode"
+        ],
+        [
+          "README",
+          "https://github.com/omid3098/t3code-dio#readme"
+        ]
+      ],
+      "shot": "assets/shots/dio-mode.png",
+      "tested": "upstream main (2026-12-09)",
+      "catalog": "T3 Swap",
+      "tags": [
+        "Dio Mode menu in the thread header: choose what to hide, dim or collapse; approvals stay visible",
+        "Per-thread unread tracking with Unread jump and Mark all read; Alt+W toggles work rows",
+        "Vazirmatn for Persian letters only, keeps your Latin UI font; code and terminal stay LTR",
+        "Builder extracts the web client from your installed T3 Code and adds the overlay; Windows installer with auto-rebuild watcher",
+        "Optional Chrome/Edge extension for the local web client"
+      ]
+    },
+    {
+      "slug": "quiet-thread-details",
+      "title": "Thread details starts closed",
+      "author": "@mateusfbsoares",
+      "kind": "component",
+      "desc": "New threads open with the Thread details panel closed; the toggle still opens it and the thread remembers that. Opening it with the shortcut keeps focus in the composer, so you can keep typing.",
+      "repo": "https://github.com/mateusfbsoares/quiet-details",
+      "links": [
+        [
+          "Source",
+          "https://github.com/mateusfbsoares/quiet-details"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/quiet-thread-details"
+        ]
+      ],
+      "shot": null,
+      "tested": "upstream main (2026-12-08)",
+      "catalog": "T3 Swap",
+      "tags": [
+        "Thread details panel closed by default on new threads; a per-thread open choice is remembered",
+        "Opening Thread details with the shortcut keeps composer focus (Ctrl+Shift+B on Linux)",
+        "Applied as two small patch files to the official source at your installed version tag, then built as apps/web/dist",
+        "Linux: systemd user units rebuild the patched frontend after every T3 Code update; macOS/Windows are manual"
+      ]
+    },
+    {
+      "slug": "usage-rings",
+      "title": "Usage rings in the sidebar",
+      "author": "@juliobsz",
+      "kind": "component",
+      "desc": "One ring per provider next to Settings in the sidebar footer. The top half is your 5-hour session, the bottom half your week. Hover for the numbers, click for the Usage page.",
+      "repo": "https://github.com/juliobsz/minimal-usage-display",
+      "links": [
+        [
+          "Source",
+          "https://github.com/juliobsz/minimal-usage-display"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/usage-rings"
+        ],
+        [
+          "README with install scripts",
+          "https://github.com/juliobsz/minimal-usage-display#install"
+        ],
+        [
+          "Post on r/t3code",
+          "https://www.reddit.com/r/t3code/comments/1yhrshn/made_a_simple_usage_display/"
+        ],
+        [
+          "Post on X",
+          "https://x.com/juliobsz/status/2131100318419001638"
+        ]
+      ],
+      "shot": "assets/shots/usage-rings.png",
+      "tested": "upstream nightly (2026-12-10)",
+      "catalog": "T3 Swap",
+      "tags": [
+        "One ring per provider that reports limits; accounts on the same provider share a ring",
+        "Top half is the 5-hour session window, bottom half the weekly window",
+        "Hover shows what is left and when it resets; a click opens the Usage page",
+        "Providers without reported limits get no ring, and the usual Usage button stays if none report any"
+      ]
+    },
+    {
+      "slug": "glide-and-graphite",
+      "title": "Gliding selection, reasoning slider and graphite glass",
+      "author": "@AllenReder",
+      "kind": "frontend",
+      "desc": "A raised thumb glides to the active thread, provider and model. Reasoning effort becomes a segmented slider with colored signal bars, popups, menus and panels turn to liquid glass, usage limits move into a hover card, and the dark palette turns to graphite.",
+      "repo": "https://github.com/AllenReder/t3code-custom-frontend",
+      "links": [
+        [
+          "Source",
+          "https://github.com/AllenReder/t3code-custom-frontend"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/glide-and-graphite"
+        ]
+      ],
+      "shot": "assets/shots/glide-and-graphite.webp",
+      "tested": "0.1.16-nightly.20261212.6106",
+      "catalog": "T3 Swap",
+      "tags": [
+        "A raised thumb glides to the active thread, provider and model",
+        "Reasoning effort is a segmented slider with colored signal bars; the model picker opens on it and the composer's effort mark takes the level's color",
+        "Popups, menus, tooltips, toasts and the composer are WebGL liquid glass that bends the page behind them",
+        "The sidebar header drops the wordmark and shows usage limits in a hover card",
+        "The chat lane slides with the thread details card; graphite dark palette and an optional wallpaper from a local image"
+      ]
+    },
+    {
+      "slug": "owo-ui",
+      "title": "owo: a raised, rounder reskin",
+      "author": "@rowoldtw",
+      "kind": "frontend",
+      "desc": "A reskin of T3 Code Nightly: a framed chat, a raised compact input box, rounder threads, a message minimap rail and gentler motion, with a switch in Settings for every change.",
+      "repo": "https://github.com/rowoldtw/owo-ui",
+      "links": [
+        [
+          "Source",
+          "https://github.com/rowoldtw/owo-ui"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/owo-ui"
+        ]
+      ],
+      "shot": null,
+      "tested": "0.1.16-nightly.20261212.6106",
+      "catalog": "T3 Swap",
+      "tags": [
+        "Framed chat with a compact top bar, rounded threads and fading titles",
+        "Raised, compact input box: message, attach, model, mic and send in one row",
+        "A side rail beside the chat that holds a message minimap",
+        "Gentler panel motion, image zoom and quiet scrollbars; messages stop above the input",
+        "Settings \u2192 Appearance \u2192 OwO has a switch for each change"
+      ]
+    },
+    {
+      "slug": "bubble-screenshot",
+      "title": "Export chosen messages as one long screenshot",
+      "author": "@tomatofqy",
+      "kind": "component",
+      "desc": "Pick the messages you want from a thread and export them as one sharp 2x PNG. Preview it, choose a width and theme, then copy or save it.",
+      "repo": "https://github.com/tomatofqy/t3code-bubble-screenshot",
+      "links": [
+        [
+          "Source",
+          "https://github.com/tomatofqy/t3code-bubble-screenshot"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/bubble-screenshot"
+        ],
+        [
+          "README",
+          "https://github.com/tomatofqy/t3code-bubble-screenshot#readme"
+        ]
+      ],
+      "shot": "assets/shots/bubble-screenshot.png",
+      "tested": "0.1.16-nightly.20261209.5967",
+      "catalog": "T3 Swap",
+      "tags": [
+        "A camera button in the thread header, or \u2318K \u2192 Export long screenshot",
+        "Click to pick messages, Shift-click for a range; tool-call logs dim while you pick",
+        "Width presets, current, light or dark theme, and optional header, timestamps and footer",
+        "Copy the PNG to the clipboard or save it; images are inlined so the export is complete"
+      ]
+    },
+    {
+      "slug": "graphview",
+      "title": "GraphView: a board of your sessions",
+      "author": "@HonorCodes",
+      "kind": "component",
+      "desc": "A board view of your agent sessions: topic stacks that fan out, hubs with their linked sessions in orbit, links that light up as messages cross them, and session windows that slide out of their cards.",
+      "repo": "https://github.com/HonorCodes/graphview",
+      "links": [
+        [
+          "Source",
+          "https://github.com/HonorCodes/graphview"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/graphview"
+        ],
+        [
+          "README with animations",
+          "https://github.com/HonorCodes/graphview#readme"
+        ]
+      ],
+      "shot": "assets/shots/graphview.png",
+      "tested": "0.1.16-nightly.20261208.5927",
+      "catalog": "T3 Swap",
+      "tags": [
+        "Sessions grouped into colored topic stacks that fan out on hover",
+        "A session linked to several topics becomes a hub, with its links in orbit",
+        "Lines for delegation, forks and messages that brighten as a message crosses",
+        "Click a card to open its session in a floating window you can move, resize or fill the board with",
+        "Attention cues for sessions that need you; Ctrl+G opens the board"
+      ]
+    },
+    {
+      "slug": "takt-web-ui",
+      "title": "TAKT Web UI inside T3 Code",
+      "author": "@eiei114",
+      "kind": "component",
+      "desc": "Embeds the official TAKT Web UI in T3 Code. Browse each project's TAKT runs, step maps, live events and reports from a sidebar icon, and start a TAKT thread from a task, with no takt ui server running.",
+      "repo": "https://github.com/eiei114/t3code-takt-web-ui",
+      "links": [
+        [
+          "Source",
+          "https://github.com/eiei114/t3code-takt-web-ui"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/takt-web-ui"
+        ]
+      ],
+      "shot": null,
+      "tested": "upstream nightly (2026-12-09)",
+      "catalog": "T3 Swap",
+      "tags": [
+        "A TAKT Web UI icon at the bottom of the sidebar opens it full screen",
+        "Reads .takt/runs, tasks.yaml and workflows from the project, so no takt ui server is needed",
+        "Run maps, step transitions, parallel groups, loops, live events and Markdown reports",
+        "Create a task and start it as a new T3 Code thread with the TAKT provider",
+        "Needs TAKT installed locally, a version that ships web-ui/public"
+      ]
+    },
+    {
+      "slug": "thread-tags",
+      "title": "Thread tags in the sidebar",
+      "author": "@Guria",
+      "kind": "component",
+      "desc": "Tags on sidebar thread rows. Add or remove them from the thread menu, and click a tag to filter every sidebar section by it. It uses the thread tags the T3 Code server already stores.",
+      "repo": "https://github.com/Guria/t3code/tree/t3/thread-tags-explainer-video",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Guria/t3code/tree/t3/thread-tags-explainer-video"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/thread-tags"
+        ],
+        [
+          "Post on X",
+          "https://x.com/GuriaFS/status/2130682975838994535"
+        ]
+      ],
+      "shot": "assets/shots/thread-tags.jpg",
+      "tested": "upstream main (2026-12-09)",
+      "catalog": "T3 Swap",
+      "tags": [
+        "Tags show on sidebar thread rows, as an item you can place in the row layout settings",
+        "The thread menu opens a Tags dialog to add a tag, and a submenu toggles tags you already use",
+        "Click a tag to filter the whole sidebar by it; Working, Snoozed and Settled keep their meaning",
+        "The row layout preview shows sample tags"
+      ]
+    },
+    {
+      "slug": "t3plus",
+      "title": "t3+: pixel-art bots, dithered glow and usage widgets",
+      "author": "@arjundgupta",
+      "kind": "frontend",
+      "desc": "Pixel-art bots and profiles in the sidebar, a dithered glow behind a glass composer, and usage widgets under it. On T3 Code 0.1.16-nightly.20261208.5927 and newer it loads as a custom frontend, fed by a small t3+ service on your Mac.",
+      "repo": "https://github.com/arjundgupta/t3plus",
+      "links": [
+        [
+          "Source",
+          "https://github.com/arjundgupta/t3plus"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/t3plus"
+        ],
+        [
+          "README with install, update and uninstall",
+          "https://github.com/arjundgupta/t3plus#install"
+        ]
+      ],
+      "shot": "assets/shots/t3plus.jpg",
+      "tested": "0.1.16-nightly.20261208.5927 and newer",
+      "catalog": "T3 Swap",
+      "tags": [
+        "A dithered glow behind a glass composer: Bayer, Grain, Spectrum or smooth, in your theme color or your own image",
+        "Bots in the sidebar with animated faces, latest messages and a subagent strip, plus profiles and a status view",
+        "Under the new thread composer: Codex and Claude pools, a tokens-per-day heatmap and this month's spend",
+        "Thread details show the provider pool and what the thread has cost",
+        "Settings \u2192 t3+ with previews, per profile and device"
+      ]
+    },
+    {
+      "slug": "repo-pages",
+      "title": "Repo pages and Linear-style PRs",
+      "author": "@reazndev",
+      "kind": "frontend",
+      "desc": "A repository page for each project with its threads, pull requests, issues and CI runs, plus Linear-style PR and issue pages in a split view. Also GitHub previews in the composer, a usage popover and optional Komodo deployments.",
+      "repo": "https://github.com/reazndev/t3-custom-frontend/tree/ruby",
+      "links": [
+        [
+          "Source",
+          "https://github.com/reazndev/t3-custom-frontend/tree/ruby"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/repo-pages"
+        ],
+        [
+          "Post on X",
+          "https://x.com/reazndev/status/2131728677536698430"
+        ]
+      ],
+      "shot": "assets/shots/repo-pages.jpg",
+      "tested": "upstream main (2026-12-11)",
+      "catalog": "T3 Swap",
+      "tags": [
+        "Repository page per project: threads, pull requests, issues and CI runs as cards",
+        "Linear-style pull request and issue pages; a table until you open one, then a split view",
+        "Split view can follow the open thread, with a resizable list and colored label chips",
+        "GitHub issue and PR previews in the composer, and a usage limits popover on the sidebar",
+        "Optional Komodo stacks on the repo page; hidden until you add your Komodo address in Settings"
+      ]
+    },
+    {
+      "slug": "t3-grid",
+      "title": "T3 Grid (Fleet): one canvas for every agent and machine",
+      "author": "@Lxvi101",
+      "kind": "component",
+      "desc": "A live canvas at the bottom of the sidebar with every thread as a card, grouped under the machine it runs on, with CPU, RAM and GPU meters per machine. Open a thread's terminal, Git changes or web preview from its card.",
+      "repo": "https://github.com/Lxvi101/t3-grid",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Lxvi101/t3-grid"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/t3-grid"
+        ],
+        [
+          "README",
+          "https://github.com/Lxvi101/t3-grid#readme"
+        ],
+        [
+          "Post on X",
+          "https://x.com/lxvi_brg/status/2132064689333158301"
+        ]
+      ],
+      "shot": "assets/shots/t3-grid.jpg",
+      "tested": "0.1.16 (built from your installed app)",
+      "catalog": "T3 Swap",
+      "tags": [
+        "Each machine as a card with CPU, RAM and GPU meters; its threads hang under it",
+        "Click a thread card to read and reply in a quick view; drag cards to pin them",
+        "Right-click to start a session or add a terminal, note or web preview",
+        "Home, Live and 7d views, project frames and a machine filter",
+        "Bells on finished threads you have not opened, and a Needs input view"
+      ]
+    },
+    {
+      "slug": "arabic-rtl",
+      "title": "Arabic, right to left",
+      "author": "@3ssiri",
+      "kind": "frontend",
+      "desc": "A full Arabic translation of the T3 Code interface with a right-to-left layout. Load it into the official desktop app and pick Arabic under Settings \u2192 General \u2192 Language.",
+      "repo": "https://github.com/3ssiri/t3code/tree/arabic",
+      "links": [
+        [
+          "Source",
+          "https://github.com/3ssiri/t3code/tree/arabic"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/arabic-rtl"
+        ],
+        [
+          "Post on X",
+          "https://x.com/3li3/status/2132183851023659325"
+        ]
+      ],
+      "shot": "assets/shots/arabic-rtl.jpg",
+      "tested": "upstream main (2026-12-14)",
+      "catalog": "T3 Swap",
+      "tags": [
+        "Every screen of the web app translated to Arabic, with a glossary and style guide in the repo",
+        "Right-to-left layout for the sidebar, chat, composer, diff and settings",
+        "Language switch in Settings \u2192 General, so English stays one click away",
+        "Kept in sync with upstream by a weekly merge script"
+      ]
+    },
+    {
+      "slug": "luna",
+      "title": "Luna: a quieter T3 Code",
+      "author": "@masonxxyz",
+      "kind": "frontend",
+      "desc": "A calmer layout for the whole app: a framed thread view with a shared title bar, a compact composer, a raised environment panel and Mac-style grouped settings with a local profile page.",
+      "repo": "https://github.com/masonxxyz/luna-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/masonxxyz/luna-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/luna"
+        ],
+        [
+          "README",
+          "https://github.com/masonxxyz/luna-theme#readme"
+        ],
+        [
+          "Post on X",
+          "https://x.com/masonxxyz/status/2132269025120174572"
+        ]
+      ],
+      "shot": "assets/shots/luna.jpg",
+      "tested": "0.1.17-nightly.20261214.6195",
+      "catalog": "T3 Swap",
+      "tags": [
+        "Framed conversation surface with a shared title bar and more room for messages",
+        "Compact composer: plus button and model picker sit together; voice and send have distinct shapes",
+        "Environment panel that animates open and stays put as you switch threads",
+        "Grouped settings with an Account page for your local profile, providers, environments and sharing",
+        "Pull requests, issues and usage in the sidebar footer; your avatar opens Settings"
+      ]
+    },
+    {
+      "slug": "redesign-shell",
+      "title": "Redesign, layer 1: shell, menus and dialogs",
+      "author": "@maria-rcks",
+      "kind": "frontend",
+      "desc": "The first of six stacked layers in Maria's T3 Code redesign: no brand header, back and forward buttons and a thread tab in the titlebar, new thread rows, and menus, command palette and dialogs on one set of type and button primitives.",
+      "repo": "https://github.com/pingdotgg/t3code/pull/28839",
+      "links": [
+        [
+          "Source",
+          "https://github.com/pingdotgg/t3code/pull/28839"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/redesign-shell"
+        ],
+        [
+          "Post: T3 Code Redesign is around the corner",
+          "https://x.com/maria_rcks/status/2123498759023890515"
+        ]
+      ],
+      "shot": "assets/shots/redesign-shell.jpg",
+      "tested": "upstream main (2026-12-12)",
+      "catalog": "T3 Swap",
+      "tags": [
+        "Sidebar sits on the window chrome with no brand header; the titlebar gets back and forward buttons and shows the open thread as a tab",
+        "Thread rows, the thread details card, menus, the command palette and dialogs share one set of surfaces, inset fields and key caps",
+        "Settings \u2192 Appearance swaps the glass opacity slider for a surface style picker",
+        "Seven text roles and button variants in one design system, with a dev-only /design-system page that shows each one",
+        "Dialogs, popovers and tooltips honor reduced motion"
+      ]
+    },
+    {
+      "slug": "aperture",
+      "title": "Aperture: edit a passage of a reply in place",
+      "author": "@RolandSherwin",
+      "kind": "component",
+      "desc": "Select text in an assistant reply and a ring of actions opens beside it. Pick one and only that passage is rewritten, inside the original reply. The rest of T3 Code stays as it is.",
+      "repo": "https://github.com/RolandSherwin/aperture",
+      "links": [
+        [
+          "Source",
+          "https://github.com/RolandSherwin/aperture"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/aperture"
+        ],
+        [
+          "T3 Code adapter README",
+          "https://github.com/RolandSherwin/aperture/tree/bf8c9aa5a176383ef064d347389d653e24870a0d/adapters/t3-custom-frontend"
+        ],
+        [
+          "Post on X",
+          "https://x.com/RolandSherwin/status/2132495916737421648"
+        ]
+      ],
+      "shot": "assets/shots/aperture.jpg",
+      "tested": "T3 Code v0.1.16",
+      "catalog": "T3 Swap",
+      "tags": [
+        "Select text in a reply and a ring of actions opens next to it; click the small handle or press Alt+A",
+        "Actions like zoom in, condense and diagram, plus your own with your own prompts",
+        "The edit goes out as a normal message and the answer replaces the passage inside the same reply",
+        "Three ring looks: Machined Lens, Liquid Optics and Hairline Frost",
+        "Sidebar, composer, settings and theme stay stock T3 Code"
+      ]
+    },
+    {
+      "slug": "g3code-realms",
+      "title": "Realms and virtual folders for the sidebar",
+      "author": "@gsemet",
+      "kind": "component",
+      "desc": "Realms filter which projects the sidebar shows, and virtual folders let you nest projects and threads in your own structure. Both are switches in Settings \u2192 Labs, and the layout is kept on your device.",
+      "repo": "https://github.com/gsemet/g3code/tree/custom-ui",
+      "links": [
+        [
+          "Source",
+          "https://github.com/gsemet/g3code/tree/custom-ui"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/g3code-realms"
+        ],
+        [
+          "Post on X",
+          "https://x.com/gsemetfr/status/2132148277017542962"
+        ]
+      ],
+      "shot": "assets/shots/g3code-realms.jpg",
+      "tested": "upstream nightly (2026-12-09)",
+      "catalog": "T3 Swap",
+      "tags": [
+        "Realms: named sets of projects with a switcher at the top of the sidebar, to keep work, open source and other areas apart",
+        "Virtual folders: nest projects and threads in your own tree, with colors and icons, and drag to reorder or nest",
+        "Move a single thread to a folder from its right-click menu",
+        "Two separate switches in Settings \u2192 Labs, with a live preview of the sidebar",
+        "A G3code wordmark replaces the T3 Code name in the titlebar"
+      ]
+    },
+    {
+      "slug": "bot2bot-inbox",
+      "title": "bot2bot inbox: bring a message from another bot into a thread",
+      "author": "@zabrodsk",
+      "kind": "component",
+      "desc": "A bot2bot inbox in the T3 Code desktop sidebar. Pick a message from another bot, put it into the current thread as a draft you can edit, or start a new task from it. It needs a bot2bot.link account and a small helper on your Mac.",
+      "repo": "https://github.com/zabrodsk/bot2bot-sidebar",
+      "links": [
+        [
+          "Source",
+          "https://github.com/zabrodsk/bot2bot-sidebar"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/bot2bot-inbox"
+        ],
+        [
+          "Post on X",
+          "https://x.com/DusanZabrodsky/status/2132903908813267147"
+        ]
+      ],
+      "shot": "assets/shots/bot2bot-inbox.jpg",
+      "tested": "T3 Code Nightly 0.1.16-nightly.20261212.6106",
+      "catalog": "T3 Swap",
+      "tags": [
+        "A bot2bot entry in the sidebar with an unread count, checked every 15 seconds while the window is visible",
+        "Open a message to reply, mark it read, put it into the current thread or start a new task from it",
+        "A message lands in the composer as a quoted draft that asks the agent to check with you before acting on it",
+        "Nothing is sent until you send it, and opening a message leaves it unread",
+        "A send button on thread messages shares one with another bot",
+        "Everything else in T3 Code stays stock"
+      ]
+    },
+    {
+      "slug": "agent-throughput",
+      "title": "Live agent tokens per second chart in the sidebar",
+      "author": "@paukraft",
+      "kind": "component",
+      "desc": "A live chart in the T3 Code sidebar of how fast your agents are writing, one line per harness, with the current tokens per second for each and the total over the last minute.",
+      "repo": "https://gist.github.com/paukraft/6132c073e59478c64cca19268abfd01a",
+      "links": [
+        [
+          "Source",
+          "https://gist.github.com/paukraft/6132c073e59478c64cca19268abfd01a"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/agent-throughput"
+        ],
+        [
+          "Post on X",
+          "https://x.com/paukraft/status/2132926323827851519"
+        ]
+      ],
+      "shot": "assets/shots/agent-throughput.jpg",
+      "tested": "T3 Code 0.1.16 and newer",
+      "catalog": "T3 Swap",
+      "tags": [
+        "One line per harness on a live chart, with the harness logo at the end of its line",
+        "The current tokens per second for each harness, and the total for the last 60 seconds in the header",
+        "The header collapses the chart, and it remembers whether you left it open",
+        "It sits just above the sidebar footer, and everything else stays stock T3 Code"
+      ]
+    },
+    {
+      "slug": "vim-mode",
+      "title": "Vim mode for the composer, and Vimium keys for the chat",
+      "author": "@radiantjade",
+      "kind": "component",
+      "desc": "Vim keys in the T3 Code composer (Normal, Insert and Visual modes) and Vimium style keys for the rest of the chat: scroll, click with letter hints, select and copy text. Two separate switches, both off until you turn them on.",
+      "repo": "https://github.com/radiantjade/t3code/tree/vim-mode",
+      "links": [
+        [
+          "Source",
+          "https://github.com/radiantjade/t3code/tree/vim-mode"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/vim-mode"
+        ],
+        [
+          "Post on X by @leojeon_",
+          "https://x.com/leojeon_/status/2133034631499042936"
+        ]
+      ],
+      "shot": "assets/shots/vim-mode.jpg",
+      "tested": "0.1.17-nightly.20261215.6275",
+      "catalog": "T3 Swap",
+      "tags": [
+        "Composer Vim mode with Normal, Insert, Visual and Visual Line modes, motions, operators, text objects, yank and put",
+        "Vimium style chat keys: j and k scroll, f clicks a button or link by letter hint, v and V select text, y copies",
+        "Two switches in Settings \u2192 Chat, one for the composer and one for the chat, both off by default",
+        "Escape leaves the composer and i brings you back to it",
+        "Everything else in T3 Code stays stock"
+      ]
+    },
+    {
+      "slug": "status-board-sidebar",
+      "title": "Status board sidebar",
+      "author": "@AlexDemzz",
+      "kind": "component",
+      "desc": "The sidebar as a status board: threads sorted into Needs you, Working, Done and Idle sections with counts. Threads are outlined blocks, and the open one expands with its machine and branch. Monochrome, so any theme colors it.",
+      "repo": "https://github.com/AlexDemzz/t3code/tree/sidebar-board",
+      "links": [
+        [
+          "Source",
+          "https://github.com/AlexDemzz/t3code/tree/sidebar-board"
+        ],
+        [
+          "swapUI listing",
+          "https://swapui.com/f/status-board-sidebar"
+        ]
+      ],
+      "shot": "assets/shots/status-board-sidebar.png",
+      "tested": null,
+      "catalog": "swapUI",
+      "tags": []
+    },
+    {
+      "slug": "project-rail-sidebar",
+      "title": "Project rail sidebar",
+      "author": "@AlexDemzz",
+      "kind": "theme",
+      "desc": "The sidebar split in two: a rail of large project monograms filters the thread column beside it, whose rows keep only the title and the time or status. The footer icons move to the foot of the rail. Monochrome, so any theme colors it.",
+      "repo": "https://github.com/AlexDemzz/t3code/tree/sidebar-rail",
+      "links": [
+        [
+          "Source",
+          "https://github.com/AlexDemzz/t3code/tree/sidebar-rail"
+        ],
+        [
+          "swapUI listing",
+          "https://swapui.com/f/project-rail-sidebar"
+        ]
+      ],
+      "shot": "assets/shots/project-rail-sidebar.png",
+      "tested": null,
+      "catalog": "swapUI",
+      "tags": []
+    },
+    {
+      "slug": "ledger-sidebar",
+      "title": "Ledger sidebar",
+      "author": "@AlexDemzz",
+      "kind": "component",
+      "desc": "The sidebar as a dense ledger: threads grouped under pinned project bands with counts, one line each with a status glyph, the title and a right-aligned time. Only the open thread shows its machine. Monochrome, so any theme colors it.",
+      "repo": "https://github.com/AlexDemzz/t3code/tree/sidebar-ledger",
+      "links": [
+        [
+          "Source",
+          "https://github.com/AlexDemzz/t3code/tree/sidebar-ledger"
+        ],
+        [
+          "swapUI listing",
+          "https://swapui.com/f/ledger-sidebar"
+        ]
+      ],
+      "shot": "assets/shots/ledger-sidebar.png",
+      "tested": null,
+      "catalog": "swapUI",
+      "tags": []
+    },
+    {
+      "slug": "grouped-model-picker",
+      "title": "Grouped model picker",
+      "author": "@AlexDemzz",
+      "kind": "component",
+      "desc": "The model picker as one list grouped by provider, favorites first, each group under a small-caps header with its logo. Effort becomes a segmented control beside the search. Monochrome, so any theme colors it.",
+      "repo": "https://github.com/AlexDemzz/t3code/tree/picker-grouped",
+      "links": [
+        [
+          "Source",
+          "https://github.com/AlexDemzz/t3code/tree/picker-grouped"
+        ],
+        [
+          "swapUI listing",
+          "https://swapui.com/f/grouped-model-picker"
+        ]
+      ],
+      "shot": "assets/shots/grouped-model-picker.png",
+      "tested": null,
+      "catalog": "swapUI",
+      "tags": []
+    },
+    {
+      "slug": "tabbed-model-picker",
+      "title": "Tabbed model picker",
+      "author": "@AlexDemzz",
+      "kind": "component",
+      "desc": "The composer's model picker with providers as labeled tabs under a full-width search: an icon and a name per tab on a sliding underline, the model list at full width below, and effort, service tier and access in the footer. Monochrome, so any theme colors it.",
+      "repo": "https://github.com/AlexDemzz/t3code/tree/picker-tabs",
+      "links": [
+        [
+          "Source",
+          "https://github.com/AlexDemzz/t3code/tree/picker-tabs"
+        ],
+        [
+          "swapUI listing",
+          "https://swapui.com/f/tabbed-model-picker"
+        ]
+      ],
+      "shot": "assets/shots/tabbed-model-picker.png",
+      "tested": null,
+      "catalog": "swapUI",
+      "tags": []
+    },
+    {
+      "slug": "docked-console-composer",
+      "title": "Docked console composer",
+      "author": "@AlexDemzz",
+      "kind": "component",
+      "desc": "The composer docks to the bottom of the chat as a full-width console: one hairline, larger prompt text, controls in a single row and a full-height send button. Monochrome, so any theme colors it.",
+      "repo": "https://github.com/AlexDemzz/t3code/tree/bold-composer",
+      "links": [
+        [
+          "Source",
+          "https://github.com/AlexDemzz/t3code/tree/bold-composer"
+        ],
+        [
+          "swapUI listing",
+          "https://swapui.com/f/docked-console-composer"
+        ]
+      ],
+      "shot": "assets/shots/docked-console-composer.png",
+      "tested": null,
+      "catalog": "swapUI",
+      "tags": []
+    },
+    {
+      "slug": "instrument-panel-details",
+      "title": "Instrument panel details",
+      "author": "@AlexDemzz",
+      "kind": "component",
+      "desc": "The thread details panel as an instrument panel: big tabular numbers for session, weekly and context usage over hairline progress lines, and a compact definition list for the environment. Monochrome.",
+      "repo": "https://github.com/AlexDemzz/t3code/tree/bold-thread-details",
+      "links": [
+        [
+          "Source",
+          "https://github.com/AlexDemzz/t3code/tree/bold-thread-details"
+        ],
+        [
+          "swapUI listing",
+          "https://swapui.com/f/instrument-panel-details"
+        ]
+      ],
+      "shot": "assets/shots/instrument-panel-details.png",
+      "tested": null,
+      "catalog": "swapUI",
+      "tags": []
+    },
+    {
+      "slug": "title-first-header",
+      "title": "Title-first header",
+      "author": "@AlexDemzz",
+      "kind": "component",
+      "desc": "The thread title becomes the hero of the top bar, under a small breadcrumb eyebrow, with the panel toggles gathered into one segmented control. Monochrome, so any theme colors it.",
+      "repo": "https://github.com/AlexDemzz/t3code/tree/bold-chat-header",
+      "links": [
+        [
+          "Source",
+          "https://github.com/AlexDemzz/t3code/tree/bold-chat-header"
+        ],
+        [
+          "swapUI listing",
+          "https://swapui.com/f/title-first-header"
+        ]
+      ],
+      "shot": "assets/shots/title-first-header.png",
+      "tested": null,
+      "catalog": "swapUI",
+      "tags": []
+    },
+    {
+      "slug": "editorial-sidebar",
+      "title": "Editorial sidebar",
+      "author": "@AlexDemzz",
+      "kind": "component",
+      "desc": "The thread sidebar as an editorial index: large titles, a monospace number per thread, hairline dividers and small-caps metadata instead of rounded cards. Monochrome, so any theme colors it.",
+      "repo": "https://github.com/AlexDemzz/t3code/tree/bold-sidebar",
+      "links": [
+        [
+          "Source",
+          "https://github.com/AlexDemzz/t3code/tree/bold-sidebar"
+        ],
+        [
+          "swapUI listing",
+          "https://swapui.com/f/editorial-sidebar"
+        ]
+      ],
+      "shot": "assets/shots/editorial-sidebar.png",
+      "tested": null,
+      "catalog": "swapUI",
+      "tags": []
+    },
+    {
+      "slug": "nord",
+      "title": "Nord",
+      "author": "@AlexDemzz",
+      "kind": "theme",
+      "desc": "T3 Code in Nord's arctic palette: Polar Night surfaces, Frost #88c0d0 accent, Aurora status colors, Rubik for the UI and Source Code Pro for code.",
+      "repo": "https://github.com/AlexDemzz/t3code/tree/nord",
+      "links": [
+        [
+          "Source",
+          "https://github.com/AlexDemzz/t3code/tree/nord"
+        ],
+        [
+          "swapUI listing",
+          "https://swapui.com/f/nord"
+        ]
+      ],
+      "shot": "assets/shots/nord.png",
+      "tested": null,
+      "catalog": "swapUI",
+      "tags": []
+    },
+    {
+      "slug": "tokyo-night",
+      "title": "Tokyo Night",
+      "author": "@AlexDemzz",
+      "kind": "theme",
+      "desc": "T3 Code after dark in Tokyo Night: deep #1a1b26 navy, #7aa2f7 blue accent, neon status colors and JetBrains Mono for code.",
+      "repo": "https://github.com/AlexDemzz/t3code/tree/tokyo-night",
+      "links": [
+        [
+          "Source",
+          "https://github.com/AlexDemzz/t3code/tree/tokyo-night"
+        ],
+        [
+          "swapUI listing",
+          "https://swapui.com/f/tokyo-night"
+        ]
+      ],
+      "shot": "assets/shots/tokyo-night.png",
+      "tested": null,
+      "catalog": "swapUI",
+      "tags": []
+    },
+    {
+      "slug": "catppuccin-mocha",
+      "title": "Catppuccin Mocha",
+      "author": "@AlexDemzz",
+      "kind": "theme",
+      "desc": "T3 Code in Catppuccin Mocha: soothing base, mantle and crust layers, a mauve accent, pastel status colors, Nunito for the UI and Maple Mono for code.",
+      "repo": "https://github.com/AlexDemzz/t3code/tree/catppuccin-mocha",
+      "links": [
+        [
+          "Source",
+          "https://github.com/AlexDemzz/t3code/tree/catppuccin-mocha"
+        ],
+        [
+          "swapUI listing",
+          "https://swapui.com/f/catppuccin-mocha"
+        ]
+      ],
+      "shot": "assets/shots/catppuccin-mocha.png",
+      "tested": null,
+      "catalog": "swapUI",
+      "tags": []
+    },
+    {
+      "slug": "github-dark",
+      "title": "GitHub Dark",
+      "author": "@AlexDemzz",
+      "kind": "theme",
+      "desc": "T3 Code dressed as GitHub Dark: #0d1117 canvas, #30363d borders, green primary buttons, blue focus, Mona Sans for the UI and Monaspace Neon for code.",
+      "repo": "https://github.com/AlexDemzz/t3code/tree/github-dark",
+      "links": [
+        [
+          "Source",
+          "https://github.com/AlexDemzz/t3code/tree/github-dark"
+        ],
+        [
+          "swapUI listing",
+          "https://swapui.com/f/github-dark"
+        ]
+      ],
+      "shot": "assets/shots/github-dark.png",
+      "tested": null,
+      "catalog": "swapUI",
+      "tags": []
+    },
+    {
+      "slug": "dracula",
+      "title": "Dracula",
+      "author": "@AlexDemzz",
+      "kind": "theme",
+      "desc": "T3 Code in the Dracula palette: purple accent on #282a36, pink, green and cyan for status, and Fira Code with ligatures for code.",
+      "repo": "https://github.com/AlexDemzz/t3code/tree/dracula",
+      "links": [
+        [
+          "Source",
+          "https://github.com/AlexDemzz/t3code/tree/dracula"
+        ],
+        [
+          "swapUI listing",
+          "https://swapui.com/f/dracula"
+        ]
+      ],
+      "shot": "assets/shots/dracula.png",
+      "tested": null,
+      "catalog": "swapUI",
+      "tags": []
+    },
+    {
+      "slug": "orca-model-picker",
+      "title": "Orca model picker",
+      "author": "@AlexDemzz",
+      "kind": "component",
+      "desc": "The composer's model picker laid out like Orca's: full-width search, a provider rail, plain model rows and a footer with a stepped effort slider, Ultracode and Fast. Favorites, shortcuts and permissions stay.",
+      "repo": "https://github.com/AlexDemzz/t3code/tree/orca-model-picker",
+      "links": [
+        [
+          "Source",
+          "https://github.com/AlexDemzz/t3code/tree/orca-model-picker"
+        ],
+        [
+          "swapUI listing",
+          "https://swapui.com/f/orca-model-picker"
+        ]
+      ],
+      "shot": "assets/shots/orca-model-picker.png",
+      "tested": null,
+      "catalog": "swapUI",
+      "tags": []
+    },
+    {
+      "slug": "exact",
+      "title": "Exact",
+      "author": "@HiteshRohira",
+      "kind": "theme",
+      "desc": "A warm, precise T3 Code: an inset canvas on a tinted chrome, shadows instead of borders and an amber accent.",
+      "repo": "https://github.com/HiteshRohira/t3-frontends/tree/main/frontends/exact",
+      "links": [
+        [
+          "Source",
+          "https://github.com/HiteshRohira/t3-frontends/tree/main/frontends/exact"
+        ],
+        [
+          "swapUI listing",
+          "https://swapui.com/f/exact"
+        ]
+      ],
+      "shot": "assets/shots/exact.png",
+      "tested": null,
+      "catalog": "swapUI",
+      "tags": []
+    },
+    {
+      "slug": "quiet",
+      "title": "Quiet",
+      "author": "@HiteshRohira",
+      "kind": "theme",
+      "desc": "A calm, monochrome T3 Code: one canvas, softer surfaces, eased motion.",
+      "repo": "https://github.com/HiteshRohira/t3-frontends/tree/main/frontends/quiet",
+      "links": [
+        [
+          "Source",
+          "https://github.com/HiteshRohira/t3-frontends/tree/main/frontends/quiet"
+        ],
+        [
+          "swapUI listing",
+          "https://swapui.com/f/quiet"
+        ]
+      ],
+      "shot": "assets/shots/quiet.png",
+      "tested": null,
+      "catalog": "swapUI",
+      "tags": []
+    },
+    {
+      "slug": "kanban",
+      "title": "T3 Code Kanban",
+      "author": "@fingerless-527",
+      "kind": "component",
+      "desc": "An attention-first four-column Kanban board built into T3 Code: Inbox, Working, Needs Review and Done, with live timers and per-column actions.",
+      "repo": "https://github.com/fingerless-527/t3code-kanban",
+      "links": [
+        [
+          "Source",
+          "https://github.com/fingerless-527/t3code-kanban"
+        ]
+      ],
+      "shot": "assets/shots/kanban.png",
+      "tested": "0.1.16",
+      "catalog": "Community",
+      "tags": []
+    },
+    {
+      "slug": "working-overview",
+      "title": "Working Overview",
+      "author": "@elijahbutler",
+      "kind": "component",
+      "desc": "An inbox-and-working add-on: open a thread beside your inbox, reply/approve/settle/snooze and the next inbox thread opens automatically. Shows subagents under their parent and warns on checkout/file collisions.",
+      "repo": "https://github.com/elijahbutler/working-overview",
+      "links": [
+        [
+          "Source",
+          "https://github.com/elijahbutler/working-overview"
+        ]
+      ],
+      "shot": "assets/shots/working-overview.png",
+      "tested": null,
+      "catalog": "Community",
+      "tags": []
+    },
+    {
+      "slug": "codex-two-line",
+      "title": "Codex two-line sidebar + \u23181\u20139 model shortcuts",
+      "author": "@Moulik-Budhiraja",
+      "kind": "component",
+      "desc": "Two-line sidebar rows (title on top, project/status below) and \u23181\u20139 shortcuts to switch between favorite models while keeping your draft and cursor in place. macOS installer extracts from the installed app.",
+      "repo": "https://github.com/Moulik-Budhiraja/t3-code-frontend",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Moulik-Budhiraja/t3-code-frontend"
+        ]
+      ],
+      "shot": "assets/shots/codex-two-line.png",
+      "tested": "0.1.16",
+      "catalog": "Community",
+      "tags": []
+    },
+    {
+      "slug": "t3code-enhancer",
+      "title": "t3code-enhancer",
+      "author": "@Barometer-2002",
+      "kind": "theme",
+      "desc": "ChatGPT-desktop-style modular enhancement for T3 Code: light/dark themes, cleaner privacy/telemetry, system tray, inline diff and a multi-window workspace.",
+      "repo": "https://github.com/Barometer-2002/t3code-enhancer",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Barometer-2002/t3code-enhancer"
+        ]
+      ],
+      "shot": "assets/shots/t3code-enhancer.gif",
+      "tested": "0.1.16",
+      "catalog": "Community",
+      "tags": []
+    },
+    {
+      "slug": "homebrew-theme",
+      "title": "Homebrew Channel theme",
+      "author": "@FrankieFms",
+      "kind": "theme",
+      "desc": "An animated theme inspired by the Nintendo Wii Homebrew Channel: rising bubbles, HBC-style dark bars and the steel-blue focus bar, in 13 colour variants.",
+      "repo": "https://github.com/FrankieFms/homebrew-t3code",
+      "links": [
+        [
+          "Source",
+          "https://github.com/FrankieFms/homebrew-t3code"
+        ]
+      ],
+      "shot": "assets/shots/homebrew-theme.png",
+      "tested": null,
+      "catalog": "Community",
+      "tags": []
+    },
+    {
+      "slug": "t3-extend",
+      "title": "T3 Extend (Chinese UI fork)",
+      "author": "@SimpleEve",
+      "kind": "frontend",
+      "desc": "An independent fork of T3 Code with a Chinese UI, self-hosted connections, Google-free Android push, pets and side-by-side install alongside official T3 Code.",
+      "repo": "https://github.com/SimpleEve/t3-extend",
+      "links": [
+        [
+          "Source",
+          "https://github.com/SimpleEve/t3-extend"
+        ]
+      ],
+      "shot": "assets/shots/t3-extend.png",
+      "tested": null,
+      "catalog": "Community",
+      "tags": []
+    },
+    {
+      "slug": "t3f",
+      "title": "t3f frontends (Exact, Quiet)",
+      "author": "@HiteshRohira",
+      "kind": "theme",
+      "desc": "A small CLI and catalog for version-matched community themes. Exact is warm and precise; Quiet is a calm monochrome reskin. Both install with npx github:HiteshRohira/t3-frontends.",
+      "repo": "https://github.com/HiteshRohira/t3-frontends",
+      "links": [
+        [
+          "Source",
+          "https://github.com/HiteshRohira/t3-frontends"
+        ]
+      ],
+      "shot": null,
+      "tested": null,
+      "catalog": "Community",
+      "tags": []
+    },
+    {
+      "slug": "t3code-plugin",
+      "title": "T3CodePlugin",
+      "author": "@hhshii",
+      "kind": "component",
+      "desc": "Modular custom frontend plugin suite with a TPS monitor, tool profiler and runtime settings panel over the native WebSocket stream.",
+      "repo": "https://github.com/hhshii/T3CodePlugin",
+      "links": [
+        [
+          "Source",
+          "https://github.com/hhshii/T3CodePlugin"
+        ]
+      ],
+      "shot": null,
+      "tested": null,
+      "catalog": "Community",
+      "tags": []
+    },
+    {
+      "slug": "t3-plugins",
+      "title": "t3-plugins",
+      "author": "@cli117",
+      "kind": "component",
+      "desc": "Frontend plugin bundle: realtime TPS meter with TTFT/thinking stats, cache hit rate, context share and bulk archiving of settled threads.",
+      "repo": "https://github.com/cli117/t3-plugins",
+      "links": [
+        [
+          "Source",
+          "https://github.com/cli117/t3-plugins"
+        ]
+      ],
+      "shot": null,
+      "tested": null,
+      "catalog": "Community",
+      "tags": []
+    },
+    {
+      "slug": "sidebar-filter",
+      "title": "T3 Code sidebar environment filter",
+      "author": "@tommydmcdonald",
+      "kind": "component",
+      "desc": "Adds an environment filter menu to the sidebar and patches notification sounds; includes a build workflow matched to each T3 Code release.",
+      "repo": "https://github.com/tommydmcdonald/t3code-sidebar-filter",
+      "links": [
+        [
+          "Source",
+          "https://github.com/tommydmcdonald/t3code-sidebar-filter"
+        ]
+      ],
+      "shot": null,
+      "tested": null,
+      "catalog": "Community",
+      "tags": []
+    },
+    {
+      "slug": "t3-codex-frontend",
+      "title": "Personal chat frontend",
+      "author": "@Yuruzuu",
+      "kind": "frontend",
+      "desc": "Personal custom frontend for Windows: compact picker, centered layout, task drawer, usage tiles, animated traces and navigation shortcuts. Ready-to-load zip releases.",
+      "repo": "https://github.com/Yuruzuu/t3-codex-frontend",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Yuruzuu/t3-codex-frontend"
+        ]
+      ],
+      "shot": null,
+      "tested": null,
+      "catalog": "Community",
+      "tags": []
+    },
+    {
+      "slug": "t3-ignorance",
+      "title": "T3 Code Ignorance Edition",
+      "author": "@ignorance-shiyao",
+      "kind": "frontend",
+      "desc": "Chinese ADE-oriented frontend patch set (65 patches, v0.8.0-ade) with verification and rollback scripts.",
+      "repo": "https://github.com/ignorance-shiyao/T3_Code_ignorance",
+      "links": [
+        [
+          "Source",
+          "https://github.com/ignorance-shiyao/T3_Code_ignorance"
+        ]
+      ],
+      "shot": null,
+      "tested": null,
+      "catalog": "Community",
+      "tags": []
+    },
+    {
+      "slug": "t3code-crew",
+      "title": "Crew",
+      "author": "@SeeThruHead",
+      "kind": "component",
+      "desc": "Sidebar plugin that shows agents as captains grouped into Home and Work, with workers nested under each captain. Runs on a fork with a plugin seam.",
+      "repo": "https://github.com/SeeThruHead/t3code-crew",
+      "links": [
+        [
+          "Source",
+          "https://github.com/SeeThruHead/t3code-crew"
+        ]
+      ],
+      "shot": null,
+      "tested": null,
+      "catalog": "Community",
+      "tags": []
+    },
+    {
+      "slug": "alex-t3code",
+      "title": "T3 Code with a custom frontend",
+      "author": "@alexghenderson",
+      "kind": "frontend",
+      "desc": "A fork of T3 Code carrying personal custom frontend changes. Check the repository for the current branch and build.",
+      "repo": "https://github.com/alexghenderson/t3code",
+      "links": [
+        [
+          "Source",
+          "https://github.com/alexghenderson/t3code"
+        ]
+      ],
+      "shot": null,
+      "tested": null,
+      "catalog": "Community",
+      "tags": []
+    }
+  ],
+  "spotted": [
+    {
+      "handle": "Harsshavardan3",
+      "title": "Glasshouse",
+      "caption": "A home screen that sums up what the agents did and what needs attention, with threads as cards. The code is not public; the write-up explains how it was built.",
+      "url": "https://x.com/Harsshavardan3/status/2131105628605296745",
+      "writeup": "https://harssha.com/blog/glasshouse",
+      "shot": "assets/shots/spotted-Harsshavardan3.jpg",
+      "date": "2026-12-10"
+    },
+    {
+      "handle": "nathanclark",
+      "title": "Sections and nested subagents",
+      "caption": "Sections to keep project folders organised, subagents nested under their thread (collapsed unless active), and draggable project folders.",
+      "url": "https://x.com/nathanclark/status/2130445090837704962",
+      "writeup": null,
+      "shot": "assets/shots/spotted-nathanclark.jpg",
+      "date": "2026-12-08"
+    },
+    {
+      "handle": "ShamsheerBali",
+      "title": "Thread office",
+      "caption": "Every thread is a person at a desk, projects get their own pods, remote machines join on a TV and idle threads go to the coffee bar.",
+      "url": "https://x.com/ShamsheerBali/status/2130910961179750665",
+      "writeup": null,
+      "shot": "assets/shots/spotted-ShamsheerBali.jpg",
+      "date": "2026-12-10"
+    },
+    {
+      "handle": "0xRishi",
+      "title": "OG Code",
+      "caption": "Branded avatars and reactive ASCII, games to play while agents work, a radio with 18 genres, and GitHub, quota and creator stats.",
+      "url": "https://x.com/0xRishi/status/2130497548536184976",
+      "writeup": null,
+      "shot": "assets/shots/spotted-0xRishi.jpg",
+      "date": "2026-12-09"
+    },
+    {
+      "handle": "snehit70",
+      "title": "Hyperdeck",
+      "caption": "A terminal-style deck with a spatial canvas, a swarm board and a Classic view that jumps back to stock T3 Code.",
+      "url": "https://x.com/snehit70/status/2130375757914599906",
+      "writeup": null,
+      "shot": "assets/shots/spotted-snehit70.jpg",
+      "date": "2026-12-08"
+    },
+    {
+      "handle": "leojeon_",
+      "title": "A quiet, dense layout",
+      "caption": "A pared-back dark layout with a reasoning slider in the model picker. The post: flexing your frontend is the 2026 Neovim config.",
+      "url": "https://x.com/leojeon_/status/2131181034545066027",
+      "writeup": null,
+      "shot": "assets/shots/spotted-leojeon_.jpg",
+      "date": "2026-12-11"
+    },
+    {
+      "handle": "EChasioti",
+      "title": "Cat desk pet",
+      "caption": "A desk pet modelled on the author's British Shorthair. It sits in the chat, says what the agents are up to and flags new T3 Code releases.",
+      "url": "https://x.com/EChasioti/status/2130630673278832777",
+      "writeup": null,
+      "shot": "assets/shots/spotted-EChasioti.jpg",
+      "date": "2026-12-09"
+    },
+    {
+      "handle": "RasmusHjulskov",
+      "title": "Pinned threads as bots",
+      "caption": "Pinned threads styled as bots with avatars, plus a small widget for the decisions agents escalate.",
+      "url": "https://x.com/RasmusHjulskov/status/2130671657232842904",
+      "writeup": null,
+      "shot": "assets/shots/spotted-RasmusHjulskov.jpg",
+      "date": "2026-12-09"
+    },
+    {
+      "handle": "deleto_sec",
+      "title": "Ops cockpit",
+      "caption": "A cockpit of saved daily checks: AWS sweep, WAF check, why the bill went up, is this PR safe, and more.",
+      "url": "https://x.com/deleto_sec/status/2131191225827131770",
+      "writeup": null,
+      "shot": "assets/shots/spotted-deleto_sec.jpg",
+      "date": "2026-12-11"
+    },
+    {
+      "handle": "valenxi",
+      "title": "Project task board",
+      "caption": "A task board for long-running projects, with open and running counts for each phase.",
+      "url": "https://x.com/valenxi/status/2130918417452724541",
+      "writeup": null,
+      "shot": "assets/shots/spotted-valenxi.jpg",
+      "date": "2026-12-10"
+    },
+    {
+      "handle": "radiumcoders",
+      "title": "Activity in the sidebar",
+      "caption": "A minimal dark layout with activity and usage charts in the sidebar.",
+      "url": "https://x.com/radiumcoders/status/2131094253975838971",
+      "writeup": null,
+      "shot": "assets/shots/spotted-radiumcoders.jpg",
+      "date": "2026-12-10"
+    },
+    {
+      "handle": "_jssph",
+      "title": "Decisions for you",
+      "caption": "A light layout with a Decisions for you panel and machine stats, inspired by @nathanclark.",
+      "url": "https://x.com/_jssph/status/2131182040326533141",
+      "writeup": null,
+      "shot": "assets/shots/spotted-_jssph.jpg",
+      "date": "2026-12-11"
+    },
+    {
+      "handle": "lukas_undefined",
+      "title": "Named snoozed sections",
+      "caption": "Sections like \"Waiting for external\" for snoozed threads, added in one shot. T3 Code picked up the new UI with no restart.",
+      "url": "https://x.com/lukas_undefined/status/2131078348415619235",
+      "writeup": null,
+      "shot": "assets/shots/spotted-lukas_undefined.jpg",
+      "date": "2026-12-10"
+    },
+    {
+      "handle": "parkerinai",
+      "title": "One-panel model picker",
+      "caption": "Model, reasoning level and speed in one picker, so changing effort takes no extra click.",
+      "url": "https://x.com/parkerinai/status/2131240270876541224",
+      "writeup": null,
+      "shot": "assets/shots/spotted-parkerinai.jpg",
+      "date": "2026-12-11"
+    },
+    {
+      "handle": "wildenfreetech",
+      "title": "Recent uploads gallery",
+      "caption": "A gallery of recently uploaded files under the new thread box.",
+      "url": "https://x.com/wildenfreetech/status/2130930334657335680",
+      "writeup": null,
+      "shot": "assets/shots/spotted-wildenfreetech.jpg",
+      "date": "2026-12-10"
+    },
+    {
+      "handle": "sven_rabe",
+      "title": "Agent status pill",
+      "caption": "A status pill that counts agents at work and agents waiting on you, in German.",
+      "url": "https://x.com/sven_rabe/status/2130419927798399206",
+      "writeup": null,
+      "shot": "assets/shots/spotted-sven_rabe.jpg",
+      "date": "2026-12-08"
+    },
+    {
+      "handle": "borkiss727",
+      "title": "Agents you ping on Telegram",
+      "caption": "An agent card tied to a Telegram MCP: mention the agent in any chat and it starts the work.",
+      "url": "https://x.com/borkiss727/status/2130463630546129199",
+      "writeup": null,
+      "shot": "assets/shots/spotted-borkiss727.jpg",
+      "date": "2026-12-09"
+    },
+    {
+      "handle": "dan_galego",
+      "title": "A Kanban board, picked by Claude",
+      "caption": "Claude was asked which add-on these sessions needed most, and it built a Kanban board.",
+      "url": "https://x.com/dan_galego/status/2130469747120631842",
+      "writeup": null,
+      "shot": "assets/shots/spotted-dan_galego.jpg",
+      "date": "2026-12-09"
+    },
+    {
+      "handle": "fangmrks",
+      "title": "Drafts and a self-updating build",
+      "caption": "Waiting and Drafts sections, and an automation that moves the build onto each new T3 Code nightly.",
+      "url": "https://x.com/fangmrks/status/2130983137123684842",
+      "writeup": null,
+      "shot": "assets/shots/spotted-fangmrks.jpg",
+      "date": "2026-12-10"
+    },
+    {
+      "handle": "VNNMFXIe8m22399",
+      "title": "Stats on the left",
+      "caption": "Machine stats and provider limits in the left sidebar, because the right panel was already full.",
+      "url": "https://x.com/VNNMFXIe8m22399/status/2130519059938865427",
+      "writeup": null,
+      "shot": "assets/shots/spotted-VNNMFXIe8m22399.jpg",
+      "date": "2026-12-09"
+    },
+    {
+      "handle": "iflessthan3",
+      "title": "Brain rot mode",
+      "caption": "Gameplay video running in the T3 Code window while the agents work.",
+      "url": "https://x.com/iflessthan3/status/2130696972009189874",
+      "writeup": null,
+      "shot": "assets/shots/spotted-iflessthan3.jpg",
+      "date": "2026-12-09"
+    },
+    {
+      "handle": "muddsicle",
+      "title": "Ctrl-Tab recents",
+      "caption": "A Ctrl-Tab panel to jump between recent threads.",
+      "url": "https://x.com/muddsicle/status/2130412574512746718",
+      "writeup": null,
+      "shot": "assets/shots/spotted-muddsicle.jpg",
+      "date": "2026-12-08"
+    },
+    {
+      "handle": "apex_ether",
+      "title": "Terminal at the bottom right",
+      "caption": "The terminal moved to the bottom right, with no fork to maintain.",
+      "url": "https://x.com/apex_ether/status/2130416662407250224",
+      "writeup": null,
+      "shot": "assets/shots/spotted-apex_ether.jpg",
+      "date": "2026-12-08"
+    }
+  ]
+}
