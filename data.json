@@ -349,7 +349,7 @@
         "Raised, compact input box: message, attach, model, mic and send in one row",
         "A side rail beside the chat that holds a message minimap",
         "Gentler panel motion, image zoom and quiet scrollbars; messages stop above the input",
-        "Settings \u2192 Appearance \u2192 OwO has a switch for each change"
+        "Settings → Appearance → OwO has a switch for each change"
       ]
     },
     {
@@ -377,7 +377,7 @@
       "tested": "0.1.16-nightly.20261209.5967",
       "catalog": "T3 Swap",
       "tags": [
-        "A camera button in the thread header, or \u2318K \u2192 Export long screenshot",
+        "A camera button in the thread header, or ⌘K → Export long screenshot",
         "Click to pick messages, Shift-click for a range; tool-call logs dim while you pick",
         "Width presets, current, light or dark theme, and optional header, timestamps and footer",
         "Copy the PNG to the clipboard or save it; images are inlined so the export is complete"
@@ -503,7 +503,7 @@
         "Bots in the sidebar with animated faces, latest messages and a subagent strip, plus profiles and a status view",
         "Under the new thread composer: Codex and Claude pools, a tokens-per-day heatmap and this month's spend",
         "Thread details show the provider pool and what the thread has cost",
-        "Settings \u2192 t3+ with previews, per profile and device"
+        "Settings → t3+ with previews, per profile and device"
       ]
     },
     {
@@ -579,7 +579,7 @@
       "title": "Arabic, right to left",
       "author": "@3ssiri",
       "kind": "frontend",
-      "desc": "A full Arabic translation of the T3 Code interface with a right-to-left layout. Load it into the official desktop app and pick Arabic under Settings \u2192 General \u2192 Language.",
+      "desc": "A full Arabic translation of the T3 Code interface with a right-to-left layout. Load it into the official desktop app and pick Arabic under Settings → General → Language.",
       "repo": "https://github.com/3ssiri/t3code/tree/arabic",
       "links": [
         [
@@ -601,7 +601,7 @@
       "tags": [
         "Every screen of the web app translated to Arabic, with a glossary and style guide in the repo",
         "Right-to-left layout for the sidebar, chat, composer, diff and settings",
-        "Language switch in Settings \u2192 General, so English stays one click away",
+        "Language switch in Settings → General, so English stays one click away",
         "Kept in sync with upstream by a weekly merge script"
       ]
     },
@@ -668,7 +668,7 @@
       "tags": [
         "Sidebar sits on the window chrome with no brand header; the titlebar gets back and forward buttons and shows the open thread as a tab",
         "Thread rows, the thread details card, menus, the command palette and dialogs share one set of surfaces, inset fields and key caps",
-        "Settings \u2192 Appearance swaps the glass opacity slider for a surface style picker",
+        "Settings → Appearance swaps the glass opacity slider for a surface style picker",
         "Seven text roles and button variants in one design system, with a dev-only /design-system page that shows each one",
         "Dialogs, popovers and tooltips honor reduced motion"
       ]
@@ -714,7 +714,7 @@
       "title": "Realms and virtual folders for the sidebar",
       "author": "@gsemet",
       "kind": "component",
-      "desc": "Realms filter which projects the sidebar shows, and virtual folders let you nest projects and threads in your own structure. Both are switches in Settings \u2192 Labs, and the layout is kept on your device.",
+      "desc": "Realms filter which projects the sidebar shows, and virtual folders let you nest projects and threads in your own structure. Both are switches in Settings → Labs, and the layout is kept on your device.",
       "repo": "https://github.com/gsemet/g3code/tree/custom-ui",
       "links": [
         [
@@ -737,7 +737,7 @@
         "Realms: named sets of projects with a switcher at the top of the sidebar, to keep work, open source and other areas apart",
         "Virtual folders: nest projects and threads in your own tree, with colors and icons, and drag to reorder or nest",
         "Move a single thread to a folder from its right-click menu",
-        "Two separate switches in Settings \u2192 Labs, with a live preview of the sidebar",
+        "Two separate switches in Settings → Labs, with a live preview of the sidebar",
         "A G3code wordmark replaces the T3 Code name in the titlebar"
       ]
     },
@@ -832,7 +832,7 @@
       "tags": [
         "Composer Vim mode with Normal, Insert, Visual and Visual Line modes, motions, operators, text objects, yank and put",
         "Vimium style chat keys: j and k scroll, f clicks a button or link by letter hint, v and V select text, y copies",
-        "Two switches in Settings \u2192 Chat, one for the composer and one for the chat, both off by default",
+        "Two switches in Settings → Chat, one for the composer and one for the chat, both off by default",
         "Escape leaves the composer and i brings you back to it",
         "Everything else in T3 Code stays stock"
       ]
@@ -1222,6 +1222,10 @@
         [
           "Source",
           "https://github.com/fingerless-527/t3code-kanban"
+        ],
+        [
+          "Reddit post",
+          "https://www.reddit.com/r/t3code/comments/1ymu0xc/i_built_an_unofficial_4column_attention_kanban/"
         ]
       ],
       "shot": "assets/shots/kanban.png",
@@ -1249,10 +1253,10 @@
     },
     {
       "slug": "codex-two-line",
-      "title": "Codex two-line sidebar + \u23181\u20139 model shortcuts",
+      "title": "Codex two-line sidebar + ⌘1–9 model shortcuts",
       "author": "@Moulik-Budhiraja",
       "kind": "component",
-      "desc": "Two-line sidebar rows (title on top, project/status below) and \u23181\u20139 shortcuts to switch between favorite models while keeping your draft and cursor in place. macOS installer extracts from the installed app.",
+      "desc": "Two-line sidebar rows (title on top, project/status below) and ⌘1–9 shortcuts to switch between favorite models while keeping your draft and cursor in place. macOS installer extracts from the installed app.",
       "repo": "https://github.com/Moulik-Budhiraja/t3-code-frontend",
       "links": [
         [
@@ -1462,6 +1466,188 @@
       "tested": null,
       "catalog": "Community",
       "tags": []
+    },
+    {
+      "slug": "t3-ui-dock",
+      "title": "T3-UI: a project Dock and a workspace sidebar",
+      "author": "@rayel_zz",
+      "kind": "frontend",
+      "desc": "A macOS workspace built around a project Dock: hover a project to open its conversations and live agent status, and keep chats, the file tree, code outlines and Git changes in one sidebar. Four sidebar positions and four tile looks.",
+      "repo": "https://github.com/rayelzz/T3-UI",
+      "links": [
+        [
+          "Source",
+          "https://github.com/rayelzz/T3-UI"
+        ],
+        [
+          "Post on X with video",
+          "https://x.com/rayel_zz/status/2132664358002204722"
+        ]
+      ],
+      "shot": "assets/shots/t3-ui-dock.jpg",
+      "tested": "0.1.16-nightly",
+      "catalog": "Community",
+      "tags": [
+        "Project Dock with hover zoom and per-project agent status",
+        "Chats, file tree, code outlines and Git in one sidebar",
+        "Four sidebar positions and four tile appearances",
+        "Zero core changes: loads through View > Use Custom Frontend"
+      ]
+    },
+    {
+      "slug": "composed-plugin-frontend",
+      "title": "A frontend composed from plugins",
+      "author": "@jcklpe",
+      "kind": "frontend",
+      "desc": "A T3 Code frontend assembled from independently maintained plugins: a markdown review panel, usage rings and the Fleet canvas. Ships with a proposal for sharing custom frontends as plugins rather than forks.",
+      "repo": "https://github.com/jcklpe/my-t3-custom-frontend",
+      "links": [
+        [
+          "Source",
+          "https://github.com/jcklpe/my-t3-custom-frontend"
+        ],
+        [
+          "Reddit thread",
+          "https://www.reddit.com/r/t3code/comments/1ylwiuk/proposal_for_a_design_pattern_on_sharing_custom/"
+        ]
+      ],
+      "shot": "assets/shots/composed-frontend.png",
+      "tested": "0.1.16-nightly",
+      "catalog": "Community",
+      "tags": [
+        "Each feature is a plugin with its own repository and release",
+        "Markdown review, usage rings and the Fleet canvas composed into one build",
+        "Arguing for a plugin contract instead of one fork per feature"
+      ]
+    },
+    {
+      "slug": "markdown-review",
+      "title": "Review suggestions inside the Markdown preview",
+      "author": "@jcklpe",
+      "kind": "component",
+      "desc": "Select a passage in the Markdown preview side panel and leave a comment or a suggested edit. The agent answers in the thread, and every suggestion gets Accept and Reject buttons beside the change.",
+      "repo": "https://github.com/jcklpe/collaborative-markdown-review-t3-plugin",
+      "links": [
+        [
+          "Source",
+          "https://github.com/jcklpe/collaborative-markdown-review-t3-plugin"
+        ],
+        [
+          "Reddit thread",
+          "https://www.reddit.com/r/t3code/comments/1ykv187/custom_frontends/"
+        ]
+      ],
+      "shot": "assets/shots/markdown-review.png",
+      "tested": "0.1.16-nightly",
+      "catalog": "Community",
+      "tags": [
+        "Comments and suggested edits anchored to a passage of prose",
+        "Agent replies land in the same discussion, next to the text",
+        "Accept or Reject each suggestion in place, like a review in a document editor"
+      ]
+    },
+    {
+      "slug": "grove-and-signal",
+      "title": "Grove and Signal",
+      "author": "@jcklpe",
+      "kind": "theme",
+      "desc": "Two themes that keep code dark whatever the rest of the app does: Grove in light paper tones, Signal in a dark slate, both with dark code and terminal surfaces so blocks read as insets instead of glowing panels.",
+      "repo": "https://github.com/jcklpe/my-t3-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/jcklpe/my-t3-theme"
+        ]
+      ],
+      "shot": "assets/shots/grove-signal.png",
+      "tested": "0.1.16-nightly",
+      "catalog": "Community",
+      "tags": [
+        "Grove light and Signal dark, both with dark code and terminal surfaces",
+        "Reproducible code-block examples for every variant",
+        "Ships as a JSON theme, so no frontend build is needed"
+      ]
+    },
+    {
+      "slug": "usage-card",
+      "title": "Spend and rate-limit card in the sidebar",
+      "author": "@augiefra",
+      "kind": "component",
+      "desc": "A usage card pinned at the bottom of the sidebar: today's spend with a per-provider breakdown, 5h, weekly and monthly limit bars with reset timers and an alert past 80%, a dollar or token toggle and a compact variant. macOS only, and it only displays what T3 Code already fetches.",
+      "repo": "https://github.com/augiefra/t3-usage-card",
+      "links": [
+        [
+          "Source",
+          "https://github.com/augiefra/t3-usage-card"
+        ],
+        [
+          "Reddit post",
+          "https://www.reddit.com/r/t3code/comments/1yjygde/made_a_small_sidebar_usage_ratelimit_card_for_t3/"
+        ]
+      ],
+      "shot": "assets/shots/usage-card.png",
+      "tested": "T3 Code Nightly, macOS",
+      "catalog": "Community",
+      "tags": [
+        "One new component and two lines in the sidebar, MIT licensed",
+        "5h, weekly, monthly and per-model bars with reset timers",
+        "Dollar or token mode, detailed or compact",
+        "Optional --auto-update script that rebuilds after a Nightly update"
+      ]
+    },
+    {
+      "slug": "hyprland-computer-use",
+      "title": "Computer use in one approved Hyprland window",
+      "author": "@anshpay",
+      "kind": "component",
+      "desc": "An MCP server that lets Codex and Claude in T3 Code work inside one native Wayland window you pick: the agent gets a screenshot, clicks or types, then sees a fresh one. Switching focus ends the grant. Built for Omarchy and Hyprland, and it runs beside the stock app.",
+      "repo": "https://github.com/anshpay/t3-hyprland-computer-use",
+      "links": [
+        [
+          "Source",
+          "https://github.com/anshpay/t3-hyprland-computer-use"
+        ],
+        [
+          "Post on X with demo",
+          "https://x.com/anshpay/status/2133963726680457710"
+        ]
+      ],
+      "shot": null,
+      "tested": "0.1.16, Hyprland 0.57.2",
+      "catalog": "Community",
+      "tags": [
+        "One window at a time, chosen in a local picker, nothing preselected",
+        "Grants end on focus change or from a stop script",
+        "stdio MCP server added per project under Settings > Tools",
+        "Tested with grim 1.5.0 per-window capture on Hyprland"
+      ]
+    },
+    {
+      "slug": "sumi",
+      "title": "Sumi: an ink-wash painting behind the chat",
+      "author": "@YotamMe",
+      "kind": "theme",
+      "desc": "A living ink painting behind the conversation: wind moves the mist and the pine while the agent works, your messages are written out with a brush, the send button is a vermilion seal, and replies, menus and lists sit on sheets of paper instead of glass.",
+      "repo": "https://github.com/yotam1001/t3code-sumi-classic",
+      "links": [
+        [
+          "Source",
+          "https://github.com/yotam1001/t3code-sumi-classic"
+        ],
+        [
+          "Post on X with video",
+          "https://x.com/YotamMe/status/2133542891675160921"
+        ]
+      ],
+      "shot": "assets/shots/sumi.png",
+      "tested": "Classic custom frontend (0.1.16)",
+      "catalog": "Community",
+      "tags": [
+        "Painted scene behind the chat, with drifting boats and falling plum blossoms",
+        "User turns written out with a brush as you send them",
+        "Vermilion seal as the send button; question and task trays open on paper",
+        "Reinstalls itself after every frontend update"
+      ]
     }
   ],
   "spotted": [
@@ -1671,6 +1857,24 @@
       "writeup": null,
       "shot": "assets/shots/spotted-apex_ether.jpg",
       "date": "2026-12-08"
+    },
+    {
+      "handle": "kyrax80",
+      "title": "Worktrees with their own services",
+      "caption": "A thread opens in a worktree that brings the services its project needs, with buttons to start, stop and reset them, next to a ClickUp link, a GitHub account per project and providers' usage resets.",
+      "url": "https://www.reddit.com/r/t3code/comments/1ykv187/comment/19u4img4ug5j4/",
+      "shot": "assets/shots/spotted-kyrax80.jpg",
+      "date": "2026-12-15",
+      "source": "reddit"
+    },
+    {
+      "handle": "slammede46",
+      "title": "Apple and iMessage in T3 Code",
+      "caption": "A light, iMessage-flavoured reskin: a blurred translucent sidebar, bubble-shaped turns and an Apple-clean composer. Design first, custom behaviour still to come.",
+      "url": "https://www.reddit.com/r/t3code/comments/1ykv187/comment/19ubcpnzo1q0y/",
+      "shot": "assets/shots/spotted-slammede46.jpg",
+      "date": "2026-12-19",
+      "source": "reddit"
     }
   ]
 }

@@ -13,6 +13,8 @@
 - [Luna: a quieter T3 Code](https://github.com/masonxxyz/luna-theme): by @masonxxyz. A calmer layout for the whole app: a framed thread view with a shared title bar, a compact composer, a raised environment panel and Mac-style grouped settings with a local profile page.
 - [Redesign, layer 1: shell, menus and dialogs](https://github.com/pingdotgg/t3code/pull/28839): by @maria-rcks. The first of six stacked layers in Maria's T3 Code redesign: no brand header, back and forward buttons and a thread tab in the titlebar, new thread rows, and menus, command palette and dialogs on one set of type and button primitives.
 - [T3 Extend (Chinese UI fork)](https://github.com/SimpleEve/t3-extend): by @SimpleEve. An independent fork of T3 Code with a Chinese UI, self-hosted connections, Google-free Android push, pets and side-by-side install alongside official T3 Code.
+- [T3-UI: a project Dock and a workspace sidebar](https://github.com/rayelzz/T3-UI): by @rayel_zz. A macOS workspace built around a project Dock: hover a project to open its conversations and live agent status, and keep chats, the file tree, code outlines and Git changes in one sidebar. Four sidebar positions and four tile looks.
+- [A frontend composed from plugins](https://github.com/jcklpe/my-t3-custom-frontend): by @jcklpe. A T3 Code frontend assembled from independently maintained plugins: a markdown review panel, usage rings and the Fleet canvas, with a proposal for sharing custom frontends as plugins rather than forks.
 
 ## Components and add-ons
 - [Recent models in the picker](https://github.com/nihar5hah/t3swap): by @nihar5hah. The Favorites tab of the model picker leads with your five most-used models from the last 14 days, under Recent and Favorites headings.
@@ -39,6 +41,8 @@
 - [T3 Code Kanban](https://github.com/fingerless-527/t3code-kanban): by @fingerless-527. An attention-first four-column Kanban board built into T3 Code: Inbox, Working, Needs Review and Done, with live timers and per-column actions.
 - [Working Overview](https://github.com/elijahbutler/working-overview): by @elijahbutler. An inbox-and-working add-on: open a thread beside your inbox, reply/approve/settle/snooze and the next inbox thread opens automatically. Shows subagents under their parent and warns on checkout/file collisions.
 - [Codex two-line sidebar + ⌘1–9 model shortcuts](https://github.com/Moulik-Budhiraja/t3-code-frontend): by @Moulik-Budhiraja. Two-line sidebar rows (title on top, project/status below) and ⌘1–9 shortcuts to switch between favorite models while keeping your draft and cursor in place. macOS installer extracts from the installed app.
+- [Review suggestions inside the Markdown preview](https://github.com/jcklpe/collaborative-markdown-review-t3-plugin): by @jcklpe. Select a passage in the Markdown preview side panel and leave a comment or a suggested edit; the agent answers in the thread and each suggestion gets Accept and Reject buttons.
+- [Spend and rate-limit card in the sidebar](https://github.com/augiefra/t3-usage-card): by @augiefra. A usage card pinned at the bottom of the sidebar with today's spend per provider, 5h, weekly and monthly limit bars with reset timers, dollar or token mode and a compact variant. macOS only.
 
 ## Themes
 - [Project rail sidebar](https://github.com/AlexDemzz/t3code/tree/sidebar-rail): by @AlexDemzz. The sidebar split in two: a rail of large project monograms filters the thread column beside it, whose rows keep only the title and the time or status. The footer icons move to the foot of the rail. Monochrome, so any theme colors it.
@@ -51,6 +55,8 @@
 - [Quiet](https://github.com/HiteshRohira/t3-frontends/tree/main/frontends/quiet): by @HiteshRohira. A calm, monochrome T3 Code: one canvas, softer surfaces, eased motion.
 - [t3code-enhancer](https://github.com/Barometer-2002/t3code-enhancer): by @Barometer-2002. ChatGPT-desktop-style modular enhancement for T3 Code: light/dark themes, cleaner privacy/telemetry, system tray, inline diff and a multi-window workspace.
 - [Homebrew Channel theme](https://github.com/FrankieFms/homebrew-t3code): by @FrankieFms. An animated theme inspired by the Nintendo Wii Homebrew Channel: rising bubbles, HBC-style dark bars and the steel-blue focus bar, in 13 colour variants.
+- [Grove and Signal](https://github.com/jcklpe/my-t3-theme): by @jcklpe. Two themes that keep code dark whatever the rest of the app does: Grove in light paper tones and Signal in a dark slate, both with dark code and terminal surfaces.
+- [Sumi: an ink-wash painting behind the chat](https://github.com/yotam1001/t3code-sumi-classic): by @YotamMe. A living ink painting behind the conversation: wind moves the mist and the pine while the agent works, messages are written out with a brush, the send button is a vermilion seal, and replies and menus sit on sheets of paper.
 
 ## More projects without a screenshot yet
 - [Custom frontend starter (prod + frontend/* branches)](https://github.com/Mariolegar/t3code-custom-frontends/tree/prod): by @Mariolegar. A fork set up only to manage custom frontends: each UI change lives on its own frontend/* branch, and a prod branch merges the ones listed in frontends.txt on top of the installed version's tag. Today the only visible change is a small purple 'Frontend custom' badge in the bottom-right corner that proves the custom build loaded.
@@ -67,6 +73,7 @@
 - [T3 Code Ignorance Edition](https://github.com/ignorance-shiyao/T3_Code_ignorance): by @ignorance-shiyao. Chinese ADE-oriented frontend patch set (65 patches, v0.8.0-ade) with verification and rollback scripts.
 - [Crew](https://github.com/SeeThruHead/t3code-crew): by @SeeThruHead. Sidebar plugin that shows agents as captains grouped into Home and Work, with workers nested under each captain. Runs on a fork with a plugin seam.
 - [T3 Code with a custom frontend](https://github.com/alexghenderson/t3code): by @alexghenderson. A fork of T3 Code carrying personal custom frontend changes. Check the repository for the current branch and build.
+- [Computer use in one approved Hyprland window](https://github.com/anshpay/t3-hyprland-computer-use): by @anshpay. An MCP server that lets Codex and Claude in T3 Code work inside one native Wayland window you pick, with a screenshot after every click or keystroke; switching focus ends the grant. Omarchy and Hyprland.
 
 ## Catalogs and official links
 - Official docs: https://t3.codes/docs/custom-frontends
