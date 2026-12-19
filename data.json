@@ -1648,6 +1648,33 @@
         "Vermilion seal as the send button; question and task trays open on paper",
         "Reinstalls itself after every frontend update"
       ]
+    },
+    {
+      "slug": "marginalia",
+      "title": "Marginalia",
+      "author": "@0xVirlx",
+      "kind": "theme",
+      "desc": "An editorial theme in two appearances: Matte Obsidian for dark, Editorial Paper for light. Warm neutrals instead of blue-black, hairline rules instead of shadows, square corners, one muted sage accent, and faint ruled lines behind the conversation so an empty screen still has a page.",
+      "repo": "https://github.com/0xVirlx/awesome-t3code-frontends/blob/main/themes/marginalia.json",
+      "links": [
+        [
+          "Theme JSON",
+          "https://github.com/0xVirlx/awesome-t3code-frontends/blob/main/themes/marginalia.json"
+        ],
+        [
+          "Raw file",
+          "https://raw.githubusercontent.com/0xVirlx/awesome-t3code-frontends/main/themes/marginalia.json"
+        ]
+      ],
+      "shot": "assets/shots/marginalia.jpg",
+      "tested": "0.1.16-nightly.20261208.5927",
+      "catalog": "Community",
+      "tags": [
+        "Dark and light appearances from one palette, 61 colour roles each",
+        "Hairline borders, 2px corners, no shadows on menus, popovers or the composer",
+        "Muted sage accent used only for focus, selection and links",
+        "Ruled paper lines behind the chat area, barely visible, to give empty screens structure"
+      ]
     }
   ],
   "spotted": [

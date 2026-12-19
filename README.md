@@ -8,7 +8,7 @@
   <a href="https://swapui.com"><img alt="swapUI" src="https://img.shields.io/badge/catalog-swapUI-111111?style=flat-square"></a>
 </p>
 
-**65** projects compiled · **12** full-interface frontends · **26** components · **12** themes · **15** more without a screenshot yet · **25** community designs spotted on X and Reddit.
+**66** projects compiled · **12** full-interface frontends · **26** components · **13** themes · **15** more without a screenshot yet · **25** community designs spotted on X and Reddit.
 
 > [!WARNING]
 > A custom frontend has full access to your T3 Code desktop app. It can read your
@@ -106,6 +106,7 @@ Some projects combine several entries or provide an installer/CLI. Keep a versio
 | <img src="assets/shots/homebrew-theme.png" alt="Homebrew Channel theme" width="360"> | **[Homebrew Channel theme](https://github.com/FrankieFms/homebrew-t3code)**<br>by @FrankieFms<br><sub>Community</sub><br><br>An animated theme inspired by the Nintendo Wii Homebrew Channel: rising bubbles, HBC-style dark bars and the steel-blue focus bar, in 13 colour variants.<br><br>[GitHub source](https://github.com/FrankieFms/homebrew-t3code) |
 | <img src="assets/shots/grove-signal.png" alt="Grove and Signal" width="360"> | **[Grove and Signal](https://github.com/jcklpe/my-t3-theme)**<br>by @jcklpe<br><sub>tested on `0.1.16-nightly` · Community</sub><br><br>Two themes that keep code dark whatever the rest of the app does: Grove in light paper tones, Signal in a dark slate, both with dark code and terminal surfaces so blocks read as insets instead of glowing panels.<br><br>[GitHub source](https://github.com/jcklpe/my-t3-theme) |
 | <img src="assets/shots/sumi.png" alt="Sumi: an ink-wash painting behind the chat" width="360"> | **[Sumi: an ink-wash painting behind the chat](https://github.com/yotam1001/t3code-sumi-classic)**<br>by @YotamMe<br><sub>tested on `Classic custom frontend (0.1.16)` · Community</sub><br><br>A living ink painting behind the conversation: wind moves the mist and the pine while the agent works, your messages are written out with a brush, the send button is a vermilion seal, and replies, menus and lists sit on sheets of paper instead of glass.<br><br>[GitHub source](https://github.com/yotam1001/t3code-sumi-classic) · [Post on X with video](https://x.com/YotamMe/status/2133542891675160921) |
+| <img src="assets/shots/marginalia.jpg" alt="Marginalia" width="360"> | **[Marginalia](https://github.com/0xVirlx/awesome-t3code-frontends/blob/main/themes/marginalia.json)**<br>by @0xVirlx<br><sub>tested on `0.1.16-nightly.20261208.5927` · Community</sub><br><br>An editorial theme in two appearances: Matte Obsidian for dark, Editorial Paper for light. Warm neutrals instead of blue-black, hairline rules instead of shadows, square corners, one muted sage accent, and faint ruled lines behind the conversation so an empty screen still has a page.<br><br>[Theme JSON](https://github.com/0xVirlx/awesome-t3code-frontends/blob/main/themes/marginalia.json) · [Raw file](https://raw.githubusercontent.com/0xVirlx/awesome-t3code-frontends/main/themes/marginalia.json) |
 
 ## More projects without a screenshot yet
 
@@ -167,6 +168,7 @@ These are builds people showed off on X or Reddit with no public code to install
 - **t3f** — small version-matched theme catalog (`Exact`, `Quiet`): https://github.com/HiteshRohira/t3-frontends
 - **T3 Code source (MIT):** https://github.com/pingdotgg/t3code
 - **Community theme gallery (JSON themes, separate from custom frontends):** https://github.com/SunkenInTime/t3-themes
+- **Install any theme here:** `t3 theme set path/to/theme.json`, then it shows up under Settings → Appearance.
 
 ## Credits and contributing
 
