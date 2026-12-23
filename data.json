@@ -1962,12 +1962,12 @@
       "title": "Clave",
       "author": "@0xVirlx",
       "kind": "frontend",
-      "desc": "Model and effort picker inline in the composer, context window in view, rules instead of shadows and an OLED theme.",
-      "repo": "https://github.com/0xVirlx/clave-frontend",
+      "desc": "refurnish plus a live tok/s meter beside the model picker and a violet edge around the composer. Screenshot is a mockup on refurnish demo data.",
+      "repo": "https://github.com/0xVirlx/clave",
       "links": [
         [
           "Source",
-          "https://github.com/0xVirlx/clave-frontend"
+          "https://github.com/0xVirlx/clave"
         ]
       ],
       "shot": "assets/shots/clave.jpg",
