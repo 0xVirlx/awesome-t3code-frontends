@@ -2752,6 +2752,26 @@
       ],
       "shot": "assets/shots/ember-nyx.jpg",
       "catalog": "Community"
+    },
+    {
+      "slug": "refurnish",
+      "title": "refurnish",
+      "author": "@maria-rcks",
+      "kind": "frontend",
+      "desc": "A different interface for the whole app: approvals and questions wait above the composer, sidebar rows say what each thread is waiting for, the details card shows session, week and context left, and settings open beside your threads. Installs and updates with a script; its source is not published yet.",
+      "repo": "https://github.com/maria-rcks/refurnish",
+      "links": [
+        [
+          "Source",
+          "https://github.com/maria-rcks/refurnish"
+        ],
+        [
+          "Install guide",
+          "https://github.com/maria-rcks/refurnish#install"
+        ]
+      ],
+      "shot": "assets/shots/refurnish.jpg",
+      "catalog": "Community"
     }
   ],
   "spotted": [

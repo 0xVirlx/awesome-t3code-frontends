@@ -8,7 +8,7 @@
   <a href="https://swapui.com"><img alt="swapUI" src="https://img.shields.io/badge/catalog-swapUI-111111?style=flat-square"></a>
 </p>
 
-**130** projects compiled · **23** full-interface frontends · **39** components · **40** themes · **28** more without a screenshot yet · **25** community designs spotted on X and Reddit.
+**131** projects compiled · **24** full-interface frontends · **39** components · **40** themes · **28** more without a screenshot yet · **25** community designs spotted on X and Reddit.
 
 > [!WARNING]
 > A custom frontend has full access to your T3 Code desktop app. It can read your
@@ -69,6 +69,7 @@ Some projects combine several entries or provide an installer/CLI. Keep a versio
 | <img src="assets/shots/dancorreia-vim.jpg" alt="T3 Code, but :wq" width="360"> | **[T3 Code, but :wq](https://github.com/dancorreia-swe/t3code-frontend)**<br>by @dancorreia-swe<br><sub>Community</sub><br><br>Vim keys for drafts, chats, diffs and approvals, a plush pet that shows the current mode, pane focus and usage rings.<br><br>[GitHub source](https://github.com/dancorreia-swe/t3code-frontend) |
 | <img src="assets/shots/clave.jpg" alt="Clave" width="360"> | **[Clave](https://github.com/0xVirlx/clave-frontend)**<br>by @0xVirlx<br><sub>Community</sub><br><br>Model and effort picker inline in the composer, context window in view, rules instead of shadows and an OLED theme.<br><br>[GitHub source](https://github.com/0xVirlx/clave-frontend) |
 | <img src="assets/shots/t3-frontend-ashx.jpg" alt="ashx-j&#x27;s custom frontend" width="360"> | **[ashx-j's custom frontend](https://github.com/ashx-j/t3-frontend)**<br>by @ashx-j<br><sub>Community</sub><br><br>A personal custom frontend with an animated sunset look.<br><br>[GitHub source](https://github.com/ashx-j/t3-frontend) |
+| <img src="assets/shots/refurnish.jpg" alt="refurnish" width="360"> | **[refurnish](https://github.com/maria-rcks/refurnish)**<br>by @maria-rcks<br><sub>Community</sub><br><br>A different interface for the whole app: approvals and questions wait above the composer, sidebar rows say what each thread is waiting for, the details card shows session, week and context left, and settings open beside your threads. Installs and updates with a script; its source is not published yet.<br><br>[GitHub](https://github.com/maria-rcks/refurnish) · [Install guide](https://github.com/maria-rcks/refurnish#install) |
 
 ## Components and add-ons
 
