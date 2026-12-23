@@ -12,6 +12,8 @@ project, name, logo or screenshot.
 - Entries marked **swapUI** use listing metadata and auto-captured preview
   covers from [AlexDemzz/swapui](https://github.com/AlexDemzz/swapui) and the
   linked author sources.
+- Entries marked **Community** use screenshots from the project's own README,
+  resized; all rights remain with the authors.
 - "Designs spotted on X and Reddit" screenshots come from the authors' public X
   posts, indexed by T3 Swap, and from r/t3code comments, each linked from the
   README. They are included for commentary and credit; all rights remain with

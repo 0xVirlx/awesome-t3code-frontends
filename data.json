@@ -19,6 +19,10 @@
         [
           "Announcement with video",
           "https://x.com/Deepusleepy/status/2131106481122807861"
+        ],
+        [
+          "Prebuilt build",
+          "https://github.com/0xVirlx/t3code-one-click-picker"
         ]
       ],
       "shot": "assets/shots/one-click-model-effort-picker.png",
@@ -1675,6 +1679,1079 @@
         "Muted sage accent used only for focus, selection and links",
         "Ruled paper lines behind the chat area, barely visible, to give empty screens structure"
       ]
+    },
+    {
+      "slug": "captains",
+      "title": "Captains: permanent agents in the sidebar",
+      "author": "@SoulSniper-V2",
+      "kind": "component",
+      "desc": "Permanent agents with pixel faces at the top of the sidebar, each with one job and its own crew of threads. Drag a thread onto a captain to hand it off. Adds sections, scheduled routines and a week calendar.",
+      "repo": "https://github.com/SoulSniper-V2/captains",
+      "links": [
+        [
+          "Source",
+          "https://github.com/SoulSniper-V2/captains"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/captains"
+        ],
+        [
+          "Post on X by @be_arsh",
+          "https://x.com/be_arsh/status/2135420291517927584"
+        ]
+      ],
+      "shot": "assets/shots/captains.jpg",
+      "catalog": "T3 Swap",
+      "tested": "0.1.17 and 0.1.18 nightlies 20261219.6491 to 20261222.6600"
+    },
+    {
+      "slug": "t3-openbot",
+      "title": "OpenBot agents above the thread list",
+      "author": "@MateuszJuszczyk",
+      "kind": "component",
+      "desc": "OpenBot agents and channels above the T3 Code thread list, with their chats opened in T3 Code's own look. Needs an OpenBot account and a small local connector.",
+      "repo": "https://github.com/MateuszJuszczyk/t3-openbot",
+      "links": [
+        [
+          "Source",
+          "https://github.com/MateuszJuszczyk/t3-openbot"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/t3-openbot"
+        ],
+        [
+          "Post on X by @jooszczyk",
+          "https://x.com/jooszczyk/status/2135098877267042640"
+        ]
+      ],
+      "shot": "assets/shots/t3-openbot.jpg",
+      "catalog": "T3 Swap",
+      "tested": "0.1.18-nightly.20261221.6574"
+    },
+    {
+      "slug": "composer-hud",
+      "title": "Composer HUD: live tok/s, quota bars and context ring",
+      "author": "@Daizhdd",
+      "kind": "component",
+      "desc": "A one-line HUD in the composer footer with live decode tokens per second, 5h and 7d quota bars and a context ring that opens a context inspector. The inspector text is in Chinese.",
+      "repo": "https://github.com/Daizhdd/t3code-composer-hud",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Daizhdd/t3code-composer-hud"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/composer-hud"
+        ],
+        [
+          "Post on X by @mofangEnthusias",
+          "https://x.com/mofangEnthusias/status/2135588302141161900"
+        ]
+      ],
+      "shot": "assets/shots/composer-hud.jpg",
+      "catalog": "T3 Swap",
+      "tested": "0.1.17 and 0.1.18 nightlies 20261219.6491 to 20261223.6656"
+    },
+    {
+      "slug": "quota-tanks",
+      "title": "Quota tanks and a strategy tab",
+      "author": "@camsaudiovisual",
+      "kind": "component",
+      "desc": "Claude Code, Codex and Gemini quota as liquid tanks in thread details, plus a Usage tab comparing your pace with the next reset. Added text is in Brazilian Portuguese.",
+      "repo": "https://github.com/camsaudiovisual/monitor-de-cotas",
+      "links": [
+        [
+          "Source",
+          "https://github.com/camsaudiovisual/monitor-de-cotas"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/quota-tanks"
+        ]
+      ],
+      "shot": "assets/shots/quota-tanks.jpg",
+      "catalog": "T3 Swap",
+      "tested": "0.1.16-nightly.20261211.6068"
+    },
+    {
+      "slug": "live-token-counter",
+      "title": "Live token counter in thread details",
+      "author": "@camsaudiovisual",
+      "kind": "component",
+      "desc": "A thread details card counting tokens while the agent works, with rate, breakdown and estimated cost for the day. Text is in Portuguese.",
+      "repo": "https://github.com/camsaudiovisual/contador-de-tokens",
+      "links": [
+        [
+          "Source",
+          "https://github.com/camsaudiovisual/contador-de-tokens"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/live-token-counter"
+        ]
+      ],
+      "shot": "assets/shots/live-token-counter.jpg",
+      "catalog": "T3 Swap",
+      "tested": "0.1.16-nightly.20261211.6068"
+    },
+    {
+      "slug": "t3-home",
+      "title": "T3 Home: a command centre for every chat",
+      "author": "@hardcoded-value",
+      "kind": "frontend",
+      "desc": "A command centre for all chats, a prompt-cache timer and one-click recaps, for running many agents at once.",
+      "repo": "https://github.com/hardcoded-value/t3-home",
+      "links": [
+        [
+          "Source",
+          "https://github.com/hardcoded-value/t3-home"
+        ]
+      ],
+      "shot": "assets/shots/t3-home.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "t3c-home",
+      "title": "t3c-home: dashboard and machine switcher",
+      "author": "@esau-morais",
+      "kind": "frontend",
+      "desc": "A home dashboard under the new-thread box with running agents, your pull requests and CI failures, plus a machine switcher and a dithered look.",
+      "repo": "https://github.com/esau-morais/t3c-home",
+      "links": [
+        [
+          "Source",
+          "https://github.com/esau-morais/t3c-home"
+        ]
+      ],
+      "shot": "assets/shots/t3c-home.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "t3code-hematite",
+      "title": "Hematite",
+      "author": "@frasergriffiths",
+      "kind": "frontend",
+      "desc": "A near-black shell with one deep red accent that keeps T3 Code's behaviour and turns threads, side panels and pages into aligned rows.",
+      "repo": "https://github.com/frasergriffiths/t3code-hematite",
+      "links": [
+        [
+          "Source",
+          "https://github.com/frasergriffiths/t3code-hematite"
+        ]
+      ],
+      "shot": "assets/shots/t3code-hematite.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "t3-custom-ui",
+      "title": "Black hole background with Captains",
+      "author": "@enzimo",
+      "kind": "frontend",
+      "desc": "A live black hole behind your conversations, Captains in the sidebar and T3 Code's own thread list as it ships. Built on SoulSniper-V2/captains.",
+      "repo": "https://github.com/enzimo/t3-custom-ui",
+      "links": [
+        [
+          "Source",
+          "https://github.com/enzimo/t3-custom-ui"
+        ]
+      ],
+      "shot": "assets/shots/t3-custom-ui.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "agent-horizon",
+      "title": "Agent Horizon: profiles, pixel bots and a dithered horizon",
+      "author": "@augustinbegue",
+      "kind": "frontend",
+      "desc": "Profiles, pixel role bots and a dithered horizon, as a fork of the T3 Code web frontend.",
+      "repo": "https://github.com/augustinbegue/agent-horizon",
+      "links": [
+        [
+          "Source",
+          "https://github.com/augustinbegue/agent-horizon"
+        ]
+      ],
+      "shot": "assets/shots/agent-horizon.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "t3code-panes",
+      "title": "Split panes and groups",
+      "author": "@cebeuq",
+      "kind": "frontend",
+      "desc": "Several chats side by side, grouped and color coded, with live speed, step times and computer load.",
+      "repo": "https://github.com/cebeuq/t3code-panes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/cebeuq/t3code-panes"
+        ]
+      ],
+      "shot": "assets/shots/t3code-panes.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "mocha",
+      "title": "Mocha",
+      "author": "@maahirbr",
+      "kind": "frontend",
+      "desc": "A Home page showing which threads need you, a box to start a thread and three skins, for running many agents.",
+      "repo": "https://github.com/maahirbr/t3code",
+      "links": [
+        [
+          "Source",
+          "https://github.com/maahirbr/t3code"
+        ]
+      ],
+      "shot": "assets/shots/mocha.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "tots",
+      "title": "Tots: persistent agent personas and thread groups",
+      "author": "@CarsonJF",
+      "kind": "frontend",
+      "desc": "Persistent agent personas that own projects and thread groups, keep memory and report back, plus custom thread groups.",
+      "repo": "https://github.com/CarsonJF/t3code",
+      "links": [
+        [
+          "Source",
+          "https://github.com/CarsonJF/t3code"
+        ]
+      ],
+      "shot": null,
+      "catalog": "Community"
+    },
+    {
+      "slug": "copper-code",
+      "title": "Copper Code",
+      "author": "@collinrijock",
+      "kind": "frontend",
+      "desc": "Browser tabs and agent threads in one sidebar, with color-coded Spaces and Cmd+K across tabs.",
+      "repo": "https://github.com/collinrijock/copper-code-t3-fork",
+      "links": [
+        [
+          "Source",
+          "https://github.com/collinrijock/copper-code-t3-fork"
+        ]
+      ],
+      "shot": "assets/shots/copper-code.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "dancorreia-vim",
+      "title": "T3 Code, but :wq",
+      "author": "@dancorreia-swe",
+      "kind": "frontend",
+      "desc": "Vim keys for drafts, chats, diffs and approvals, a plush pet that shows the current mode, pane focus and usage rings.",
+      "repo": "https://github.com/dancorreia-swe/t3code-frontend",
+      "links": [
+        [
+          "Source",
+          "https://github.com/dancorreia-swe/t3code-frontend"
+        ]
+      ],
+      "shot": "assets/shots/dancorreia-vim.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "clave",
+      "title": "Clave",
+      "author": "@0xVirlx",
+      "kind": "frontend",
+      "desc": "Model and effort picker inline in the composer, context window in view, rules instead of shadows and an OLED theme.",
+      "repo": "https://github.com/0xVirlx/clave-frontend",
+      "links": [
+        [
+          "Source",
+          "https://github.com/0xVirlx/clave-frontend"
+        ]
+      ],
+      "shot": "assets/shots/clave.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "t3-frontend-ashx",
+      "title": "ashx-j's custom frontend",
+      "author": "@ashx-j",
+      "kind": "frontend",
+      "desc": "A personal custom frontend with an animated sunset look.",
+      "repo": "https://github.com/ashx-j/t3-frontend",
+      "links": [
+        [
+          "Source",
+          "https://github.com/ashx-j/t3-frontend"
+        ]
+      ],
+      "shot": "assets/shots/t3-frontend-ashx.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "t3code-f8y-ui",
+      "title": "f8y UI: workflow inbox and agent tree",
+      "author": "@totalolage",
+      "kind": "frontend",
+      "desc": "A workflow inbox, nested agent tree, all-environments view and glass surfaces.",
+      "repo": "https://github.com/totalolage/t3-code-f8y-ui",
+      "links": [
+        [
+          "Source",
+          "https://github.com/totalolage/t3-code-f8y-ui"
+        ]
+      ],
+      "shot": null,
+      "catalog": "Community"
+    },
+    {
+      "slug": "melvynx-custom",
+      "title": "Melvyn's T3 Code",
+      "author": "@Melvynx",
+      "kind": "frontend",
+      "desc": "One line per chat in the sidebar with model logo and status icon, a custom theme and a one-prompt installer. In French.",
+      "repo": "https://github.com/Melvynx/t3code-custom",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Melvynx/t3code-custom"
+        ]
+      ],
+      "shot": null,
+      "catalog": "Community"
+    },
+    {
+      "slug": "t3code-extras",
+      "title": "T3 Code extras",
+      "author": "@ErnestasFil",
+      "kind": "component",
+      "desc": "Usage per account, custom time ranges, quick actions, review reminders and in-app updates.",
+      "repo": "https://github.com/ErnestasFil/t3code-extras",
+      "links": [
+        [
+          "Source",
+          "https://github.com/ErnestasFil/t3code-extras"
+        ]
+      ],
+      "shot": null,
+      "catalog": "Community"
+    },
+    {
+      "slug": "sidebar-profiles",
+      "title": "Sidebar profiles",
+      "author": "@1bye",
+      "kind": "component",
+      "desc": "Browser-style profiles above the sidebar footer: named, colored sets of projects you switch between.",
+      "repo": "https://github.com/1bye/t3code/tree/profiles",
+      "links": [
+        [
+          "Source",
+          "https://github.com/1bye/t3code/tree/profiles"
+        ],
+        [
+          "swapUI listing",
+          "https://swapui.com/f/sidebar-profiles"
+        ]
+      ],
+      "shot": "assets/shots/sidebar-profiles.jpg",
+      "catalog": "swapUI"
+    },
+    {
+      "slug": "thread-bar",
+      "title": "Thread bar",
+      "author": "@me-safty",
+      "kind": "component",
+      "desc": "A 28px bar under the thread with machine, branch, changes, pull requests, dev servers, usage limit and context.",
+      "repo": "https://github.com/me-safty/t3code/tree/thread-bar-v2",
+      "links": [
+        [
+          "Source",
+          "https://github.com/me-safty/t3code/tree/thread-bar-v2"
+        ],
+        [
+          "swapUI listing",
+          "https://swapui.com/f/thread-bar"
+        ]
+      ],
+      "shot": "assets/shots/thread-bar.jpg",
+      "catalog": "swapUI"
+    },
+    {
+      "slug": "workspace-tabs",
+      "title": "Workspace tabs with TypeScript navigation",
+      "author": "@ropbastos",
+      "kind": "component",
+      "desc": "Files, diffs and pull requests as tabs beside the chat, with a file explorer and Ctrl+Tab through recent tabs.",
+      "repo": "https://github.com/ropbastos/t3code/tree/personal",
+      "links": [
+        [
+          "Source",
+          "https://github.com/ropbastos/t3code/tree/personal"
+        ],
+        [
+          "swapUI listing",
+          "https://swapui.com/f/workspace-tabs"
+        ]
+      ],
+      "shot": "assets/shots/workspace-tabs.jpg",
+      "catalog": "swapUI"
+    },
+    {
+      "slug": "t3code-tps",
+      "title": "Live tokens-per-second pill",
+      "author": "@SherlockCode221B",
+      "kind": "component",
+      "desc": "A pill in the composer toolbar with current and average tokens per second and time to first token.",
+      "repo": "https://github.com/SherlockCode221B/t3code-tps",
+      "links": [
+        [
+          "Source",
+          "https://github.com/SherlockCode221B/t3code-tps"
+        ]
+      ],
+      "shot": null,
+      "catalog": "Community"
+    },
+    {
+      "slug": "t3-youtube-music",
+      "title": "YouTube Music mini-player",
+      "author": "@purcenaBarnabe",
+      "kind": "component",
+      "desc": "Artwork, progress and playback controls above the sidebar footer, driving your own Chrome session. macOS.",
+      "repo": "https://github.com/purcenaBarnabe/t3-youtube-music",
+      "links": [
+        [
+          "Source",
+          "https://github.com/purcenaBarnabe/t3-youtube-music"
+        ]
+      ],
+      "shot": null,
+      "catalog": "Community"
+    },
+    {
+      "slug": "t3codeplus",
+      "title": "T3CodePlus",
+      "author": "@PonkoKobo",
+      "kind": "component",
+      "desc": "Faster model, effort and speed switching, video frame annotation and project notes turned into tasks.",
+      "repo": "https://github.com/PonkoKobo/T3CodePlus",
+      "links": [
+        [
+          "Source",
+          "https://github.com/PonkoKobo/T3CodePlus"
+        ]
+      ],
+      "shot": "assets/shots/t3codeplus.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "t3code-plugins",
+      "title": "15 source plugins",
+      "author": "@mnsgdhr",
+      "kind": "component",
+      "desc": "Source plugins for multi-agent chat, smart routing, project timelines, memory and cleanup of agent files.",
+      "repo": "https://github.com/mnsgdhr/t3code-plugins",
+      "links": [
+        [
+          "Source",
+          "https://github.com/mnsgdhr/t3code-plugins"
+        ]
+      ],
+      "shot": "assets/shots/t3code-plugins.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "t3-board",
+      "title": "T3 Board (runs alongside T3 Code)",
+      "author": "@jasonbhart",
+      "kind": "component",
+      "desc": "Kanban of GitHub issues, T3 Code agents and pull requests. A companion app, not a frontend replacement.",
+      "repo": "https://github.com/jasonbhart/t3-board",
+      "links": [
+        [
+          "Source",
+          "https://github.com/jasonbhart/t3-board"
+        ]
+      ],
+      "shot": "assets/shots/t3-board.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "t3-panels",
+      "title": "T3 panels (Browser panel add-on)",
+      "author": "@Priska997",
+      "kind": "component",
+      "desc": "A thread board grouped by ticket and usage meters, served locally and opened in T3 Code's Browser panel.",
+      "repo": "https://github.com/Priska997/t3-panels",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Priska997/t3-panels"
+        ]
+      ],
+      "shot": "assets/shots/t3-panels.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "lane-office",
+      "title": "Lane Office (runs alongside T3 Code)",
+      "author": "@Liquid-11",
+      "kind": "component",
+      "desc": "A live office view where each thread is a person at a desk, showing who is working or waiting. Read-only.",
+      "repo": "https://github.com/Liquid-11/lane-office",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Liquid-11/lane-office"
+        ]
+      ],
+      "shot": "assets/shots/lane-office.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "remix",
+      "title": "Remix",
+      "author": "@whereareiam",
+      "kind": "theme",
+      "desc": "A compact theme with layout ideas from other coding agent apps: centered conversation and one line of controls under the editor.",
+      "repo": "https://github.com/whereareiam/t3code-theme-remix",
+      "links": [
+        [
+          "Source",
+          "https://github.com/whereareiam/t3code-theme-remix"
+        ]
+      ],
+      "shot": "assets/shots/remix.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "super-nono",
+      "title": "Super NoNo",
+      "author": "@aliosvictor",
+      "kind": "theme",
+      "desc": "Comic-tech theme in light and dark with ink borders and an animated sidebar companion.",
+      "repo": "https://github.com/aliosvictor/t3code-super-nono-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/aliosvictor/t3code-super-nono-theme"
+        ]
+      ],
+      "shot": "assets/shots/super-nono.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "hokusai",
+      "title": "Hokusai",
+      "author": "@alexandrbasis",
+      "kind": "theme",
+      "desc": "Five light and dark themes with an animated Great Wave, seasonal scenery, paper textures and ink icons.",
+      "repo": "https://github.com/alexandrbasis/t3-hokusai",
+      "links": [
+        [
+          "Source",
+          "https://github.com/alexandrbasis/t3-hokusai"
+        ]
+      ],
+      "shot": "assets/shots/hokusai.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "altamar",
+      "title": "Altamar",
+      "author": "@altamar-dev",
+      "kind": "theme",
+      "desc": "Deep navy and periwinkle with a small pixel ship sailing across the sidebar.",
+      "repo": "https://github.com/altamar-dev/t3code-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/altamar-dev/t3code-theme"
+        ]
+      ],
+      "shot": "assets/shots/altamar.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "dexter",
+      "title": "Dexter",
+      "author": "@akshitkrnagpal",
+      "kind": "theme",
+      "desc": "Near-black with blood-red accents and spatter.",
+      "repo": "https://github.com/akshitkrnagpal/t3code-dexter-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/akshitkrnagpal/t3code-dexter-theme"
+        ]
+      ],
+      "shot": "assets/shots/dexter.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "pacman",
+      "title": "Pac-Man arcade",
+      "author": "@mmahdishokri",
+      "kind": "theme",
+      "desc": "A CRT arcade theme with simulated Pac-Man gameplay behind the chat, without JavaScript.",
+      "repo": "https://github.com/mmahdishokri/t3code-pacman",
+      "links": [
+        [
+          "Source",
+          "https://github.com/mmahdishokri/t3code-pacman"
+        ]
+      ],
+      "shot": null,
+      "catalog": "Community"
+    },
+    {
+      "slug": "golden-spring",
+      "title": "Golden Spring",
+      "author": "@abdullah1854",
+      "kind": "theme",
+      "desc": "A Chinese New Year theme in light and dark, with an optional Home and Usage frontend.",
+      "repo": "https://github.com/abdullah1854/golden-spring",
+      "links": [
+        [
+          "Source",
+          "https://github.com/abdullah1854/golden-spring"
+        ]
+      ],
+      "shot": "assets/shots/golden-spring.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "gargantua",
+      "title": "Gargantua",
+      "author": "@mnribeiro",
+      "kind": "theme",
+      "desc": "Interstellar-inspired dark and light pair with a ray-traced black hole.",
+      "repo": "https://github.com/mnribeiro/t3code-gargantua",
+      "links": [
+        [
+          "Source",
+          "https://github.com/mnribeiro/t3code-gargantua"
+        ]
+      ],
+      "shot": "assets/shots/gargantua.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "kanagawa",
+      "title": "Kanagawa Wave",
+      "author": "@JustCris654",
+      "kind": "theme",
+      "desc": "The Kanagawa palette with Mount Fuji, low waves and drifting sakura petals.",
+      "repo": "https://github.com/JustCris654/t3code-kanagawa",
+      "links": [
+        [
+          "Source",
+          "https://github.com/JustCris654/t3code-kanagawa"
+        ]
+      ],
+      "shot": "assets/shots/kanagawa.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "model-companions",
+      "title": "Model companions",
+      "author": "@ninehills",
+      "kind": "theme",
+      "desc": "Character and palette change with the model in use: Gemini, GPT, Claude or DeepSeek.",
+      "repo": "https://github.com/ninehills/t3code-model-companions",
+      "links": [
+        [
+          "Source",
+          "https://github.com/ninehills/t3code-model-companions"
+        ]
+      ],
+      "shot": "assets/shots/model-companions.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "pixel-horizons",
+      "title": "Pixel Horizons",
+      "author": "@Majkey25",
+      "kind": "theme",
+      "desc": "A large set of animated pixel-art themes, each with light and dark scenes.",
+      "repo": "https://github.com/Majkey25/t3-pixel-themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Majkey25/t3-pixel-themes"
+        ]
+      ],
+      "shot": "assets/shots/pixel-horizons.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "rtech-themes",
+      "title": "rTech themes",
+      "author": "@rodaddy",
+      "kind": "theme",
+      "desc": "24 atmospheric and animated themes with a live customizer and one-line installers.",
+      "repo": "https://github.com/rodaddy/rTech-themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/rodaddy/rTech-themes"
+        ]
+      ],
+      "shot": null,
+      "catalog": "Community"
+    },
+    {
+      "slug": "yuzu",
+      "title": "Yuzu",
+      "author": "@bezxc",
+      "kind": "theme",
+      "desc": "A cozy dark theme with an animated capybara, onsen scenes and a theme customizer.",
+      "repo": "https://github.com/bezxc/yuzu",
+      "links": [
+        [
+          "Source",
+          "https://github.com/bezxc/yuzu"
+        ]
+      ],
+      "shot": "assets/shots/yuzu.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "torchlight",
+      "title": "Torchlight",
+      "author": "@HitBox38",
+      "kind": "theme",
+      "desc": "A firelit theme with drifting embers and sidebar sparks, in dark and light.",
+      "repo": "https://github.com/HitBox38/t3-torchlight-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/HitBox38/t3-torchlight-theme"
+        ]
+      ],
+      "shot": "assets/shots/torchlight.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "t3codex",
+      "title": "t3codex",
+      "author": "@nk-o",
+      "kind": "theme",
+      "desc": "A light, quiet theme inspired by the Codex and Grok apps.",
+      "repo": "https://github.com/nk-o/t3codex",
+      "links": [
+        [
+          "Source",
+          "https://github.com/nk-o/t3codex"
+        ]
+      ],
+      "shot": "assets/shots/t3codex.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "grand-theft-code-dark",
+      "title": "Grand Theft Code dark",
+      "author": "@rajathjn",
+      "kind": "theme",
+      "desc": "An animated sunset theme in light and dark, built on jefe-spain's Grand Theft Code.",
+      "repo": "https://github.com/rajathjn/grand-theft-code-dark",
+      "links": [
+        [
+          "Source",
+          "https://github.com/rajathjn/grand-theft-code-dark"
+        ]
+      ],
+      "shot": "assets/shots/grand-theft-code-dark.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "t3-arc",
+      "title": "T3 Code Arc",
+      "author": "@baseddesigner",
+      "kind": "theme",
+      "desc": "A sidebar theme with pinned tiles and dot status animations, in one JSON file.",
+      "repo": "https://github.com/baseddesigner/t3code",
+      "links": [
+        [
+          "Source",
+          "https://github.com/baseddesigner/t3code"
+        ]
+      ],
+      "shot": "assets/shots/t3-arc.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "sidebar-sections",
+      "title": "Sidebar sections (pure CSS)",
+      "author": "@yorkeccak",
+      "kind": "theme",
+      "desc": "Running threads on top, a Done section for unread results and a collapsible Idle section.",
+      "repo": "https://github.com/yorkeccak/t3-sidebar-sections",
+      "links": [
+        [
+          "Source",
+          "https://github.com/yorkeccak/t3-sidebar-sections"
+        ]
+      ],
+      "shot": "assets/shots/sidebar-sections.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "animated-converter",
+      "title": "Animated themes from Wallpaper Engine",
+      "author": "@JinshiX",
+      "kind": "theme",
+      "desc": "A CLI that turns Wallpaper Engine scenes, videos or images into animated T3 Code themes.",
+      "repo": "https://github.com/JinshiX/t3code-animated-themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/JinshiX/t3code-animated-themes"
+        ]
+      ],
+      "shot": "assets/shots/animated-converter.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "modern-themes",
+      "title": "Modern Dawn and Modern Linen",
+      "author": "@ZibinDong",
+      "kind": "theme",
+      "desc": "Two frosted-glass themes, each in dark and light.",
+      "repo": "https://github.com/ZibinDong/t3code-modern-themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/ZibinDong/t3code-modern-themes"
+        ]
+      ],
+      "shot": "assets/shots/modern-themes.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "snowfall",
+      "title": "Snowfall",
+      "author": "@ArtMin96",
+      "kind": "theme",
+      "desc": "A snowy valley with holiday lights and a frosted composer. Modified from imranbarbhuiya's original.",
+      "repo": "https://github.com/ArtMin96/t3code-snowfall-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/ArtMin96/t3code-snowfall-theme"
+        ]
+      ],
+      "shot": "assets/shots/snowfall.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "kiln",
+      "title": "Kiln",
+      "author": "@pankajkgarg",
+      "kind": "theme",
+      "desc": "Matte charcoal with terracotta clay accents.",
+      "repo": "https://github.com/pankajkgarg/t3code-theme-kiln",
+      "links": [
+        [
+          "Source",
+          "https://github.com/pankajkgarg/t3code-theme-kiln"
+        ]
+      ],
+      "shot": null,
+      "catalog": "Community"
+    },
+    {
+      "slug": "snow",
+      "title": "Snow",
+      "author": "@itsthecsguy",
+      "kind": "theme",
+      "desc": "Falling snow, a frosted composer and an animated snowplow.",
+      "repo": "https://github.com/itsthecsguy/t3code-snow-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/itsthecsguy/t3code-snow-theme"
+        ]
+      ],
+      "shot": "assets/shots/snow.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "ascii-themes",
+      "title": "ASCII themes",
+      "author": "@lyn1dev",
+      "kind": "theme",
+      "desc": "Dark themes with animated ASCII art behind the conversation.",
+      "repo": "https://github.com/lyn1dev/t3code-ascii-themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/lyn1dev/t3code-ascii-themes"
+        ]
+      ],
+      "shot": null,
+      "catalog": "Community"
+    },
+    {
+      "slug": "sixth-street",
+      "title": "Sixth Street FM",
+      "author": "@Q-xuan",
+      "kind": "theme",
+      "desc": "A dark and light theme inspired by Zenless Zone Zero menus.",
+      "repo": "https://github.com/Q-xuan/t3code-zzz-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Q-xuan/t3code-zzz-theme"
+        ]
+      ],
+      "shot": "assets/shots/sixth-street.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "matrix",
+      "title": "Matrix digital rain",
+      "author": "@belfz",
+      "kind": "theme",
+      "desc": "Green on black with animated digital rain behind the conversation.",
+      "repo": "https://github.com/belfz/t3code-matrix-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/belfz/t3code-matrix-theme"
+        ]
+      ],
+      "shot": "assets/shots/matrix.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "astra",
+      "title": "Ad Astra",
+      "author": "@Apollyonin",
+      "kind": "theme",
+      "desc": "A NASA-punk theme built on T3 Code environment themes. In Chinese.",
+      "repo": "https://github.com/Apollyonin/astra-theme-t3code",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Apollyonin/astra-theme-t3code"
+        ]
+      ],
+      "shot": null,
+      "catalog": "Community"
+    },
+    {
+      "slug": "charcoal",
+      "title": "Charcoal themes",
+      "author": "@abhimanyu891998",
+      "kind": "theme",
+      "desc": "15 soft charcoal themes, ten of them with old-editor text highlighting in chat.",
+      "repo": "https://github.com/abhimanyu891998/t3code-charcoal-themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/abhimanyu891998/t3code-charcoal-themes"
+        ]
+      ],
+      "shot": "assets/shots/charcoal.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "t3code-studio",
+      "title": "T3 Code Studio",
+      "author": "@Codepql",
+      "kind": "theme",
+      "desc": "Bilingual workspace themes with a capybara desktop pet, approval alerts and usage insights.",
+      "repo": "https://github.com/Codepql/t3code-studio",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Codepql/t3code-studio"
+        ]
+      ],
+      "shot": "assets/shots/t3code-studio.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "material-dynamic",
+      "title": "Material dynamic",
+      "author": "@eutialia",
+      "kind": "theme",
+      "desc": "A Material-palette theme with a frosted glow that sweeps the grid while the agent works.",
+      "repo": "https://github.com/eutialia/t3code-material-dynamic",
+      "links": [
+        [
+          "Source",
+          "https://github.com/eutialia/t3code-material-dynamic"
+        ]
+      ],
+      "shot": "assets/shots/material-dynamic.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "antigravity",
+      "title": "Antigravity",
+      "author": "@defNickTCys",
+      "kind": "theme",
+      "desc": "Dark, light and high-contrast monochrome family.",
+      "repo": "https://github.com/defNickTCys/antigravity-t3-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/defNickTCys/antigravity-t3-theme"
+        ]
+      ],
+      "shot": null,
+      "catalog": "Community"
+    },
+    {
+      "slug": "terminal-themes",
+      "title": "Terminal-style themes",
+      "author": "@peerasak-u",
+      "kind": "theme",
+      "desc": "Monospace, square corners, 1px lines and a pixel-dot strip on the sidebar.",
+      "repo": "https://github.com/peerasak-u/t3code-themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/peerasak-u/t3code-themes"
+        ]
+      ],
+      "shot": null,
+      "catalog": "Community"
+    },
+    {
+      "slug": "streak-themes",
+      "title": "Cool Slate",
+      "author": "@kpatdev",
+      "kind": "theme",
+      "desc": "Ten frosted themes with a light streak that orbits the message box while the agent works.",
+      "repo": "https://github.com/kpatdev/t3code-themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/kpatdev/t3code-themes"
+        ]
+      ],
+      "shot": "assets/shots/streak-themes.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "ember-nyx",
+      "title": "Ember-Nyx",
+      "author": "@valthvn",
+      "kind": "theme",
+      "desc": "An ember sky of LED dots behind translucent panels, with a compact model picker variant.",
+      "repo": "https://github.com/valthvn/3mber-nyx-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/valthvn/3mber-nyx-theme"
+        ]
+      ],
+      "shot": "assets/shots/ember-nyx.jpg",
+      "catalog": "Community"
     }
   ],
   "spotted": [
