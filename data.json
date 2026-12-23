@@ -1962,7 +1962,7 @@
       "title": "Clave",
       "author": "@0xVirlx",
       "kind": "frontend",
-      "desc": "refurnish plus a live tok/s meter beside the model picker and a violet edge around the composer. Screenshot is a mockup on refurnish demo data.",
+      "desc": "refurnish plus a live tok/s meter beside the model picker and a violet edge around the composer.",
       "repo": "https://github.com/0xVirlx/clave",
       "links": [
         [

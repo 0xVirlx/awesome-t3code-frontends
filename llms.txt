@@ -24,7 +24,7 @@
 - [Mocha](https://github.com/maahirbr/t3code): by @maahirbr. A Home page showing which threads need you, a box to start a thread and three skins, for running many agents.
 - [Copper Code](https://github.com/collinrijock/copper-code-t3-fork): by @collinrijock. Browser tabs and agent threads in one sidebar, with color-coded Spaces and Cmd+K across tabs.
 - [T3 Code, but :wq](https://github.com/dancorreia-swe/t3code-frontend): by @dancorreia-swe. Vim keys for drafts, chats, diffs and approvals, a plush pet that shows the current mode, pane focus and usage rings.
-- [Clave](https://github.com/0xVirlx/clave): by @0xVirlx. refurnish plus a live tok/s meter beside the model picker and a violet edge around the composer. Screenshot is a mockup on refurnish demo data.
+- [Clave](https://github.com/0xVirlx/clave): by @0xVirlx. refurnish plus a live tok/s meter beside the model picker and a violet edge around the composer.
 - [ashx-j's custom frontend](https://github.com/ashx-j/t3-frontend): by @ashx-j. A personal custom frontend with an animated sunset look.
 - [refurnish](https://github.com/maria-rcks/refurnish): by @maria-rcks. A different interface for the whole app: approvals and questions wait above the composer, sidebar rows say what each thread is waiting for, the details card shows session, week and context left, and settings open beside your threads. Installs and updates with a script; its source is not published yet.
 
