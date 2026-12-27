@@ -97,12 +97,6 @@ $("#prev").onclick = () => step(-1);
 $("#next").onclick = () => step(1);
 $("#detail").onclose = () => history.replaceState(null, "", location.pathname + location.search);
 $("#detail").onclick = (e) => { if (e.target === e.currentTarget) e.currentTarget.close(); };
-$("#theme").onclick = () => {
-  const root = document.documentElement;
-  const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
-  root.dataset.theme = dark ? "light" : "dark";
-  try { localStorage.setItem("theme", root.dataset.theme); } catch {}
-};
 addEventListener("keydown", (e) => {
   if ($("#detail").open) {
     if (e.key === "ArrowLeft") step(-1);
