@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awesome T3 Code frontends</title>
+<meta name="description" content="Browse unofficial custom frontends, components and themes for T3 Code, with screenshots and links to each author's source.">
+<meta property="og:title" content="Awesome T3 Code frontends">
+<meta property="og:description" content="Custom frontends, components and themes for T3 Code, with screenshots and source links.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://0xvirlx.github.io/awesome-t3code-frontends/">
+<meta property="og:image" content="https://0xvirlx.github.io/awesome-t3code-frontends/assets/shots/better-t3.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%232F4858'/%3E%3Crect x='3' y='4' width='10' height='8' fill='none' stroke='%23FAF9F5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&family=Source+Sans+3:wght@400;500&display=swap">
+<link rel="stylesheet" href="site/site.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="site/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#results">Skip to the gallery</a>
+<header class="top wrap">
+  <nav>
+    <a href="https://github.com/0xVirlx/awesome-t3code-frontends">GitHub</a>
+    <a href="https://github.com/0xVirlx/awesome-t3code-frontends/blob/master/CONTRIBUTING.md">Add a project</a>
+    <a href="https://t3.codes/docs/custom-frontends">Official guide</a>
+    <button id="theme" type="button">Theme</button>
+  </nav>
+  <h1>Other ways <em>to see</em> T3 Code</h1>
+  <p class="lede"><span id="total">The</span> frontends, components and themes made by the community, each with a link to its author's source.</p>
+  <p class="warn"><strong>Read before installing.</strong> A custom frontend runs with your permissions: it can read your conversations and run commands. None of these are official or audited here. Read the code and only install what you trust.</p>
+</header>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="kinds" id="kinds" role="group" aria-label="Kind"></div>
+    <div class="tools">
+      <input id="q" type="search" placeholder="Search by name, author or feature  ( / )" aria-label="Search">
+      <select id="tag" aria-label="Tag"></select>
+      <select id="sort" aria-label="Order">
+        <option value="default">Frontends first</option>
+        <option value="new">Last added</option>
+        <option value="az">Name A to Z</option>
+      </select>
+      <label><input id="pics" type="checkbox"> With screenshot</label>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <p id="count" class="count" aria-live="polite"></p>
+  <ul id="results" class="grid"></ul>
+  <noscript><p>This gallery needs JavaScript. The same list is in the <a href="https://github.com/0xVirlx/awesome-t3code-frontends#readme">README</a>.</p></noscript>
+</main>
+
+<footer class="wrap">
+  <p>Names, screenshots and code belong to their authors. Listings come from community catalogs and public repositories. Not affiliated with T3 Tools, Inc.</p>
+  <p><a href="https://github.com/0xVirlx/awesome-t3code-frontends/blob/master/THIRD_PARTY_NOTICES.md">Third party notices</a> · <a href="data.json">data.json</a></p>
+</footer>
+
+<dialog id="detail" aria-labelledby="d-title">
+  <div class="d-head">
+    <div class="d-nav"><button type="button" id="prev">Previous</button><button type="button" id="next">Next</button></div>
+    <button type="button" id="close">Close</button>
+  </div>
+  <div id="d-body"></div>
+</dialog>
+</body>
+</html>

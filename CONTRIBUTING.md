@@ -8,6 +8,9 @@ Thanks for helping keep this gallery useful.
    - the official repository or source link,
    - a short description of what it changes in T3 Code,
    - a screenshot stored under `assets/shots/` when available.
+   The [website](https://0xvirlx.github.io/awesome-t3code-frontends/) reads
+   `data.json`. Run `scripts/thumbs.sh` after adding screenshots so it gets
+   small previews.
 2. Only list UI/frontend changes that work with stock T3 Code desktop
    (`View → Use Custom Frontend…`) or clearly mark forks and related tools.
 3. Keep screenshots reasonably sized (under ~1.5 MB each) and remove personal

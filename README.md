@@ -2,6 +2,8 @@
 
 > A community-compiled gallery of unofficial **custom frontends, UI components and themes** for [T3 Code](https://github.com/pingdotgg/t3code). Every entry links to its author's official repository or source, with screenshots for credit and preview.
 
+**[Browse the gallery on the web](https://0xvirlx.github.io/awesome-t3code-frontends/)**, with search, filters and full-size screenshots.
+
 <p align="center">
   <a href="https://t3.codes/docs/custom-frontends"><img alt="Official custom frontends guide" src="https://img.shields.io/badge/T3%20Code%20docs-Custom%20frontends-171717?style=flat-square"></a>
   <a href="https://t3swap.vercel.app"><img alt="T3 Swap" src="https://img.shields.io/badge/catalog-T3%20Swap-5b5bd6?style=flat-square"></a>
