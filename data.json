@@ -33,7 +33,8 @@
         "Reasoning effort is a step slider with a draggable knob",
         "Permissions become a slider with a colour tone per mode",
         "Footer keeps permissions visible and can stay open after a pick"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "recent-models",
@@ -119,7 +120,8 @@
         "Home (Alt+H) with inline Needs you cards to approve or answer, and a swipeable Agent Feed (Alt+F)",
         "Multi-select filters saved as one-click lens chips, plus Select mode and sweeps to bulk move, label, pin, settle or archive",
         "Pinned tab bar, Mission Control board (Alt+B), Zen mode (Alt+Z) and a per-thread token popover"
-      ]
+      ],
+      "stars": 12
     },
     {
       "slug": "custom-frontend-starter",
@@ -174,7 +176,8 @@
         "Search and Settings buttons in the activity bar; clicking the open tab hides the sidebar",
         "Filtered tabs list from the top with an empty state; drag-to-reorder is off while a filtered tab is open",
         "Selected tab is kept in browser localStorage"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "quota-sidebar",
@@ -200,7 +203,8 @@
         "Quota panel in the sidebar, grouped by provider, using the server's existing quota snapshots",
         "Quota window labels (5-hour, Weekly) on the Limits page and sidebar",
         "Optional Antigravity Gemini and Claude bars through a loopback bridge that calls 'agy usage --json'"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "dio-mode",
@@ -232,7 +236,8 @@
         "Vazirmatn for Persian letters only, keeps your Latin UI font; code and terminal stay LTR",
         "Builder extracts the web client from your installed T3 Code and adds the overlay; Windows installer with auto-rebuild watcher",
         "Optional Chrome/Edge extension for the local web client"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "quiet-thread-details",
@@ -259,7 +264,8 @@
         "Opening Thread details with the shortcut keeps composer focus (Ctrl+Shift+B on Linux)",
         "Applied as two small patch files to the official source at your installed version tag, then built as apps/web/dist",
         "Linux: systemd user units rebuild the patched frontend after every T3 Code update; macOS/Windows are manual"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "usage-rings",
@@ -298,7 +304,8 @@
         "Top half is the 5-hour session window, bottom half the weekly window",
         "Hover shows what is left and when it resets; a click opens the Usage page",
         "Providers without reported limits get no ring, and the usual Usage button stays if none report any"
-      ]
+      ],
+      "stars": 18
     },
     {
       "slug": "glide-and-graphite",
@@ -326,7 +333,8 @@
         "Popups, menus, tooltips, toasts and the composer are WebGL liquid glass that bends the page behind them",
         "The sidebar header drops the wordmark and shows usage limits in a hover card",
         "The chat lane slides with the thread details card; graphite dark palette and an optional wallpaper from a local image"
-      ]
+      ],
+      "stars": 4
     },
     {
       "slug": "owo-ui",
@@ -354,7 +362,8 @@
         "A side rail beside the chat that holds a message minimap",
         "Gentler panel motion, image zoom and quiet scrollbars; messages stop above the input",
         "Settings → Appearance → OwO has a switch for each change"
-      ]
+      ],
+      "stars": 1
     },
     {
       "slug": "bubble-screenshot",
@@ -385,7 +394,8 @@
         "Click to pick messages, Shift-click for a range; tool-call logs dim while you pick",
         "Width presets, current, light or dark theme, and optional header, timestamps and footer",
         "Copy the PNG to the clipboard or save it; images are inlined so the export is complete"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "graphview",
@@ -417,7 +427,8 @@
         "Lines for delegation, forks and messages that brighten as a message crosses",
         "Click a card to open its session in a floating window you can move, resize or fill the board with",
         "Attention cues for sessions that need you; Ctrl+G opens the board"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "takt-web-ui",
@@ -445,7 +456,8 @@
         "Run maps, step transitions, parallel groups, loops, live events and Markdown reports",
         "Create a task and start it as a new T3 Code thread with the TAKT provider",
         "Needs TAKT installed locally, a version that ships web-ui/public"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "thread-tags",
@@ -476,7 +488,8 @@
         "The thread menu opens a Tags dialog to add a tag, and a submenu toggles tags you already use",
         "Click a tag to filter the whole sidebar by it; Working, Snoozed and Settled keep their meaning",
         "The row layout preview shows sample tags"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "t3plus",
@@ -508,7 +521,8 @@
         "Under the new thread composer: Codex and Claude pools, a tokens-per-day heatmap and this month's spend",
         "Thread details show the provider pool and what the thread has cost",
         "Settings → t3+ with previews, per profile and device"
-      ]
+      ],
+      "stars": 17
     },
     {
       "slug": "repo-pages",
@@ -540,7 +554,8 @@
         "Split view can follow the open thread, with a resizable list and colored label chips",
         "GitHub issue and PR previews in the composer, and a usage limits popover on the sidebar",
         "Optional Komodo stacks on the repo page; hidden until you add your Komodo address in Settings"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "t3-grid",
@@ -576,7 +591,8 @@
         "Right-click to start a session or add a terminal, note or web preview",
         "Home, Live and 7d views, project frames and a machine filter",
         "Bells on finished threads you have not opened, and a Needs input view"
-      ]
+      ],
+      "stars": 78
     },
     {
       "slug": "arabic-rtl",
@@ -607,7 +623,8 @@
         "Right-to-left layout for the sidebar, chat, composer, diff and settings",
         "Language switch in Settings → General, so English stays one click away",
         "Kept in sync with upstream by a weekly merge script"
-      ]
+      ],
+      "stars": 2
     },
     {
       "slug": "luna",
@@ -643,7 +660,8 @@
         "Environment panel that animates open and stays put as you switch threads",
         "Grouped settings with an Account page for your local profile, providers, environments and sharing",
         "Pull requests, issues and usage in the sidebar footer; your avatar opens Settings"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "redesign-shell",
@@ -711,7 +729,8 @@
         "The edit goes out as a normal message and the answer replaces the passage inside the same reply",
         "Three ring looks: Machined Lens, Liquid Optics and Hairline Frost",
         "Sidebar, composer, settings and theme stay stock T3 Code"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "g3code-realms",
@@ -743,7 +762,8 @@
         "Move a single thread to a folder from its right-click menu",
         "Two separate switches in Settings → Labs, with a live preview of the sidebar",
         "A G3code wordmark replaces the T3 Code name in the titlebar"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "bot2bot-inbox",
@@ -776,7 +796,8 @@
         "Nothing is sent until you send it, and opening a message leaves it unread",
         "A send button on thread messages shares one with another bot",
         "Everything else in T3 Code stays stock"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "agent-throughput",
@@ -839,7 +860,8 @@
         "Two switches in Settings → Chat, one for the composer and one for the chat, both off by default",
         "Escape leaves the composer and i brings you back to it",
         "Everything else in T3 Code stays stock"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "status-board-sidebar",
@@ -861,7 +883,8 @@
       "shot": "assets/shots/status-board-sidebar.png",
       "tested": null,
       "catalog": "swapUI",
-      "tags": []
+      "tags": [],
+      "stars": 0
     },
     {
       "slug": "project-rail-sidebar",
@@ -883,7 +906,8 @@
       "shot": "assets/shots/project-rail-sidebar.png",
       "tested": null,
       "catalog": "swapUI",
-      "tags": []
+      "tags": [],
+      "stars": 0
     },
     {
       "slug": "ledger-sidebar",
@@ -905,7 +929,8 @@
       "shot": "assets/shots/ledger-sidebar.png",
       "tested": null,
       "catalog": "swapUI",
-      "tags": []
+      "tags": [],
+      "stars": 0
     },
     {
       "slug": "grouped-model-picker",
@@ -927,7 +952,8 @@
       "shot": "assets/shots/grouped-model-picker.png",
       "tested": null,
       "catalog": "swapUI",
-      "tags": []
+      "tags": [],
+      "stars": 0
     },
     {
       "slug": "tabbed-model-picker",
@@ -949,7 +975,8 @@
       "shot": "assets/shots/tabbed-model-picker.png",
       "tested": null,
       "catalog": "swapUI",
-      "tags": []
+      "tags": [],
+      "stars": 0
     },
     {
       "slug": "docked-console-composer",
@@ -971,7 +998,8 @@
       "shot": "assets/shots/docked-console-composer.png",
       "tested": null,
       "catalog": "swapUI",
-      "tags": []
+      "tags": [],
+      "stars": 0
     },
     {
       "slug": "instrument-panel-details",
@@ -993,7 +1021,8 @@
       "shot": "assets/shots/instrument-panel-details.png",
       "tested": null,
       "catalog": "swapUI",
-      "tags": []
+      "tags": [],
+      "stars": 0
     },
     {
       "slug": "title-first-header",
@@ -1015,7 +1044,8 @@
       "shot": "assets/shots/title-first-header.png",
       "tested": null,
       "catalog": "swapUI",
-      "tags": []
+      "tags": [],
+      "stars": 0
     },
     {
       "slug": "editorial-sidebar",
@@ -1037,7 +1067,8 @@
       "shot": "assets/shots/editorial-sidebar.png",
       "tested": null,
       "catalog": "swapUI",
-      "tags": []
+      "tags": [],
+      "stars": 0
     },
     {
       "slug": "nord",
@@ -1059,7 +1090,8 @@
       "shot": "assets/shots/nord.png",
       "tested": null,
       "catalog": "swapUI",
-      "tags": []
+      "tags": [],
+      "stars": 0
     },
     {
       "slug": "tokyo-night",
@@ -1081,7 +1113,8 @@
       "shot": "assets/shots/tokyo-night.png",
       "tested": null,
       "catalog": "swapUI",
-      "tags": []
+      "tags": [],
+      "stars": 0
     },
     {
       "slug": "catppuccin-mocha",
@@ -1103,7 +1136,8 @@
       "shot": "assets/shots/catppuccin-mocha.png",
       "tested": null,
       "catalog": "swapUI",
-      "tags": []
+      "tags": [],
+      "stars": 0
     },
     {
       "slug": "github-dark",
@@ -1125,7 +1159,8 @@
       "shot": "assets/shots/github-dark.png",
       "tested": null,
       "catalog": "swapUI",
-      "tags": []
+      "tags": [],
+      "stars": 0
     },
     {
       "slug": "dracula",
@@ -1147,7 +1182,8 @@
       "shot": "assets/shots/dracula.png",
       "tested": null,
       "catalog": "swapUI",
-      "tags": []
+      "tags": [],
+      "stars": 0
     },
     {
       "slug": "orca-model-picker",
@@ -1169,7 +1205,8 @@
       "shot": "assets/shots/orca-model-picker.png",
       "tested": null,
       "catalog": "swapUI",
-      "tags": []
+      "tags": [],
+      "stars": 0
     },
     {
       "slug": "exact",
@@ -1191,7 +1228,8 @@
       "shot": "assets/shots/exact.png",
       "tested": null,
       "catalog": "swapUI",
-      "tags": []
+      "tags": [],
+      "stars": 0
     },
     {
       "slug": "quiet",
@@ -1213,7 +1251,8 @@
       "shot": "assets/shots/quiet.png",
       "tested": null,
       "catalog": "swapUI",
-      "tags": []
+      "tags": [],
+      "stars": 0
     },
     {
       "slug": "kanban",
@@ -1235,7 +1274,8 @@
       "shot": "assets/shots/kanban.png",
       "tested": "0.1.16",
       "catalog": "Community",
-      "tags": []
+      "tags": [],
+      "stars": 5
     },
     {
       "slug": "working-overview",
@@ -1253,7 +1293,8 @@
       "shot": "assets/shots/working-overview.png",
       "tested": null,
       "catalog": "Community",
-      "tags": []
+      "tags": [],
+      "stars": 0
     },
     {
       "slug": "codex-two-line",
@@ -1271,7 +1312,8 @@
       "shot": "assets/shots/codex-two-line.png",
       "tested": "0.1.16",
       "catalog": "Community",
-      "tags": []
+      "tags": [],
+      "stars": 0
     },
     {
       "slug": "t3code-enhancer",
@@ -1289,7 +1331,8 @@
       "shot": "assets/shots/t3code-enhancer.gif",
       "tested": "0.1.16",
       "catalog": "Community",
-      "tags": []
+      "tags": [],
+      "stars": 52
     },
     {
       "slug": "homebrew-theme",
@@ -1307,7 +1350,8 @@
       "shot": "assets/shots/homebrew-theme.png",
       "tested": null,
       "catalog": "Community",
-      "tags": []
+      "tags": [],
+      "stars": 3
     },
     {
       "slug": "t3-extend",
@@ -1325,7 +1369,8 @@
       "shot": "assets/shots/t3-extend.png",
       "tested": null,
       "catalog": "Community",
-      "tags": []
+      "tags": [],
+      "stars": 32
     },
     {
       "slug": "t3f",
@@ -1343,7 +1388,8 @@
       "shot": null,
       "tested": null,
       "catalog": "Community",
-      "tags": []
+      "tags": [],
+      "stars": 0
     },
     {
       "slug": "t3code-plugin",
@@ -1361,7 +1407,8 @@
       "shot": null,
       "tested": null,
       "catalog": "Community",
-      "tags": []
+      "tags": [],
+      "stars": 1
     },
     {
       "slug": "t3-plugins",
@@ -1379,7 +1426,8 @@
       "shot": null,
       "tested": null,
       "catalog": "Community",
-      "tags": []
+      "tags": [],
+      "stars": 0
     },
     {
       "slug": "sidebar-filter",
@@ -1397,7 +1445,8 @@
       "shot": null,
       "tested": null,
       "catalog": "Community",
-      "tags": []
+      "tags": [],
+      "stars": 0
     },
     {
       "slug": "t3-codex-frontend",
@@ -1415,7 +1464,8 @@
       "shot": null,
       "tested": null,
       "catalog": "Community",
-      "tags": []
+      "tags": [],
+      "stars": 0
     },
     {
       "slug": "t3-ignorance",
@@ -1433,7 +1483,8 @@
       "shot": null,
       "tested": null,
       "catalog": "Community",
-      "tags": []
+      "tags": [],
+      "stars": 0
     },
     {
       "slug": "t3code-crew",
@@ -1451,7 +1502,8 @@
       "shot": null,
       "tested": null,
       "catalog": "Community",
-      "tags": []
+      "tags": [],
+      "stars": 0
     },
     {
       "slug": "alex-t3code",
@@ -1469,7 +1521,8 @@
       "shot": null,
       "tested": null,
       "catalog": "Community",
-      "tags": []
+      "tags": [],
+      "stars": 0
     },
     {
       "slug": "t3-ui-dock",
@@ -1496,7 +1549,8 @@
         "Chats, file tree, code outlines and Git in one sidebar",
         "Four sidebar positions and four tile appearances",
         "Zero core changes: loads through View > Use Custom Frontend"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "composed-plugin-frontend",
@@ -1522,7 +1576,8 @@
         "Each feature is a plugin with its own repository and release",
         "Markdown review, usage rings and the Fleet canvas composed into one build",
         "Arguing for a plugin contract instead of one fork per feature"
-      ]
+      ],
+      "stars": 3
     },
     {
       "slug": "markdown-review",
@@ -1548,7 +1603,8 @@
         "Comments and suggested edits anchored to a passage of prose",
         "Agent replies land in the same discussion, next to the text",
         "Accept or Reject each suggestion in place, like a review in a document editor"
-      ]
+      ],
+      "stars": 2
     },
     {
       "slug": "grove-and-signal",
@@ -1570,7 +1626,8 @@
         "Grove light and Signal dark, both with dark code and terminal surfaces",
         "Reproducible code-block examples for every variant",
         "Ships as a JSON theme, so no frontend build is needed"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "usage-card",
@@ -1597,7 +1654,8 @@
         "5h, weekly, monthly and per-model bars with reset timers",
         "Dollar or token mode, detailed or compact",
         "Optional --auto-update script that rebuilds after a Nightly update"
-      ]
+      ],
+      "stars": 5
     },
     {
       "slug": "hyprland-computer-use",
@@ -1624,7 +1682,8 @@
         "Grants end on focus change or from a stop script",
         "stdio MCP server added per project under Settings > Tools",
         "Tested with grim 1.5.0 per-window capture on Hyprland"
-      ]
+      ],
+      "stars": 4
     },
     {
       "slug": "sumi",
@@ -1651,7 +1710,8 @@
         "User turns written out with a brush as you send them",
         "Vermilion seal as the send button; question and task trays open on paper",
         "Reinstalls itself after every frontend update"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "marginalia",
@@ -1703,7 +1763,8 @@
       ],
       "shot": "assets/shots/captains.jpg",
       "catalog": "T3 Swap",
-      "tested": "0.1.17 and 0.1.18 nightlies 20261219.6491 to 20261222.6600"
+      "tested": "0.1.17 and 0.1.18 nightlies 20261219.6491 to 20261222.6600",
+      "stars": 88
     },
     {
       "slug": "t3-openbot",
@@ -1728,7 +1789,8 @@
       ],
       "shot": "assets/shots/t3-openbot.jpg",
       "catalog": "T3 Swap",
-      "tested": "0.1.18-nightly.20261221.6574"
+      "tested": "0.1.18-nightly.20261221.6574",
+      "stars": 129
     },
     {
       "slug": "composer-hud",
@@ -1753,7 +1815,8 @@
       ],
       "shot": "assets/shots/composer-hud.jpg",
       "catalog": "T3 Swap",
-      "tested": "0.1.17 and 0.1.18 nightlies 20261219.6491 to 20261223.6656"
+      "tested": "0.1.17 and 0.1.18 nightlies 20261219.6491 to 20261223.6656",
+      "stars": 0
     },
     {
       "slug": "quota-tanks",
@@ -1774,7 +1837,8 @@
       ],
       "shot": "assets/shots/quota-tanks.jpg",
       "catalog": "T3 Swap",
-      "tested": "0.1.16-nightly.20261211.6068"
+      "tested": "0.1.16-nightly.20261211.6068",
+      "stars": 0
     },
     {
       "slug": "live-token-counter",
@@ -1795,7 +1859,8 @@
       ],
       "shot": "assets/shots/live-token-counter.jpg",
       "catalog": "T3 Swap",
-      "tested": "0.1.16-nightly.20261211.6068"
+      "tested": "0.1.16-nightly.20261211.6068",
+      "stars": 0
     },
     {
       "slug": "t3-home",
@@ -1811,7 +1876,8 @@
         ]
       ],
       "shot": "assets/shots/t3-home.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 1
     },
     {
       "slug": "t3c-home",
@@ -1827,7 +1893,8 @@
         ]
       ],
       "shot": "assets/shots/t3c-home.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "t3code-hematite",
@@ -1843,7 +1910,8 @@
         ]
       ],
       "shot": "assets/shots/t3code-hematite.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "t3-custom-ui",
@@ -1859,7 +1927,8 @@
         ]
       ],
       "shot": "assets/shots/t3-custom-ui.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 1
     },
     {
       "slug": "agent-horizon",
@@ -1875,7 +1944,8 @@
         ]
       ],
       "shot": "assets/shots/agent-horizon.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 1
     },
     {
       "slug": "t3code-panes",
@@ -1891,7 +1961,8 @@
         ]
       ],
       "shot": "assets/shots/t3code-panes.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 1
     },
     {
       "slug": "mocha",
@@ -1907,7 +1978,8 @@
         ]
       ],
       "shot": "assets/shots/mocha.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "tots",
@@ -1923,7 +1995,8 @@
         ]
       ],
       "shot": null,
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "copper-code",
@@ -1939,7 +2012,8 @@
         ]
       ],
       "shot": "assets/shots/copper-code.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "dancorreia-vim",
@@ -1955,7 +2029,8 @@
         ]
       ],
       "shot": "assets/shots/dancorreia-vim.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 2
     },
     {
       "slug": "clave",
@@ -1971,7 +2046,8 @@
         ]
       ],
       "shot": "assets/shots/clave.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "t3-frontend-ashx",
@@ -1987,7 +2063,8 @@
         ]
       ],
       "shot": "assets/shots/t3-frontend-ashx.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "t3code-f8y-ui",
@@ -2003,7 +2080,8 @@
         ]
       ],
       "shot": null,
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "melvynx-custom",
@@ -2019,7 +2097,8 @@
         ]
       ],
       "shot": null,
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 22
     },
     {
       "slug": "t3code-extras",
@@ -2035,7 +2114,8 @@
         ]
       ],
       "shot": null,
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 2
     },
     {
       "slug": "sidebar-profiles",
@@ -2055,7 +2135,8 @@
         ]
       ],
       "shot": "assets/shots/sidebar-profiles.jpg",
-      "catalog": "swapUI"
+      "catalog": "swapUI",
+      "stars": 2
     },
     {
       "slug": "thread-bar",
@@ -2075,7 +2156,8 @@
         ]
       ],
       "shot": "assets/shots/thread-bar.jpg",
-      "catalog": "swapUI"
+      "catalog": "swapUI",
+      "stars": 0
     },
     {
       "slug": "workspace-tabs",
@@ -2095,7 +2177,8 @@
         ]
       ],
       "shot": "assets/shots/workspace-tabs.jpg",
-      "catalog": "swapUI"
+      "catalog": "swapUI",
+      "stars": 0
     },
     {
       "slug": "t3code-tps",
@@ -2111,7 +2194,8 @@
         ]
       ],
       "shot": null,
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "t3-youtube-music",
@@ -2127,7 +2211,8 @@
         ]
       ],
       "shot": null,
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "t3codeplus",
@@ -2143,7 +2228,8 @@
         ]
       ],
       "shot": "assets/shots/t3codeplus.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "t3code-plugins",
@@ -2159,7 +2245,8 @@
         ]
       ],
       "shot": "assets/shots/t3code-plugins.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 1
     },
     {
       "slug": "t3-board",
@@ -2175,7 +2262,8 @@
         ]
       ],
       "shot": "assets/shots/t3-board.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 1
     },
     {
       "slug": "t3-panels",
@@ -2191,7 +2279,8 @@
         ]
       ],
       "shot": "assets/shots/t3-panels.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "lane-office",
@@ -2207,7 +2296,8 @@
         ]
       ],
       "shot": "assets/shots/lane-office.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 2
     },
     {
       "slug": "remix",
@@ -2223,7 +2313,8 @@
         ]
       ],
       "shot": "assets/shots/remix.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 3
     },
     {
       "slug": "super-nono",
@@ -2239,7 +2330,8 @@
         ]
       ],
       "shot": "assets/shots/super-nono.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 3
     },
     {
       "slug": "hokusai",
@@ -2255,7 +2347,8 @@
         ]
       ],
       "shot": "assets/shots/hokusai.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 1
     },
     {
       "slug": "altamar",
@@ -2271,7 +2364,8 @@
         ]
       ],
       "shot": "assets/shots/altamar.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 1
     },
     {
       "slug": "dexter",
@@ -2287,7 +2381,8 @@
         ]
       ],
       "shot": "assets/shots/dexter.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "pacman",
@@ -2303,7 +2398,8 @@
         ]
       ],
       "shot": null,
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 3
     },
     {
       "slug": "golden-spring",
@@ -2319,7 +2415,8 @@
         ]
       ],
       "shot": "assets/shots/golden-spring.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 2
     },
     {
       "slug": "gargantua",
@@ -2335,7 +2432,8 @@
         ]
       ],
       "shot": "assets/shots/gargantua.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "kanagawa",
@@ -2351,7 +2449,8 @@
         ]
       ],
       "shot": "assets/shots/kanagawa.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "model-companions",
@@ -2367,7 +2466,8 @@
         ]
       ],
       "shot": "assets/shots/model-companions.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 14
     },
     {
       "slug": "pixel-horizons",
@@ -2383,7 +2483,8 @@
         ]
       ],
       "shot": "assets/shots/pixel-horizons.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "rtech-themes",
@@ -2399,7 +2500,8 @@
         ]
       ],
       "shot": null,
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "yuzu",
@@ -2415,7 +2517,8 @@
         ]
       ],
       "shot": "assets/shots/yuzu.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "torchlight",
@@ -2431,7 +2534,8 @@
         ]
       ],
       "shot": "assets/shots/torchlight.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "t3codex",
@@ -2447,7 +2551,8 @@
         ]
       ],
       "shot": "assets/shots/t3codex.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "grand-theft-code-dark",
@@ -2463,7 +2568,8 @@
         ]
       ],
       "shot": "assets/shots/grand-theft-code-dark.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "t3-arc",
@@ -2479,7 +2585,8 @@
         ]
       ],
       "shot": "assets/shots/t3-arc.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 1
     },
     {
       "slug": "sidebar-sections",
@@ -2495,7 +2602,8 @@
         ]
       ],
       "shot": "assets/shots/sidebar-sections.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 1
     },
     {
       "slug": "animated-converter",
@@ -2511,7 +2619,8 @@
         ]
       ],
       "shot": "assets/shots/animated-converter.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "modern-themes",
@@ -2527,7 +2636,8 @@
         ]
       ],
       "shot": "assets/shots/modern-themes.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "snowfall",
@@ -2543,7 +2653,8 @@
         ]
       ],
       "shot": "assets/shots/snowfall.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "kiln",
@@ -2559,7 +2670,8 @@
         ]
       ],
       "shot": null,
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "snow",
@@ -2575,7 +2687,8 @@
         ]
       ],
       "shot": "assets/shots/snow.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "ascii-themes",
@@ -2591,7 +2704,8 @@
         ]
       ],
       "shot": null,
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "sixth-street",
@@ -2607,7 +2721,8 @@
         ]
       ],
       "shot": "assets/shots/sixth-street.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "matrix",
@@ -2623,7 +2738,8 @@
         ]
       ],
       "shot": "assets/shots/matrix.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "astra",
@@ -2639,7 +2755,8 @@
         ]
       ],
       "shot": null,
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "charcoal",
@@ -2655,7 +2772,8 @@
         ]
       ],
       "shot": "assets/shots/charcoal.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "t3code-studio",
@@ -2671,7 +2789,8 @@
         ]
       ],
       "shot": "assets/shots/t3code-studio.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 6
     },
     {
       "slug": "material-dynamic",
@@ -2687,7 +2806,8 @@
         ]
       ],
       "shot": "assets/shots/material-dynamic.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "antigravity",
@@ -2703,7 +2823,8 @@
         ]
       ],
       "shot": null,
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "terminal-themes",
@@ -2719,7 +2840,8 @@
         ]
       ],
       "shot": null,
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "streak-themes",
@@ -2735,7 +2857,8 @@
         ]
       ],
       "shot": "assets/shots/streak-themes.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "ember-nyx",
@@ -2751,7 +2874,8 @@
         ]
       ],
       "shot": "assets/shots/ember-nyx.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "refurnish",
@@ -2771,7 +2895,8 @@
         ]
       ],
       "shot": "assets/shots/refurnish.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 154
     },
     {
       "slug": "t3-clawd",
@@ -2795,7 +2920,8 @@
       "tags": [
         "app",
         "minimal"
-      ]
+      ],
+      "stars": 189
     },
     {
       "slug": "moonlit-sands",
@@ -2818,7 +2944,8 @@
       "catalog": "T3 Swap",
       "tags": [
         "nature"
-      ]
+      ],
+      "stars": 9
     },
     {
       "slug": "artlab",
@@ -2842,7 +2969,8 @@
       "tags": [
         "editor",
         "minimal"
-      ]
+      ],
+      "stars": 6
     },
     {
       "slug": "verdigris",
@@ -2866,7 +2994,8 @@
       "tags": [
         "editor",
         "minimal"
-      ]
+      ],
+      "stars": 3
     },
     {
       "slug": "frosted",
@@ -2890,7 +3019,8 @@
       "tags": [
         "glass",
         "colorful"
-      ]
+      ],
+      "stars": 2
     },
     {
       "slug": "nov-pax-fuchsia-mint",
@@ -2915,7 +3045,8 @@
         "pixel",
         "glass",
         "animated"
-      ]
+      ],
+      "stars": 1
     },
     {
       "slug": "mac-studio-and-liquid-glass",
@@ -2940,7 +3071,8 @@
         "minimal",
         "glass",
         "app"
-      ]
+      ],
+      "stars": 1
     },
     {
       "slug": "vertical",
@@ -2963,7 +3095,8 @@
       "tags": [
         "app",
         "colorful"
-      ]
+      ],
+      "stars": 1
     },
     {
       "slug": "sublime-monokai",
@@ -2986,7 +3119,8 @@
       "catalog": "T3 Swap",
       "tags": [
         "editor"
-      ]
+      ],
+      "stars": 1
     },
     {
       "slug": "mocha-glass",
@@ -3010,7 +3144,8 @@
         "glass",
         "animated",
         "editor"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "rem-rain-garden",
@@ -3035,7 +3170,8 @@
         "anime",
         "art",
         "nature"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "deep-field",
@@ -3060,7 +3196,8 @@
         "pixel",
         "space",
         "animated"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "bolalabs",
@@ -3083,7 +3220,8 @@
       "catalog": "T3 Swap",
       "tags": [
         "minimal"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "hiro-happy-millefeuille",
@@ -3129,7 +3267,8 @@
       "tags": [
         "minimal",
         "app"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "quadeca-vanisher-night",
@@ -3154,7 +3293,8 @@
         "nature",
         "animated",
         "art"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "pearl",
@@ -3177,7 +3317,8 @@
       "tags": [
         "minimal",
         "glass"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "w-seasons",
@@ -3202,7 +3343,8 @@
         "seasonal",
         "animated",
         "anime"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "event-horizon-stipple",
@@ -3227,7 +3369,8 @@
         "space",
         "retro",
         "art"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "cursor",
@@ -3250,7 +3393,8 @@
       "tags": [
         "app",
         "minimal"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "hitbox",
@@ -3273,7 +3417,8 @@
       "tags": [
         "game",
         "animated"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "claude-desktop",
@@ -3296,7 +3441,8 @@
       "tags": [
         "app",
         "minimal"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "golden-field",
@@ -3321,7 +3467,8 @@
         "pixel",
         "nature",
         "art"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "berserk-eclipse",
@@ -3344,7 +3491,8 @@
       "tags": [
         "anime",
         "art"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "noir-nights-and-pixel-quest",
@@ -3368,7 +3516,8 @@
         "pixel",
         "animated",
         "game"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "azi-animated-ascii-themes",
@@ -3393,7 +3542,8 @@
         "animated",
         "space",
         "art"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "cc-the-claude-code-desktop-look",
@@ -3416,7 +3566,8 @@
       "tags": [
         "app",
         "minimal"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "neon",
@@ -3440,7 +3591,8 @@
         "colorful",
         "animated",
         "retro"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "nyx-night-sky-themes",
@@ -3465,7 +3617,8 @@
         "space",
         "glass",
         "seasonal"
-      ]
+      ],
+      "stars": 124
     },
     {
       "slug": "cloudbreaker",
@@ -3489,7 +3642,8 @@
       "tags": [
         "nature",
         "glass"
-      ]
+      ],
+      "stars": 49
     },
     {
       "slug": "jh-pixel-worlds",
@@ -3513,7 +3667,8 @@
       "tags": [
         "pixel",
         "animated"
-      ]
+      ],
+      "stars": 8
     },
     {
       "slug": "faceplate",
@@ -3536,7 +3691,8 @@
       "catalog": "T3 Swap",
       "tags": [
         "retro"
-      ]
+      ],
+      "stars": 4
     },
     {
       "slug": "pixelstugan-and-julstugan",
@@ -3561,7 +3717,8 @@
         "pixel",
         "animated",
         "seasonal"
-      ]
+      ],
+      "stars": 2
     },
     {
       "slug": "aurora-tty",
@@ -3586,7 +3743,8 @@
         "terminal",
         "glass",
         "space"
-      ]
+      ],
+      "stars": 2
     },
     {
       "slug": "t3-code-smooth",
@@ -3609,7 +3767,8 @@
       "tags": [
         "animated",
         "glass"
-      ]
+      ],
+      "stars": 1
     },
     {
       "slug": "lcars",
@@ -3634,7 +3793,8 @@
         "retro",
         "animated",
         "space"
-      ]
+      ],
+      "stars": 1
     },
     {
       "slug": "lousa",
@@ -3657,7 +3817,8 @@
       "catalog": "T3 Swap",
       "tags": [
         "art"
-      ]
+      ],
+      "stars": 1
     },
     {
       "slug": "moonlit-timberline",
@@ -3682,7 +3843,8 @@
         "nature",
         "animated",
         "high-contrast"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "molt",
@@ -3706,7 +3868,8 @@
       "tags": [
         "app",
         "minimal"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "winui",
@@ -3730,7 +3893,8 @@
       "tags": [
         "app",
         "minimal"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "catthode",
@@ -3754,7 +3918,8 @@
         "terminal",
         "minimal",
         "high-contrast"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "garakuta-road-xp-olive",
@@ -3823,7 +3988,8 @@
       "tags": [
         "retro",
         "animated"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "dave-the-viber",
@@ -3847,7 +4013,8 @@
         "pixel",
         "game",
         "animated"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "claude-warm",
@@ -3870,7 +4037,8 @@
       "tags": [
         "app",
         "minimal"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "matrix-rain",
@@ -3893,7 +4061,8 @@
       "tags": [
         "terminal",
         "high-contrast"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "namiura",
@@ -3917,7 +4086,8 @@
       "tags": [
         "art",
         "nature"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "rex-terminal-look",
@@ -3942,7 +4112,8 @@
         "terminal",
         "glass",
         "app"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "t3-music",
@@ -3966,7 +4137,8 @@
       "tags": [
         "minimal",
         "animated"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "hyper-noir-manga",
@@ -3991,7 +4163,8 @@
         "art",
         "anime",
         "high-contrast"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "aurora-ocean-and-ghibli-scenes",
@@ -4015,7 +4188,8 @@
         "animated",
         "pixel",
         "anime"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "stardew-valley-themes",
@@ -4039,7 +4213,8 @@
       "tags": [
         "game",
         "pixel"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "arbor",
@@ -4061,7 +4236,8 @@
       "catalog": "T3 Swap",
       "tags": [
         "minimal"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "avengers-doomsday",
@@ -4085,7 +4261,8 @@
       "tags": [
         "pixel",
         "glass"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "paradox-and-deep-field",
@@ -4109,7 +4286,8 @@
       "tags": [
         "app",
         "minimal"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "composite",
@@ -4133,7 +4311,8 @@
       "tags": [
         "minimal",
         "high-contrast"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "lablabs",
@@ -4155,7 +4334,8 @@
       "catalog": "T3 Swap",
       "tags": [
         "minimal"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "andronix",
@@ -4177,7 +4357,8 @@
       "catalog": "T3 Swap",
       "tags": [
         "minimal"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "cyberpunk-capri",
@@ -4200,7 +4381,8 @@
       "tags": [
         "anime",
         "colorful"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "t3-aurora-themes",
@@ -4225,7 +4407,8 @@
         "glass",
         "minimal",
         "animated"
-      ]
+      ],
+      "stars": 10
     },
     {
       "slug": "t3-themes-from-t3-theme-studio",
@@ -4250,7 +4433,8 @@
         "colorful",
         "art",
         "animated"
-      ]
+      ],
+      "stars": 8
     },
     {
       "slug": "grain-green",
@@ -4273,7 +4457,8 @@
       "catalog": "T3 Swap",
       "tags": [
         "colorful"
-      ]
+      ],
+      "stars": 4
     },
     {
       "slug": "stillwater",
@@ -4296,7 +4481,8 @@
       "catalog": "T3 Swap",
       "tags": [
         "minimal"
-      ]
+      ],
+      "stars": 2
     },
     {
       "slug": "fmind",
@@ -4319,7 +4505,8 @@
       "catalog": "T3 Swap",
       "tags": [
         "minimal"
-      ]
+      ],
+      "stars": 2
     },
     {
       "slug": "qq-2006-classic",
@@ -4344,7 +4531,8 @@
         "retro",
         "app",
         "glass"
-      ]
+      ],
+      "stars": 1
     },
     {
       "slug": "fresco",
@@ -4369,7 +4557,8 @@
         "art",
         "pixel",
         "glass"
-      ]
+      ],
+      "stars": 1
     },
     {
       "slug": "plotter-halftone-and-19-more",
@@ -4393,7 +4582,8 @@
       "tags": [
         "art",
         "glass"
-      ]
+      ],
+      "stars": 1
     },
     {
       "slug": "deep-space",
@@ -4417,7 +4607,8 @@
       "tags": [
         "space",
         "animated"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "focus-mat",
@@ -4441,7 +4632,8 @@
       "tags": [
         "minimal",
         "animated"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "t3-capi-theme",
@@ -4465,7 +4657,8 @@
       "tags": [
         "pixel",
         "animated"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "codex-style-theme",
@@ -4488,7 +4681,8 @@
       "tags": [
         "app",
         "minimal"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "arrakis",
@@ -4512,7 +4706,8 @@
       "tags": [
         "minimal",
         "animated"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "t3-islands",
@@ -4536,7 +4731,8 @@
       "tags": [
         "editor",
         "app"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "magi-system",
@@ -4560,7 +4756,8 @@
         "anime",
         "terminal",
         "animated"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "happy-millefeuille-gift-hiro-shinosawa",
@@ -4628,7 +4825,8 @@
       "tags": [
         "animated",
         "colorful"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "hyperborea",
@@ -4653,7 +4851,8 @@
         "pixel",
         "nature",
         "animated"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "new-ui",
@@ -4678,7 +4877,8 @@
         "editor",
         "app",
         "minimal"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "pastel-tether-theme",
@@ -4703,7 +4903,8 @@
         "pixel",
         "animated",
         "colorful"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "shadow-system",
@@ -4728,7 +4929,8 @@
         "anime",
         "animated",
         "high-contrast"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "i-love-vibe-tickets",
@@ -4751,7 +4953,8 @@
       "tags": [
         "high-contrast",
         "minimal"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "tidal-glass",
@@ -4774,7 +4977,8 @@
       "tags": [
         "glass",
         "nature"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "citadelle-austin-and-dungeon",
@@ -4799,7 +5003,8 @@
         "pixel",
         "game",
         "animated"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "t3-code-navidad-a-minimal-christmas-theme",
@@ -4823,7 +5028,8 @@
         "seasonal",
         "animated",
         "minimal"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "midnight-squadron",
@@ -4847,7 +5053,8 @@
         "pixel",
         "space",
         "animated"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "monokai-soft-and-omarchy",
@@ -4870,7 +5077,8 @@
       "tags": [
         "editor",
         "minimal"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "jetbrains-islands",
@@ -4895,7 +5103,8 @@
         "editor",
         "app",
         "minimal"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "catppuccin-and-github-themes",
@@ -4919,7 +5128,8 @@
         "editor",
         "app",
         "minimal"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "tool-flow-whack-a-mole",
@@ -4944,7 +5154,8 @@
         "pixel",
         "game",
         "animated"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "parchment-ink",
@@ -4967,7 +5178,8 @@
       "tags": [
         "minimal",
         "editor"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "observepoint-style-themes",
@@ -4991,7 +5203,8 @@
       "tags": [
         "minimal",
         "terminal"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "better-t3",
@@ -5019,7 +5232,8 @@
       "tags": [
         "looks",
         "usage"
-      ]
+      ],
+      "stars": 8
     },
     {
       "slug": "pinned-messages",
@@ -5046,7 +5260,8 @@
       "catalog": "T3 Swap",
       "tags": [
         "chat"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "model-runway",
@@ -5068,7 +5283,8 @@
       "catalog": "T3 Swap",
       "tags": [
         "models"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "project-task-board-in-thread-details",
@@ -5090,7 +5306,8 @@
       "catalog": "T3 Swap",
       "tags": [
         "boards"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "life-world",
@@ -5113,7 +5330,8 @@
       "catalog": "T3 Swap",
       "tags": [
         "boards"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "companion3",
@@ -5136,7 +5354,8 @@
       "tags": [
         "sidebar",
         "boards"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "right-panel-in-its-own-window",
@@ -5158,7 +5377,8 @@
       "catalog": "T3 Swap",
       "tags": [
         "chat"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "compact-status-thread-status-as-an-icon-beside-t",
@@ -5178,7 +5398,8 @@
         ]
       ],
       "shot": "assets/shots/compact-status-thread-status-as-an-icon-beside-t.jpg",
-      "catalog": "T3 Swap"
+      "catalog": "T3 Swap",
+      "stars": 0
     },
     {
       "slug": "dot-moon",
@@ -5207,7 +5428,8 @@
         "sidebar",
         "theme",
         "drag-and-drop"
-      ]
+      ],
+      "stars": 1
     },
     {
       "slug": "sorted-reply",
@@ -5233,7 +5455,8 @@
         "triage",
         "reading",
         "ollama"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "blood-code",
@@ -5259,7 +5482,8 @@
         "wasm",
         "theme",
         "performance"
-      ]
+      ],
+      "stars": 27
     },
     {
       "slug": "focus",
@@ -5283,7 +5507,8 @@
       "tags": [
         "minimal",
         "reading"
-      ]
+      ],
+      "stars": 8
     },
     {
       "slug": "vi3code",
@@ -5309,7 +5534,8 @@
         "keyboard",
         "split-panes",
         "frontend"
-      ]
+      ],
+      "stars": 2
     },
     {
       "slug": "agent-map",
@@ -5335,7 +5561,8 @@
         "side-chats",
         "subagents",
         "workflows"
-      ]
+      ],
+      "stars": 4
     },
     {
       "slug": "voice-call",
@@ -5361,7 +5588,8 @@
         "calls",
         "codex",
         "claude"
-      ]
+      ],
+      "stars": 4
     },
     {
       "slug": "project-shortcuts",
@@ -5388,7 +5616,8 @@
         "projects",
         "macos",
         "linux"
-      ]
+      ],
+      "stars": 0
     },
     {
       "slug": "quadrant-sidebar",
@@ -5404,7 +5633,8 @@
         ]
       ],
       "shot": "assets/shots/quadrant-sidebar.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "voice-companion",
@@ -5419,7 +5649,8 @@
           "https://github.com/erkamkavak/voice-companion"
         ]
       ],
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 3
     },
     {
       "slug": "t3-captains-dashflynn",
@@ -5434,7 +5665,8 @@
           "https://github.com/dashflynn/t3-captains"
         ]
       ],
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "t3-usage-sidebar",
@@ -5450,7 +5682,8 @@
         ]
       ],
       "shot": "assets/shots/t3-usage-sidebar.png",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 1
     },
     {
       "slug": "dave93-themes",
@@ -5466,7 +5699,8 @@
         ]
       ],
       "shot": "assets/shots/dave93-themes.jpg",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 2
     },
     {
       "slug": "pixel-quest",
@@ -5482,7 +5716,8 @@
         ]
       ],
       "shot": "assets/shots/pixel-quest.png",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 17
     },
     {
       "slug": "acid-wave",
@@ -5498,7 +5733,8 @@
         ]
       ],
       "shot": "assets/shots/acid-wave.png",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 3
     },
     {
       "slug": "acid-01",
@@ -5514,7 +5750,8 @@
         ]
       ],
       "shot": "assets/shots/acid-01.png",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 2
     },
     {
       "slug": "quiet-orbit",
@@ -5529,7 +5766,8 @@
           "https://github.com/sea-gold/t3code-quiet-orbit"
         ]
       ],
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "parley",
@@ -5545,7 +5783,8 @@
         ]
       ],
       "shot": "assets/shots/parley.png",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 3
     },
     {
       "slug": "summit-screensaver",
@@ -5561,7 +5800,8 @@
         ]
       ],
       "shot": "assets/shots/summit-screensaver.png",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 0
     },
     {
       "slug": "t3code-extensions",
@@ -5577,7 +5817,8 @@
         ]
       ],
       "shot": "assets/shots/t3code-extensions.png",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 26
     },
     {
       "slug": "t3x-desk-pets",
@@ -5593,7 +5834,8 @@
         ]
       ],
       "shot": "assets/shots/t3x-desk-pets.png",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 2
     },
     {
       "slug": "t3x-edge-glow",
@@ -5609,7 +5851,8 @@
         ]
       ],
       "shot": "assets/shots/t3x-edge-glow.png",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 3
     },
     {
       "slug": "t3x-effort-slider",
@@ -5625,7 +5868,8 @@
         ]
       ],
       "shot": "assets/shots/t3x-effort-slider.png",
-      "catalog": "Community"
+      "catalog": "Community",
+      "stars": 3
     }
   ],
   "spotted": [

@@ -1,7 +1,7 @@
 // Reads data.json and renders the gallery. Third-party text is only ever set as text, never as HTML.
 const $ = (s) => document.querySelector(s);
 const KINDS = [["all", "Everything"], ["frontend", "Frontends"], ["component", "Components"], ["theme", "Themes"], ["spotted", "Spotted, no code"]];
-const state = { kind: "all", q: "", tag: "", sort: "default", pics: false };
+const state = { kind: "all", q: "", tag: "", sort: "stars", pics: false };
 let items = [], shown = [], current = null;
 
 const el = (tag, props = {}, ...kids) => {
@@ -16,12 +16,12 @@ const thumb = (shot) => shot.replace("assets/shots/", "assets/thumbs/").replace(
 function normalise(data) {
   const projects = data.entries.map((e, i) => ({
     id: e.slug, i, kind: e.kind, title: e.title, author: e.author, desc: e.desc, shot: e.shot,
-    tags: e.tags || [], source: e.catalog, tested: e.tested,
+    stars: e.stars || 0, tags: e.tags || [], source: e.catalog, tested: e.tested,
     links: e.links?.length ? e.links : [["Source", e.repo]],
   }));
   const spotted = data.spotted.map((s, i) => ({
     id: "spotted-" + s.handle, i: data.entries.length + i, kind: "spotted", title: s.title, author: "@" + s.handle,
-    desc: s.caption, shot: s.shot, tags: [], source: "Spotted",
+    desc: s.caption, shot: s.shot, stars: 0, tags: [], source: "Spotted",
     links: [["Original post", s.url], ...(s.writeup ? [["Write-up", s.writeup]] : [])],
   }));
   return [...projects, ...spotted].map((x) => ({
@@ -29,9 +29,8 @@ function normalise(data) {
   }));
 }
 
-const rank = { frontend: 0, component: 1, theme: 2, spotted: 3 };
 const order = {
-  default: (a, b) => (b.id === "better-t3") - (a.id === "better-t3") || rank[a.kind] - rank[b.kind] || !a.shot - !b.shot || a.i - b.i,
+  stars: (a, b) => b.stars - a.stars || !a.shot - !b.shot || a.i - b.i,
   new: (a, b) => b.i - a.i,
   az: (a, b) => a.title.localeCompare(b.title),
 };
@@ -51,7 +50,7 @@ function card(x) {
   return el("li", { className: "card" }, el("a", { href: "#" + x.id },
     frame,
     el("h2", { textContent: x.title }),
-    el("p", { className: "meta", textContent: `${x.author} / ${x.kind}` }),
+    el("p", { className: "meta", textContent: `${x.author} / ${x.kind}` }, x.stars && el("span", { className: "stars", textContent: `★ ${x.stars}`, title: "GitHub stars" })),
     el("p", { className: "desc", textContent: x.desc })));
 }
 
@@ -75,7 +74,7 @@ function open() {
   $("#d-body").replaceChildren(...[
     x.shot && el("img", { src: x.shot, alt: `Screenshot of ${x.title}` }),
     el("h2", { id: "d-title", textContent: x.title }),
-    el("p", { className: "meta", textContent: [x.author, x.kind, x.source && "listed in " + x.source, x.tested && "tested on " + x.tested].filter(Boolean).join(" / ") }),
+    el("p", { className: "meta", textContent: [x.author, x.kind, x.stars && x.stars + " GitHub stars", x.source && "listed in " + x.source, x.tested && "tested on " + x.tested].filter(Boolean).join(" / ") }),
     el("p", { textContent: x.desc }),
     el("ul", { className: "links" }, ...x.links.map(([label, url]) => el("li", {}, out(label, url)))),
   ].filter(Boolean));
