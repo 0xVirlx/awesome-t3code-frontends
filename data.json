@@ -2772,6 +2772,2860 @@
       ],
       "shot": "assets/shots/refurnish.jpg",
       "catalog": "Community"
+    },
+    {
+      "slug": "t3-clawd",
+      "title": "T3 Clawd",
+      "author": "@rohit3a",
+      "kind": "theme",
+      "desc": "Warm charcoal and clay orange in the spirit of Claude, with a reworked sidebar, a big New chat button and a live work timer.",
+      "repo": "https://github.com/rohit3a/t3-clawd",
+      "links": [
+        [
+          "Source",
+          "https://github.com/rohit3a/t3-clawd"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/t3-clawd"
+        ]
+      ],
+      "shot": "assets/shots/t3-clawd.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "app",
+        "minimal"
+      ]
+    },
+    {
+      "slug": "moonlit-sands",
+      "title": "Moonlit Sands",
+      "author": "@Korrin-F",
+      "kind": "theme",
+      "desc": "Deep night-sky blue with moonlit sand text and a golden accent, inspired by the Arizona desert under a harvest moon.",
+      "repo": "https://github.com/Korrin-F/omarchy-moonlit-sands-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Korrin-F/omarchy-moonlit-sands-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/moonlit-sands"
+        ]
+      ],
+      "shot": "assets/shots/moonlit-sands.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "slug": "artlab",
+      "title": "ArtLab",
+      "author": "@ArthurDanjou",
+      "kind": "theme",
+      "desc": "A calm code palette in light and dark that blends the clarity of Vitesse with the cozy tones of Catppuccin.",
+      "repo": "https://github.com/ArthurDanjou/theme-artlab",
+      "links": [
+        [
+          "Source",
+          "https://github.com/ArthurDanjou/theme-artlab"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/artlab"
+        ]
+      ],
+      "shot": "assets/shots/artlab.jpg",
+      "catalog": "T3 Swap",
+      "tags": [
+        "editor",
+        "minimal"
+      ]
+    },
+    {
+      "slug": "verdigris",
+      "title": "Verdigris",
+      "author": "@mr-karan",
+      "kind": "theme",
+      "desc": "Grey-green stone surfaces with a patina green accent and touches of copper, in a light and a dark version.",
+      "repo": "https://github.com/mr-karan/verdigris",
+      "links": [
+        [
+          "Source",
+          "https://github.com/mr-karan/verdigris"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/verdigris"
+        ]
+      ],
+      "shot": "assets/shots/verdigris.png",
+      "catalog": "T3 Swap",
+      "tags": [
+        "editor",
+        "minimal"
+      ]
+    },
+    {
+      "slug": "frosted",
+      "title": "Frosted",
+      "author": "@PranavG19",
+      "kind": "theme",
+      "desc": "Six frosted glass themes with soft blurred color behind every panel: blue and teal, violet, green, amber, grey, and one pale light version.",
+      "repo": "https://github.com/PranavG19/t3-frosted-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/PranavG19/t3-frosted-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/frosted"
+        ]
+      ],
+      "shot": "assets/shots/frosted.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "glass",
+        "colorful"
+      ]
+    },
+    {
+      "slug": "nov-pax-fuchsia-mint",
+      "title": "Nov Pax Fuchsia Mint",
+      "author": "@leviathofnoesia",
+      "kind": "theme",
+      "desc": "A pixel-art solarpunk valley with windmills, farms and an airship behind glass panels, with fuchsia and mint accents.",
+      "repo": "https://github.com/leviathofnoesia/T3Themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/leviathofnoesia/T3Themes"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/nov-pax-fuchsia-mint"
+        ]
+      ],
+      "shot": "assets/shots/nov-pax-fuchsia-mint.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "pixel",
+        "glass",
+        "animated"
+      ]
+    },
+    {
+      "slug": "mac-studio-and-liquid-glass",
+      "title": "Mac Studio and Liquid Glass",
+      "author": "@EmmadUsmani",
+      "kind": "theme",
+      "desc": "Two macOS-inspired looks, matte graphite and translucent glass, each with blue or sea green message bubbles.",
+      "repo": "https://github.com/EmmadUsmani/t3-themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/EmmadUsmani/t3-themes"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/mac-studio-and-liquid-glass"
+        ]
+      ],
+      "shot": "assets/shots/mac-studio-and-liquid-glass.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "minimal",
+        "glass",
+        "app"
+      ]
+    },
+    {
+      "slug": "vertical",
+      "title": "Vertical",
+      "author": "@LuiiHer",
+      "kind": "theme",
+      "desc": "Arc Browser-inspired colors: smoky emerald with mint or coral blush in Vertical, midnight slate or icy cyan in Vertical Frost.",
+      "repo": "https://github.com/LuiiHer/t3code-themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/LuiiHer/t3code-themes"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/vertical"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "app",
+        "colorful"
+      ]
+    },
+    {
+      "slug": "sublime-monokai",
+      "title": "Sublime Monokai",
+      "author": "@SaqibZafar",
+      "kind": "theme",
+      "desc": "Neutral charcoal or warm off-white with the classic Monokai green, cyan, pink, orange and yellow accents.",
+      "repo": "https://github.com/SaqibZafar/t3-code-monokai-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/SaqibZafar/t3-code-monokai-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/sublime-monokai"
+        ]
+      ],
+      "shot": "assets/shots/sublime-monokai.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "editor"
+      ]
+    },
+    {
+      "slug": "mocha-glass",
+      "title": "Mocha Glass",
+      "author": "@DavidHiFi",
+      "kind": "theme",
+      "desc": "Catppuccin Mocha colors with floating rounded side panels, grey edges that turn blue or mauve, and a glow around the message box.",
+      "repo": "https://github.com/DavidHiFi/MochaGlass-T3Code",
+      "links": [
+        [
+          "Source",
+          "https://github.com/DavidHiFi/MochaGlass-T3Code"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/mocha-glass"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "glass",
+        "animated",
+        "editor"
+      ]
+    },
+    {
+      "slug": "rem-rain-garden",
+      "title": "Rem Rain Garden",
+      "author": "@NaukiWang",
+      "kind": "theme",
+      "desc": "Rem from Re:Zero reading beside a rainy arched window, in misty blue for light mode and moonlit slate for dark mode.",
+      "repo": "https://github.com/NaukiWang/t3code-rem-rain-garden",
+      "links": [
+        [
+          "Source",
+          "https://github.com/NaukiWang/t3code-rem-rain-garden"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/rem-rain-garden"
+        ]
+      ],
+      "shot": "assets/shots/rem-rain-garden.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "anime",
+        "art",
+        "nature"
+      ]
+    },
+    {
+      "slug": "deep-field",
+      "title": "Deep Field",
+      "author": "@StivenKN",
+      "kind": "theme",
+      "desc": "A true black pixel-art space scene with a ringed planet, a moon, twinkling stars, a rocket and city lights on the horizon.",
+      "repo": "https://github.com/StivenKN/t3code-deep-field",
+      "links": [
+        [
+          "Source",
+          "https://github.com/StivenKN/t3code-deep-field"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/deep-field"
+        ]
+      ],
+      "shot": "assets/shots/deep-field.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "pixel",
+        "space",
+        "animated"
+      ]
+    },
+    {
+      "slug": "bolalabs",
+      "title": "BolaLabs",
+      "author": "@brunobola-portfolio",
+      "kind": "theme",
+      "desc": "Quiet navy and slate with a lime accent, where color marks thread state, usage limits and how full the context is.",
+      "repo": "https://github.com/brunobola-portfolio/bolalabs-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/brunobola-portfolio/bolalabs-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/bolalabs"
+        ]
+      ],
+      "shot": "assets/shots/bolalabs.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "minimal"
+      ]
+    },
+    {
+      "slug": "hiro-happy-millefeuille",
+      "title": "Hiro Happy Millefeuille",
+      "author": "@ih8eay-toska",
+      "kind": "theme",
+      "desc": "Blush cream or dark chocolate with strawberry red accents, a pastry lattice pattern and faded art of Hiro Shinosawa.",
+      "repo": "https://github.com/ih8eay-toska/hiro-happy-millefeuille-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/ih8eay-toska/hiro-happy-millefeuille-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/hiro-happy-millefeuille"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "anime",
+        "art"
+      ]
+    },
+    {
+      "slug": "mimocode",
+      "title": "MiMoCode",
+      "author": "@jadmadi",
+      "kind": "theme",
+      "desc": "Plain black or white surfaces with a bright orange accent and orange-led code colors.",
+      "repo": "https://github.com/jadmadi/t3-mimoCode-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/jadmadi/t3-mimoCode-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/mimocode"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "minimal",
+        "app"
+      ]
+    },
+    {
+      "slug": "quadeca-vanisher-night",
+      "title": "Quadeca Vanisher Night",
+      "author": "@maherr",
+      "kind": "theme",
+      "desc": "A lighthouse beam sweeps slowly over dark blue water under a starry sky, a fan theme for a Quadeca film.",
+      "repo": "https://github.com/maherr/t3-lighthouse",
+      "links": [
+        [
+          "Source",
+          "https://github.com/maherr/t3-lighthouse"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/quadeca-vanisher-night"
+        ]
+      ],
+      "shot": "assets/shots/quadeca-vanisher-night.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "nature",
+        "animated",
+        "art"
+      ]
+    },
+    {
+      "slug": "pearl",
+      "title": "Pearl",
+      "author": "@timamz",
+      "kind": "theme",
+      "desc": "A silver light mode and a blue-grey dark mode with a full-height sidebar and frosted menus.",
+      "repo": "https://github.com/timamz/pearl-for-t3",
+      "links": [
+        [
+          "Source",
+          "https://github.com/timamz/pearl-for-t3"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/pearl"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "minimal",
+        "glass"
+      ]
+    },
+    {
+      "slug": "w-seasons",
+      "title": "W Seasons",
+      "author": "@wanony",
+      "kind": "theme",
+      "desc": "Four seasonal themes with snow, petals, fireflies or leaves, and a tiny chibi mascot on the message box that changes with the AI model.",
+      "repo": "https://github.com/wanony/w-t3-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/wanony/w-t3-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/w-seasons"
+        ]
+      ],
+      "shot": "assets/shots/w-seasons.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "seasonal",
+        "animated",
+        "anime"
+      ]
+    },
+    {
+      "slug": "event-horizon-stipple",
+      "title": "Event Horizon Stipple",
+      "author": "@8heart-under-blade",
+      "kind": "theme",
+      "desc": "Near-black olive tones with pale accents and a black hole drawn in tiny dots behind the chat.",
+      "repo": "https://github.com/8heart-under-blade/T3code_themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/8heart-under-blade/T3code_themes"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/event-horizon-stipple"
+        ]
+      ],
+      "shot": "assets/shots/event-horizon-stipple.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "space",
+        "retro",
+        "art"
+      ]
+    },
+    {
+      "slug": "cursor",
+      "title": "Cursor",
+      "author": "@Blueemi",
+      "kind": "theme",
+      "desc": "Flat, quiet surfaces that copy Cursor's agent window, with one-line threads, folder icons and a pill-shaped message box.",
+      "repo": "https://github.com/Blueemi/t3-cursor-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Blueemi/t3-cursor-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/cursor"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "app",
+        "minimal"
+      ]
+    },
+    {
+      "slug": "hitbox",
+      "title": "Hitbox",
+      "author": "@HitBox38",
+      "kind": "theme",
+      "desc": "A game-editor look with charcoal panels, cyan accents, a drifting grid and dashed collision boxes that react as you hover and click.",
+      "repo": "https://github.com/HitBox38/t3-hitbox-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/HitBox38/t3-hitbox-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/hitbox"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "game",
+        "animated"
+      ]
+    },
+    {
+      "slug": "claude-desktop",
+      "title": "Claude Desktop",
+      "author": "@KevinXC5",
+      "kind": "theme",
+      "desc": "Warm charcoal or parchment with terracotta accents, serif replies and a colorful bar for picking the reasoning level.",
+      "repo": "https://github.com/KevinXC5/t3code-claude-desktop-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/KevinXC5/t3code-claude-desktop-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/claude-desktop"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "app",
+        "minimal"
+      ]
+    },
+    {
+      "slug": "golden-field",
+      "title": "Golden Field",
+      "author": "@Muzammil-Bit",
+      "kind": "theme",
+      "desc": "A painted wheat field at dusk in chunky pixels, behind frosted indigo panels with amber and gold accents.",
+      "repo": "https://github.com/Muzammil-Bit/t3code-golden-field-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Muzammil-Bit/t3code-golden-field-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/golden-field"
+        ]
+      ],
+      "shot": "assets/shots/golden-field.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "pixel",
+        "nature",
+        "art"
+      ]
+    },
+    {
+      "slug": "berserk-eclipse",
+      "title": "Berserk Eclipse",
+      "author": "@Shryansh107",
+      "kind": "theme",
+      "desc": "Dark charcoal with crimson accents and bone-colored text; the illustrated version adds a drawing of Guts under a red eclipse.",
+      "repo": "https://github.com/Shryansh107/t3-code-berserk-themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Shryansh107/t3-code-berserk-themes"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/berserk-eclipse"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "anime",
+        "art"
+      ]
+    },
+    {
+      "slug": "noir-nights-and-pixel-quest",
+      "title": "Noir Nights and Pixel Quest",
+      "author": "@acalexanderac",
+      "kind": "theme",
+      "desc": "Two dark pixel-art scenes: a night city with moon, stars and a cat, and a purple fantasy land with crystals and a castle.",
+      "repo": "https://github.com/acalexanderac/T3-themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/acalexanderac/T3-themes"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/noir-nights-and-pixel-quest"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "pixel",
+        "animated",
+        "game"
+      ]
+    },
+    {
+      "slug": "azi-animated-ascii-themes",
+      "title": "Azi Animated ASCII Themes",
+      "author": "@azixxxxx",
+      "kind": "theme",
+      "desc": "Eight dark scenes drawn in glowing dots and characters, such as a dusk mountain road, a turning Earth, Saturn and a black hole.",
+      "repo": "https://github.com/azixxxxx/azi-t3-themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/azixxxxx/azi-t3-themes"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/azi-animated-ascii-themes"
+        ]
+      ],
+      "shot": "assets/shots/azi-animated-ascii-themes.jpg",
+      "catalog": "T3 Swap",
+      "tags": [
+        "animated",
+        "space",
+        "art"
+      ]
+    },
+    {
+      "slug": "cc-the-claude-code-desktop-look",
+      "title": "CC, the Claude Code desktop look",
+      "author": "@dnlvskey",
+      "kind": "theme",
+      "desc": "Neutral greys with an orange accent, serif replies and flat surfaces without glass, after the Claude Code desktop app.",
+      "repo": "https://github.com/dnlvskey/t3code-cc-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/dnlvskey/t3code-cc-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/cc-the-claude-code-desktop-look"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "app",
+        "minimal"
+      ]
+    },
+    {
+      "slug": "neon",
+      "title": "Neon",
+      "author": "@itsthecsguy",
+      "kind": "theme",
+      "desc": "Smoky brown-black with glowing neon orange and a message box that softly pulses like a neon tube, plus a warm light version.",
+      "repo": "https://github.com/itsthecsguy/t3code-neon-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/itsthecsguy/t3code-neon-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/neon"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "colorful",
+        "animated",
+        "retro"
+      ]
+    },
+    {
+      "slug": "nyx-night-sky-themes",
+      "title": "Nyx night sky themes",
+      "author": "@Deepusleepy",
+      "kind": "theme",
+      "desc": "A dark night sky with a purple aurora drawn in tiny glowing LED dots, behind see-through panels. Includes a snowy Christmas version.",
+      "repo": "https://github.com/Deepusleepy/t3-nyx-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Deepusleepy/t3-nyx-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/nyx-night-sky-themes"
+        ]
+      ],
+      "shot": "assets/shots/nyx-night-sky-themes.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "space",
+        "glass",
+        "seasonal"
+      ]
+    },
+    {
+      "slug": "cloudbreaker",
+      "title": "Cloudbreaker",
+      "author": "@Haaris-7",
+      "kind": "theme",
+      "desc": "A dark theme over a photo of clouds and mountains, with see-through dark glass panels and muted blue-grey accents.",
+      "repo": "https://github.com/Haaris-7/Cloudbreaker",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Haaris-7/Cloudbreaker"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/cloudbreaker"
+        ]
+      ],
+      "shot": "assets/shots/cloudbreaker.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "nature",
+        "glass"
+      ]
+    },
+    {
+      "slug": "jh-pixel-worlds",
+      "title": "JH pixel worlds",
+      "author": "@bigmoumou",
+      "kind": "theme",
+      "desc": "Eight animated pixel-art worlds, from a moonlit pirate harbor and a neon alley to a snowy town and a rainy cafe.",
+      "repo": "https://github.com/bigmoumou/JH-T3-Code-Themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/bigmoumou/JH-T3-Code-Themes"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/jh-pixel-worlds"
+        ]
+      ],
+      "shot": "assets/shots/jh-pixel-worlds.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "pixel",
+        "animated"
+      ]
+    },
+    {
+      "slug": "faceplate",
+      "title": "Faceplate",
+      "author": "@ericzwu",
+      "kind": "theme",
+      "desc": "Looks like a piece of hardware: a satin plastic shell, the chat on a screen behind a bezel, and keys, faders and slide switches.",
+      "repo": "https://github.com/ericzwu/t3-faceplate-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/ericzwu/t3-faceplate-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/faceplate"
+        ]
+      ],
+      "shot": "assets/shots/faceplate.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "retro"
+      ]
+    },
+    {
+      "slug": "pixelstugan-and-julstugan",
+      "title": "Pixelstugan and Julstugan",
+      "author": "@Adenholm",
+      "kind": "theme",
+      "desc": "A log cabin in a snowy forest at night, in animated pixel art with string lights and falling snow. One version is dressed for Christmas.",
+      "repo": "https://github.com/Adenholm/t3code-themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Adenholm/t3code-themes"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/pixelstugan-and-julstugan"
+        ]
+      ],
+      "shot": "assets/shots/pixelstugan-and-julstugan.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "pixel",
+        "animated",
+        "seasonal"
+      ]
+    },
+    {
+      "slug": "aurora-tty",
+      "title": "Aurora TTY",
+      "author": "@bon4to",
+      "kind": "theme",
+      "desc": "A green and cyan pixel aurora over a black, terminal-style background, with see-through glass panels.",
+      "repo": "https://github.com/bon4to/t3-aurora-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/bon4to/t3-aurora-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/aurora-tty"
+        ]
+      ],
+      "shot": "assets/shots/aurora-tty.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "terminal",
+        "glass",
+        "space"
+      ]
+    },
+    {
+      "slug": "t3-code-smooth",
+      "title": "T3 Code Smooth",
+      "author": "@PeterNiu7403",
+      "kind": "theme",
+      "desc": "A calm look with soft background glows and a flowing light around the message box, in light and dark.",
+      "repo": "https://github.com/PeterNiu7403/T3-Code-Smooth",
+      "links": [
+        [
+          "Source",
+          "https://github.com/PeterNiu7403/T3-Code-Smooth"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/t3-code-smooth"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "animated",
+        "glass"
+      ]
+    },
+    {
+      "slug": "lcars",
+      "title": "LCARS",
+      "author": "@peter-lewis",
+      "kind": "theme",
+      "desc": "Star Trek style ship computer panels in orange and lilac, with a starfield that goes to warp while a thread works.",
+      "repo": "https://github.com/peter-lewis/t3-lcars-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/peter-lewis/t3-lcars-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/lcars"
+        ]
+      ],
+      "shot": "assets/shots/lcars.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "retro",
+        "animated",
+        "space"
+      ]
+    },
+    {
+      "slug": "lousa",
+      "title": "Lousa",
+      "author": "@GabrielFarinela",
+      "kind": "theme",
+      "desc": "A black university chalkboard with equations and sketches in off-white and mustard chalk beside the chat.",
+      "repo": "https://github.com/GabrielFarinela/t3-lousa-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/GabrielFarinela/t3-lousa-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/lousa"
+        ]
+      ],
+      "shot": "assets/shots/lousa.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "art"
+      ]
+    },
+    {
+      "slug": "moonlit-timberline",
+      "title": "Moonlit Timberline",
+      "author": "@ArcticSlayy",
+      "kind": "theme",
+      "desc": "A snowy valley at night with a lit cabin, a campfire, two deer and a passing train, with a dark band that keeps text readable.",
+      "repo": "https://github.com/ArcticSlayy/moonlit-timberline",
+      "links": [
+        [
+          "Source",
+          "https://github.com/ArcticSlayy/moonlit-timberline"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/moonlit-timberline"
+        ]
+      ],
+      "shot": "assets/shots/moonlit-timberline.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "nature",
+        "animated",
+        "high-contrast"
+      ]
+    },
+    {
+      "slug": "molt",
+      "title": "Molt",
+      "author": "@SimianW",
+      "kind": "theme",
+      "desc": "A warm look inspired by Claude: terracotta accents, a cream light mode, a charcoal dark mode and a tidier sidebar.",
+      "repo": "https://github.com/SimianW/t3-molt-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/SimianW/t3-molt-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/molt"
+        ]
+      ],
+      "shot": "assets/shots/molt.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "app",
+        "minimal"
+      ]
+    },
+    {
+      "slug": "winui",
+      "title": "WinUI",
+      "author": "@amrbashir",
+      "kind": "theme",
+      "desc": "Makes T3 Code look like a Windows 11 app, with Fluent style buttons, borders and switches, in light and dark.",
+      "repo": "https://github.com/amrbashir/t3code-winui-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/amrbashir/t3code-winui-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/winui"
+        ]
+      ],
+      "shot": "assets/shots/winui.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "app",
+        "minimal"
+      ]
+    },
+    {
+      "slug": "catthode",
+      "title": "Catthode",
+      "author": "@catthode",
+      "kind": "theme",
+      "desc": "True black with white text, an amber accent and warm tan and clay highlights, inspired by old CRT screens.",
+      "repo": "https://github.com/catthode/t3-code",
+      "links": [
+        [
+          "Source",
+          "https://github.com/catthode/t3-code"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/catthode"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "terminal",
+        "minimal",
+        "high-contrast"
+      ]
+    },
+    {
+      "slug": "garakuta-road-xp-olive",
+      "title": "Garakuta Road XP Olive",
+      "author": "@ih8eay-toska",
+      "kind": "theme",
+      "desc": "Windows XP Olive Green colors with glossy bars and beveled buttons, and soft anime art of Hiro Shinosawa in the corner.",
+      "repo": "https://github.com/ih8eay-toska/hiro-garakuta-olive-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/ih8eay-toska/hiro-garakuta-olive-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/garakuta-road-xp-olive"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "anime",
+        "retro"
+      ]
+    },
+    {
+      "slug": "hiro-koukei",
+      "title": "Hiro Koukei",
+      "author": "@ih8eay-toska",
+      "kind": "theme",
+      "desc": "Sunlit ivory and sea-glass teal, or dark olive-slate, with soft anime art of Hiro Shinosawa in the corner.",
+      "repo": "https://github.com/ih8eay-toska/hiro-koukei-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/ih8eay-toska/hiro-koukei-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/hiro-koukei"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "anime"
+      ]
+    },
+    {
+      "slug": "studio",
+      "title": "Studio",
+      "author": "@laceyp99",
+      "kind": "theme",
+      "desc": "A dark brown music studio with brass accents, piano keys in the message box, transport buttons and LED level meters.",
+      "repo": "https://github.com/laceyp99/t3-code-studio-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/laceyp99/t3-code-studio-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/studio"
+        ]
+      ],
+      "shot": "assets/shots/studio.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "retro",
+        "animated"
+      ]
+    },
+    {
+      "slug": "dave-the-viber",
+      "title": "Dave the Viber",
+      "author": "@rgrvlsk",
+      "kind": "theme",
+      "desc": "A night sushi bar in pixel art: threads hang as order slips on a rail and the project header is a cloth shop sign.",
+      "repo": "https://github.com/rgrvlsk/dave-the-viber",
+      "links": [
+        [
+          "Source",
+          "https://github.com/rgrvlsk/dave-the-viber"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/dave-the-viber"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "pixel",
+        "game",
+        "animated"
+      ]
+    },
+    {
+      "slug": "claude-warm",
+      "title": "Claude Warm",
+      "author": "@ump45nose",
+      "kind": "theme",
+      "desc": "Warm neutrals with a clay accent, serif text in replies and rounder corners, in the style of Claude. Light and dark.",
+      "repo": "https://github.com/ump45nose/t3code-portrait",
+      "links": [
+        [
+          "Source",
+          "https://github.com/ump45nose/t3code-portrait"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/claude-warm"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "app",
+        "minimal"
+      ]
+    },
+    {
+      "slug": "matrix-rain",
+      "title": "Matrix Rain",
+      "author": "@Abo-Eyad",
+      "kind": "theme",
+      "desc": "Bright phosphor green on near-black, in the style of The Matrix.",
+      "repo": "https://github.com/Abo-Eyad/t3-matrix-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Abo-Eyad/t3-matrix-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/matrix-rain"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "terminal",
+        "high-contrast"
+      ]
+    },
+    {
+      "slug": "namiura",
+      "title": "Namiura",
+      "author": "@CorentinBoutillier",
+      "kind": "theme",
+      "desc": "Petrol and Prussian blue with warm wood accents, drawn from the Great Wave print by Hokusai. Light and dark.",
+      "repo": "https://github.com/CorentinBoutillier/t3-namiura-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/CorentinBoutillier/t3-namiura-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/namiura"
+        ]
+      ],
+      "shot": "assets/shots/namiura.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "art",
+        "nature"
+      ]
+    },
+    {
+      "slug": "rex-terminal-look",
+      "title": "Rex terminal look",
+      "author": "@KevinXC5",
+      "kind": "theme",
+      "desc": "A crisp terminal-style look with a dark slate frame, a rounded inner pane and blue accents, in light and dark.",
+      "repo": "https://github.com/KevinXC5/t3code-rex-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/KevinXC5/t3code-rex-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/rex-terminal-look"
+        ]
+      ],
+      "shot": "assets/shots/rex-terminal-look.jpg",
+      "catalog": "T3 Swap",
+      "tags": [
+        "terminal",
+        "glass",
+        "app"
+      ]
+    },
+    {
+      "slug": "t3-music",
+      "title": "T3 Music",
+      "author": "@RAKiQWQ",
+      "kind": "theme",
+      "desc": "A plain black look with a small music player and white spectrum bars in the thread details card.",
+      "repo": "https://github.com/RAKiQWQ/T3-Code-Music-Theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/RAKiQWQ/T3-Code-Music-Theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/t3-music"
+        ]
+      ],
+      "shot": "assets/shots/t3-music.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "minimal",
+        "animated"
+      ]
+    },
+    {
+      "slug": "hyper-noir-manga",
+      "title": "Hyper-Noir Manga",
+      "author": "@Santhosh-004",
+      "kind": "theme",
+      "desc": "A black manga page in ink, bone white and bright red, with a rainy city scene at the side and sharp, angled panels.",
+      "repo": "https://github.com/Santhosh-004/t3-theme-hyper-noir-manga",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Santhosh-004/t3-theme-hyper-noir-manga"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/hyper-noir-manga"
+        ]
+      ],
+      "shot": "assets/shots/hyper-noir-manga.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "art",
+        "anime",
+        "high-contrast"
+      ]
+    },
+    {
+      "slug": "aurora-ocean-and-ghibli-scenes",
+      "title": "Aurora Ocean and Ghibli scenes",
+      "author": "@SwiggitySwerve",
+      "kind": "theme",
+      "desc": "Animated backgrounds: a dotted ocean under an aurora, and pixel art scenes inspired by Studio Ghibli films.",
+      "repo": "https://github.com/SwiggitySwerve/t3-themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/SwiggitySwerve/t3-themes"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/aurora-ocean-and-ghibli-scenes"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "animated",
+        "pixel",
+        "anime"
+      ]
+    },
+    {
+      "slug": "stardew-valley-themes",
+      "title": "Stardew Valley themes",
+      "author": "@TomatoDroid",
+      "kind": "theme",
+      "desc": "Three Stardew Valley looks: an island dock, the wooden game menu, and the cover art with green hills. Each has light and dark.",
+      "repo": "https://github.com/TomatoDroid/t3code-stardew-themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/TomatoDroid/t3code-stardew-themes"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/stardew-valley-themes"
+        ]
+      ],
+      "shot": "assets/shots/stardew-valley-themes.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "game",
+        "pixel"
+      ]
+    },
+    {
+      "slug": "arbor",
+      "title": "Arbor",
+      "author": "@aaronvanston",
+      "kind": "theme",
+      "desc": "The standard T3 Code look with a soft green accent and tighter two-line thread rows in the sidebar.",
+      "repo": "https://github.com/aaronvanston/t3-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/aaronvanston/t3-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/arbor"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "minimal"
+      ]
+    },
+    {
+      "slug": "avengers-doomsday",
+      "title": "Avengers: Doomsday",
+      "author": "@adi-IL",
+      "kind": "theme",
+      "desc": "Black, emerald and gold, with Doctor Doom on his throne drawn as a dotted pixel picture behind glass panels.",
+      "repo": "https://github.com/adi-IL/t3-avengers-doomsday-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/adi-IL/t3-avengers-doomsday-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/avengers-doomsday"
+        ]
+      ],
+      "shot": "assets/shots/avengers-doomsday.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "pixel",
+        "glass"
+      ]
+    },
+    {
+      "slug": "paradox-and-deep-field",
+      "title": "Paradox and Deep Field",
+      "author": "@beardwhocodes",
+      "kind": "theme",
+      "desc": "Paradox is charcoal or cream with copper accents and compact threads. Deep Field is a space cockpit.",
+      "repo": "https://github.com/beardwhocodes/t3-themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/beardwhocodes/t3-themes"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/paradox-and-deep-field"
+        ]
+      ],
+      "shot": "assets/shots/paradox-and-deep-field.gif",
+      "catalog": "T3 Swap",
+      "tags": [
+        "app",
+        "minimal"
+      ]
+    },
+    {
+      "slug": "composite",
+      "title": "Composite",
+      "author": "@dopplerDistortion",
+      "kind": "theme",
+      "desc": "Bone white on near-black with a single red, square corners and thin lines, like a printed technical sheet.",
+      "repo": "https://github.com/dopplerDistortion/composite-t3-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/dopplerDistortion/composite-t3-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/composite"
+        ]
+      ],
+      "shot": "assets/shots/composite.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "minimal",
+        "high-contrast"
+      ]
+    },
+    {
+      "slug": "lablabs",
+      "title": "LabLabs",
+      "author": "@haad",
+      "kind": "theme",
+      "desc": "Dark blue-grey with bright lime accents and a coral red, in the brand colors of Labyrinth Labs. Has a light mode.",
+      "repo": "https://github.com/haad/t3-dev-lablabs-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/haad/t3-dev-lablabs-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/lablabs"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "minimal"
+      ]
+    },
+    {
+      "slug": "andronix",
+      "title": "Andronix",
+      "author": "@imprakharshukla",
+      "kind": "theme",
+      "desc": "Warm browns with an orange accent and a halftone dawn glow of dots behind the chat. Light and dark.",
+      "repo": "https://github.com/imprakharshukla/andronix-t3-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/imprakharshukla/andronix-t3-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/andronix"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "minimal"
+      ]
+    },
+    {
+      "slug": "cyberpunk-capri",
+      "title": "Cyberpunk Capri",
+      "author": "@jianwei0510",
+      "kind": "theme",
+      "desc": "Pink, crimson and neon green colors inspired by the Cyberpunk: Edgerunners 2 series, in light and dark.",
+      "repo": "https://github.com/jianwei0510/t3-theme-cyberpunk-capri",
+      "links": [
+        [
+          "Source",
+          "https://github.com/jianwei0510/t3-theme-cyberpunk-capri"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/cyberpunk-capri"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "anime",
+        "colorful"
+      ]
+    },
+    {
+      "slug": "t3-aurora-themes",
+      "title": "T3 Aurora Themes",
+      "author": "@Alchemilla1",
+      "kind": "theme",
+      "desc": "Two calm themes with a soft drifting glow behind translucent panels: icy blue and warm linen, each in light and dark.",
+      "repo": "https://github.com/Alchemilla1/t3-aurora-themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Alchemilla1/t3-aurora-themes"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/t3-aurora-themes"
+        ]
+      ],
+      "shot": "assets/shots/t3-aurora-themes.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "glass",
+        "minimal",
+        "animated"
+      ]
+    },
+    {
+      "slug": "t3-themes-from-t3-theme-studio",
+      "title": "T3 Themes from T3 Theme Studio",
+      "author": "@mako-code",
+      "kind": "theme",
+      "desc": "A big set of light and dark themes, from plain code review palettes to illustrated scenes with mountains, reefs, tiles and cassettes.",
+      "repo": "https://github.com/mako-code/t3code-themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/mako-code/t3code-themes"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/t3-themes-from-t3-theme-studio"
+        ]
+      ],
+      "shot": "assets/shots/t3-themes-from-t3-theme-studio.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "colorful",
+        "art",
+        "animated"
+      ]
+    },
+    {
+      "slug": "grain-green",
+      "title": "Grain Green",
+      "author": "@GauravBainz",
+      "kind": "theme",
+      "desc": "A dark green theme over a grainy, blurred wallpaper with lime and orange light in the corners.",
+      "repo": "https://github.com/GauravBainz/t3-code-grain-green",
+      "links": [
+        [
+          "Source",
+          "https://github.com/GauravBainz/t3-code-grain-green"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/grain-green"
+        ]
+      ],
+      "shot": "assets/shots/grain-green.jpg",
+      "catalog": "T3 Swap",
+      "tags": [
+        "colorful"
+      ]
+    },
+    {
+      "slug": "stillwater",
+      "title": "Stillwater",
+      "author": "@AkiVonAkira",
+      "kind": "theme",
+      "desc": "Muted charcoal with warm cream text and a cyan accent, plus a small starry sky at the top of the sidebar. Has a light mode too.",
+      "repo": "https://github.com/AkiVonAkira/stillwater",
+      "links": [
+        [
+          "Source",
+          "https://github.com/AkiVonAkira/stillwater"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/stillwater"
+        ]
+      ],
+      "shot": "assets/shots/stillwater.png",
+      "catalog": "T3 Swap",
+      "tags": [
+        "minimal"
+      ]
+    },
+    {
+      "slug": "fmind",
+      "title": "Fmind",
+      "author": "@fmind",
+      "kind": "theme",
+      "desc": "A plain light theme with white surfaces, near-black text, cool gray borders and a deep blue accent.",
+      "repo": "https://github.com/fmind/theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/fmind/theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/fmind"
+        ]
+      ],
+      "shot": "assets/shots/fmind.png",
+      "catalog": "T3 Swap",
+      "tags": [
+        "minimal"
+      ]
+    },
+    {
+      "slug": "qq-2006-classic",
+      "title": "QQ 2006 Classic",
+      "author": "@zouhangwithsweet",
+      "kind": "theme",
+      "desc": "Crystal blue bars, glassy highlights and a water ripple background, in the style of the QQ messenger from around 2006.",
+      "repo": "https://github.com/zouhangwithsweet/t3-qq-2006-classic",
+      "links": [
+        [
+          "Source",
+          "https://github.com/zouhangwithsweet/t3-qq-2006-classic"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/qq-2006-classic"
+        ]
+      ],
+      "shot": "assets/shots/qq-2006-classic.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "retro",
+        "app",
+        "glass"
+      ]
+    },
+    {
+      "slug": "fresco",
+      "title": "Fresco",
+      "author": "@PratikRai0101",
+      "kind": "theme",
+      "desc": "Raphael's School of Athens as a dithered painting behind a quiet dark interface, with a dotted blue reasoning slider and usage meters.",
+      "repo": "https://github.com/PratikRai0101/fresco-t3-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/PratikRai0101/fresco-t3-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/fresco"
+        ]
+      ],
+      "shot": "assets/shots/fresco.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "art",
+        "pixel",
+        "glass"
+      ]
+    },
+    {
+      "slug": "plotter-halftone-and-19-more",
+      "title": "Plotter, Halftone and 19 more",
+      "author": "@burntcookiedough",
+      "kind": "theme",
+      "desc": "Twenty-one graphic themes: pen-plotter contour lines, halftone dawns, dithered dunes, paper gardens, blueprints and a departure board.",
+      "repo": "https://github.com/burntcookiedough/t3code-themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/burntcookiedough/t3code-themes"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/plotter-halftone-and-19-more"
+        ]
+      ],
+      "shot": "assets/shots/plotter-halftone-and-19-more.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "art",
+        "glass"
+      ]
+    },
+    {
+      "slug": "deep-space",
+      "title": "Deep Space",
+      "author": "@0hmslice",
+      "kind": "theme",
+      "desc": "A dark starry sky with spinning planets, moons and a galaxy, where famous spaceships from films and shows fly past now and then.",
+      "repo": "https://github.com/0hmslice/t3-deep-space",
+      "links": [
+        [
+          "Source",
+          "https://github.com/0hmslice/t3-deep-space"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/deep-space"
+        ]
+      ],
+      "shot": "assets/shots/deep-space.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "space",
+        "animated"
+      ]
+    },
+    {
+      "slug": "focus-mat",
+      "title": "Focus Mat",
+      "author": "@AryanRG",
+      "kind": "theme",
+      "desc": "A near-black theme with slow orange and indigo patches of light, warm cream text and the words Stay Focused with short quotes.",
+      "repo": "https://github.com/AryanRG/focus-mat",
+      "links": [
+        [
+          "Source",
+          "https://github.com/AryanRG/focus-mat"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/focus-mat"
+        ]
+      ],
+      "shot": "assets/shots/focus-mat.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "minimal",
+        "animated"
+      ]
+    },
+    {
+      "slug": "t3-capi-theme",
+      "title": "T3 Capi Theme",
+      "author": "@RaulCDev",
+      "kind": "theme",
+      "desc": "Dark gray with bright yellow accents and two sleeping pixel art capybaras, one in the sidebar and one on top of the message box.",
+      "repo": "https://github.com/RaulCDev/T3-Capi-Theme-RCR",
+      "links": [
+        [
+          "Source",
+          "https://github.com/RaulCDev/T3-Capi-Theme-RCR"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/t3-capi-theme"
+        ]
+      ],
+      "shot": "assets/shots/t3-capi-theme.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "pixel",
+        "animated"
+      ]
+    },
+    {
+      "slug": "codex-style-theme",
+      "title": "Codex style theme",
+      "author": "@WillSuo-Github",
+      "kind": "theme",
+      "desc": "Looks like the Codex app: white or near-black rounded sheets, a blue accent, blush pink message bubbles and slim one-line threads.",
+      "repo": "https://github.com/WillSuo-Github/t3-code-codex-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/WillSuo-Github/t3-code-codex-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/codex-style-theme"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "app",
+        "minimal"
+      ]
+    },
+    {
+      "slug": "arrakis",
+      "title": "Arrakis",
+      "author": "@bellussi1",
+      "kind": "theme",
+      "desc": "A warm black theme inspired by Dune, with pale sand text, spice orange and blue accents, and two slow dunes along the bottom.",
+      "repo": "https://github.com/bellussi1/t3-arrakis-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/bellussi1/t3-arrakis-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/arrakis"
+        ]
+      ],
+      "shot": "assets/shots/arrakis.png",
+      "catalog": "T3 Swap",
+      "tags": [
+        "minimal",
+        "animated"
+      ]
+    },
+    {
+      "slug": "t3-islands",
+      "title": "T3 Islands",
+      "author": "@dalbeck",
+      "kind": "theme",
+      "desc": "Rounded panels set apart like islands, as in newer JetBrains editors, in eight color sets with light and dark modes.",
+      "repo": "https://github.com/dalbeck/t3-islands",
+      "links": [
+        [
+          "Source",
+          "https://github.com/dalbeck/t3-islands"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/t3-islands"
+        ]
+      ],
+      "shot": "assets/shots/t3-islands.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "editor",
+        "app"
+      ]
+    },
+    {
+      "slug": "magi-system",
+      "title": "MAGI System",
+      "author": "@dghilardi",
+      "kind": "theme",
+      "desc": "A black and amber control room theme inspired by Neon Genesis Evangelion, with hexagons, a moving wave graph and sharp corners.",
+      "repo": "https://github.com/dghilardi/t3-magi-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/dghilardi/t3-magi-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/magi-system"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "anime",
+        "terminal",
+        "animated"
+      ]
+    },
+    {
+      "slug": "happy-millefeuille-gift-hiro-shinosawa",
+      "title": "Happy Millefeuille (Gift): Hiro Shinosawa",
+      "author": "@ih8eay-toska",
+      "kind": "theme",
+      "desc": "Warm cream or plum navy with coral and mint touches, and faded art of Hiro Shinosawa in the bottom right corner.",
+      "repo": "https://github.com/ih8eay-toska/hiro-millefeuille-gift-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/ih8eay-toska/hiro-millefeuille-gift-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/happy-millefeuille-gift-hiro-shinosawa"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "anime"
+      ]
+    },
+    {
+      "slug": "sunfaded-hiro-shinosawa",
+      "title": "SUNFADED: Hiro Shinosawa",
+      "author": "@ih8eay-toska",
+      "kind": "theme",
+      "desc": "Butter cream or dark espresso with burnt orange accents, film grain and faded art of Hiro Shinosawa in the bottom right corner.",
+      "repo": "https://github.com/ih8eay-toska/hiro-sunfaded-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/ih8eay-toska/hiro-sunfaded-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/sunfaded-hiro-shinosawa"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "anime"
+      ]
+    },
+    {
+      "slug": "coach-hanami-ember-and-more-by-kashyapmanu",
+      "title": "Coach, Hanami, Ember and more by kashyapmanu",
+      "author": "@kashyapmanu",
+      "kind": "theme",
+      "desc": "Themes in light and dark: small colored blocks, falling cherry petals, two steaming glasses of chai and warm serif pages for reading.",
+      "repo": "https://github.com/kashyapmanu/t3code-themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/kashyapmanu/t3code-themes"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/coach-hanami-ember-and-more-by-kashyapmanu"
+        ]
+      ],
+      "shot": "assets/shots/coach-hanami-ember-and-more-by-kashyapmanu.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "animated",
+        "colorful"
+      ]
+    },
+    {
+      "slug": "hyperborea",
+      "title": "Hyperborea",
+      "author": "@nicolasdmolina",
+      "kind": "theme",
+      "desc": "Blue northern lights move slowly over dithered pixel mountains, with icy, dark see-through panels on top.",
+      "repo": "https://github.com/nicolasdmolina/hyperborea",
+      "links": [
+        [
+          "Source",
+          "https://github.com/nicolasdmolina/hyperborea"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/hyperborea"
+        ]
+      ],
+      "shot": "assets/shots/hyperborea.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "pixel",
+        "nature",
+        "animated"
+      ]
+    },
+    {
+      "slug": "new-ui",
+      "title": "New UI",
+      "author": "@rbutov",
+      "kind": "theme",
+      "desc": "The gray and blue look of the JetBrains New UI, with matching code colors, in light and dark.",
+      "repo": "https://github.com/rbutov/t3-code-new-ui",
+      "links": [
+        [
+          "Source",
+          "https://github.com/rbutov/t3-code-new-ui"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/new-ui"
+        ]
+      ],
+      "shot": "assets/shots/new-ui.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "editor",
+        "app",
+        "minimal"
+      ]
+    },
+    {
+      "slug": "pastel-tether-theme",
+      "title": "Pastel Tether",
+      "author": "@siddnikh",
+      "kind": "theme",
+      "desc": "A purple pixel art city at night with a space elevator, a lavender accent and small touches of yellow, pink and mint.",
+      "repo": "https://github.com/siddnikh/t3code-pastel-tether",
+      "links": [
+        [
+          "Source",
+          "https://github.com/siddnikh/t3code-pastel-tether"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/pastel-tether-theme"
+        ]
+      ],
+      "shot": "assets/shots/pastel-tether-theme.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "pixel",
+        "animated",
+        "colorful"
+      ]
+    },
+    {
+      "slug": "shadow-system",
+      "title": "Shadow System",
+      "author": "@ArcticSlayy",
+      "kind": "theme",
+      "desc": "Pure black with bright blue lines, inspired by Solo Leveling. A hooded figure behind the chat has eyes that react to the agent.",
+      "repo": "https://github.com/ArcticSlayy/shadow-system-t3-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/ArcticSlayy/shadow-system-t3-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/shadow-system"
+        ]
+      ],
+      "shot": "assets/shots/shadow-system.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "anime",
+        "animated",
+        "high-contrast"
+      ]
+    },
+    {
+      "slug": "i-love-vibe-tickets",
+      "title": "I Love Vibe Tickets",
+      "author": "@GK-KDML",
+      "kind": "theme",
+      "desc": "Crisp black on white with outlined cards and small capital labels. The dark mode is charcoal with a bright yellow accent.",
+      "repo": "https://github.com/GK-KDML/ilovevibetickets-t3-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/GK-KDML/ilovevibetickets-t3-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/i-love-vibe-tickets"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "high-contrast",
+        "minimal"
+      ]
+    },
+    {
+      "slug": "tidal-glass",
+      "title": "Tidal Glass",
+      "author": "@Mare02",
+      "kind": "theme",
+      "desc": "See-through panels over a photo of rippling water, one version dark and one light, with a clear blue accent.",
+      "repo": "https://github.com/Mare02/t3-code-themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Mare02/t3-code-themes"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/tidal-glass"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "glass",
+        "nature"
+      ]
+    },
+    {
+      "slug": "citadelle-austin-and-dungeon",
+      "title": "Citadelle, Austin and Dungeon",
+      "author": "@Sekoya88",
+      "kind": "theme",
+      "desc": "Pixel-art stories behind your threads: a castle under a full moon with seven small heroes, a western town and a dungeon.",
+      "repo": "https://github.com/Sekoya88/t3-themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Sekoya88/t3-themes"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/citadelle-austin-and-dungeon"
+        ]
+      ],
+      "shot": "assets/shots/citadelle-austin-and-dungeon.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "pixel",
+        "game",
+        "animated"
+      ]
+    },
+    {
+      "slug": "t3-code-navidad-a-minimal-christmas-theme",
+      "title": "T3 Code Navidad, a minimal Christmas theme",
+      "author": "@TheYisusMano",
+      "kind": "theme",
+      "desc": "The normal T3 Code colors with light snow, a string of small lights under the header and a turning Christmas tree made of dots.",
+      "repo": "https://github.com/TheYisusMano/t3-christmas-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/TheYisusMano/t3-christmas-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/t3-code-navidad-a-minimal-christmas-theme"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "seasonal",
+        "animated",
+        "minimal"
+      ]
+    },
+    {
+      "slug": "midnight-squadron",
+      "title": "Midnight Squadron",
+      "author": "@VPDPersonal",
+      "kind": "theme",
+      "desc": "A pixel art space station turns above a midnight starfield while small fighters fly past, with ice blue accents on dark gray.",
+      "repo": "https://github.com/VPDPersonal/Aspid.T3Code.Themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/VPDPersonal/Aspid.T3Code.Themes"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/midnight-squadron"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "pixel",
+        "space",
+        "animated"
+      ]
+    },
+    {
+      "slug": "monokai-soft-and-omarchy",
+      "title": "Monokai Soft and Omarchy",
+      "author": "@andy-spike",
+      "kind": "theme",
+      "desc": "Two takes on Monokai with a pink accent: a soft olive black theme with a warm light mode, and a plain classic dark one.",
+      "repo": "https://github.com/andy-spike/t3code-themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/andy-spike/t3code-themes"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/monokai-soft-and-omarchy"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "editor",
+        "minimal"
+      ]
+    },
+    {
+      "slug": "jetbrains-islands",
+      "title": "JetBrains Islands",
+      "author": "@delmicio",
+      "kind": "theme",
+      "desc": "The colors of the JetBrains Islands Dark and Islands Light editor themes: near-black or white panels in a gray frame with a blue accent.",
+      "repo": "https://github.com/delmicio/t3code-jetbrains-islands-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/delmicio/t3code-jetbrains-islands-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/jetbrains-islands"
+        ]
+      ],
+      "shot": "assets/shots/jetbrains-islands.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "editor",
+        "app",
+        "minimal"
+      ]
+    },
+    {
+      "slug": "catppuccin-and-github-themes",
+      "title": "Catppuccin and GitHub themes",
+      "author": "@gerardthehuman",
+      "kind": "theme",
+      "desc": "Four plain light and dark themes: pastel Catppuccin, and GitHub looks in green, Copilot purple and security blue.",
+      "repo": "https://github.com/gerardthehuman/t3-code-themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/gerardthehuman/t3-code-themes"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/catppuccin-and-github-themes"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "editor",
+        "app",
+        "minimal"
+      ]
+    },
+    {
+      "slug": "tool-flow-whack-a-mole",
+      "title": "Tool Flow: whack-a-mole",
+      "author": "@haozhanghz",
+      "kind": "theme",
+      "desc": "A pixel art meadow behind the chat where a mole pops up for each tool the agent uses and gets hit with a mallet when it ends.",
+      "repo": "https://github.com/haozhanghz/tool-flow-t3code",
+      "links": [
+        [
+          "Source",
+          "https://github.com/haozhanghz/tool-flow-t3code"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/tool-flow-whack-a-mole"
+        ]
+      ],
+      "shot": "assets/shots/tool-flow-whack-a-mole.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "pixel",
+        "game",
+        "animated"
+      ]
+    },
+    {
+      "slug": "parchment-ink",
+      "title": "Parchment & Ink",
+      "author": "@illescasDaniel",
+      "kind": "theme",
+      "desc": "Warm beige paper with near-black text by day, and ink black with soft white text by night, with a teal accent.",
+      "repo": "https://github.com/illescasDaniel/parchment-ink-t3-code-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/illescasDaniel/parchment-ink-t3-code-theme"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/parchment-ink"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "minimal",
+        "editor"
+      ]
+    },
+    {
+      "slug": "observepoint-style-themes",
+      "title": "ObservePoint style themes",
+      "author": "@jackmparker",
+      "kind": "theme",
+      "desc": "Ten dark themes with a bright yellow accent and quiet background art: map lines, waves, mountains, a city skyline and an amber terminal.",
+      "repo": "https://github.com/jackmparker/t3-observepoint-themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/jackmparker/t3-observepoint-themes"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/observepoint-style-themes"
+        ]
+      ],
+      "shot": "assets/shots/observepoint-style-themes.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "minimal",
+        "terminal"
+      ]
+    },
+    {
+      "slug": "better-t3",
+      "title": "Better T3",
+      "author": "@paolo-auletta",
+      "kind": "frontend",
+      "desc": "A calmer interface for the whole app: chats sorted by what needs you, subagents, files and side chats beside the thread, point-and-comment on images, PDFs and HTML previews, drag anything into the message, and usage limits at a glance. Built for T3 Code Nightly; ⇧⌘F flips back to stock.",
+      "repo": "https://github.com/paolo-auletta/better-t3/tree/my-frontend",
+      "links": [
+        [
+          "Website",
+          "https://better-t3.paolo.sh/"
+        ],
+        [
+          "Source",
+          "https://github.com/paolo-auletta/better-t3/tree/my-frontend"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/better-t3"
+        ]
+      ],
+      "shot": "assets/shots/better-t3.webp",
+      "catalog": "T3 Swap",
+      "tags": [
+        "looks",
+        "usage"
+      ]
+    },
+    {
+      "slug": "pinned-messages",
+      "title": "Pinned messages",
+      "author": "@vladknysh",
+      "kind": "component",
+      "desc": "Pin any agent reply; a bar at the top of the thread jumps back to it, and pins sync across devices.",
+      "repo": "https://github.com/vladknysh/t3code/tree/pins-custom-frontend",
+      "links": [
+        [
+          "Source",
+          "https://github.com/vladknysh/t3code/tree/pins-custom-frontend"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/pinned-messages"
+        ],
+        [
+          "Demo, sent with the link",
+          "https://x.com/ea_vlad_knysh/status/2134968501685113074"
+        ]
+      ],
+      "shot": "assets/shots/pinned-messages.png",
+      "catalog": "T3 Swap",
+      "tags": [
+        "chat"
+      ]
+    },
+    {
+      "slug": "model-runway",
+      "title": "Model runway: pick a model on a 3D catwalk",
+      "author": "@cgutierr-zgz",
+      "kind": "component",
+      "desc": "Replaces the model list with a real-time 3D runway where each model walks out, with favorites and an effort slider inline.",
+      "repo": "https://github.com/cgutierr-zgz/t3code/tree/feat/model-runway",
+      "links": [
+        [
+          "Source",
+          "https://github.com/cgutierr-zgz/t3code/tree/feat/model-runway"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/model-runway"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "models"
+      ]
+    },
+    {
+      "slug": "project-task-board-in-thread-details",
+      "title": "Project task board in thread details",
+      "author": "@valenxi0",
+      "kind": "component",
+      "desc": "A task list per project, stored as Markdown files, with sections, drag to reorder, running counts and a start button that opens a thread.",
+      "repo": "https://github.com/valenxi0/t3code/tree/custom/project-tasks",
+      "links": [
+        [
+          "Source",
+          "https://github.com/valenxi0/t3code/tree/custom/project-tasks"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/project-task-board-in-thread-details"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "boards"
+      ]
+    },
+    {
+      "slug": "life-world",
+      "title": "Life World: agents in a 3D office",
+      "author": "@augustocollerone",
+      "kind": "frontend",
+      "desc": "A page where agents sit at desks and in meeting rooms on stacked floors beside the normal chat, with a calm queue of what waits on you.",
+      "repo": "https://github.com/augustocollerone/t3code/tree/t3/life-world-frontend",
+      "links": [
+        [
+          "Source",
+          "https://github.com/augustocollerone/t3code/tree/t3/life-world-frontend"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/life-world"
+        ]
+      ],
+      "shot": "assets/shots/life-world.jpg",
+      "catalog": "T3 Swap",
+      "tags": [
+        "boards"
+      ]
+    },
+    {
+      "slug": "companion3",
+      "title": "Companion3: rail, board and floating windows",
+      "author": "@QuentinPN",
+      "kind": "frontend",
+      "desc": "Adds Discord-style project folders on a rail, a board, sidebar profiles, a decision inbox, floating windows and a prompt-cache timer.",
+      "repo": "https://github.com/QuentinPN/companion3-frontend/tree/custom-frontend",
+      "links": [
+        [
+          "Source",
+          "https://github.com/QuentinPN/companion3-frontend/tree/custom-frontend"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/companion3"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "sidebar",
+        "boards"
+      ]
+    },
+    {
+      "slug": "right-panel-in-its-own-window",
+      "title": "Right panel in its own window",
+      "author": "@markos3d",
+      "kind": "component",
+      "desc": "Undocks the right panel, with files, diffs, terminals and side chats, into a separate window for a second screen.",
+      "repo": "https://github.com/markos3d/t3code/tree/feat/detached-panel-frontend",
+      "links": [
+        [
+          "Source",
+          "https://github.com/markos3d/t3code/tree/feat/detached-panel-frontend"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/right-panel-in-its-own-window"
+        ]
+      ],
+      "catalog": "T3 Swap",
+      "tags": [
+        "chat"
+      ]
+    },
+    {
+      "slug": "compact-status-thread-status-as-an-icon-beside-t",
+      "title": "Compact status: thread status as an icon beside the title",
+      "author": "@ValenFelizia",
+      "kind": "component",
+      "desc": "Sidebar threads show their status as a small icon next to the title instead of a text label in the corner, so the time stays visible. Working threads keep their timer.",
+      "repo": "https://github.com/ValenFelizia/yerba",
+      "links": [
+        [
+          "Source",
+          "https://github.com/ValenFelizia/yerba"
+        ],
+        [
+          "T3 Swap listing",
+          "https://t3swap.vercel.app/f/compact-status-thread-status-as-an-icon-beside-t"
+        ]
+      ],
+      "shot": "assets/shots/compact-status-thread-status-as-an-icon-beside-t.jpg",
+      "catalog": "T3 Swap"
+    },
+    {
+      "slug": "dot-moon",
+      "title": "Dot Moon",
+      "author": "@404-nan",
+      "kind": "frontend",
+      "desc": "See every agent you run on one page, and which ones are waiting for you. Open the Cockpit and one page shows what is waiting for you, every agent that is running and what is left of your limits.",
+      "repo": "https://github.com/404-nan/t3-dot-moon",
+      "links": [
+        [
+          "Source",
+          "https://github.com/404-nan/t3-dot-moon"
+        ],
+        [
+          "T3 Extensions",
+          "https://t3extensions.com"
+        ]
+      ],
+      "shot": "assets/shots/dot-moon.jpg",
+      "catalog": "T3 Extensions",
+      "tags": [
+        "agents",
+        "kanban",
+        "usage-limits",
+        "dashboard",
+        "sidebar",
+        "theme",
+        "drag-and-drop"
+      ]
+    },
+    {
+      "slug": "sorted-reply",
+      "title": "Sorted Reply",
+      "author": "@bhekanik",
+      "kind": "frontend",
+      "desc": "Split long agent replies into decisions, checkable tasks, and folded details. Sorts each finished agent reply into a short result, questions you answer in place, tasks you can tick, ask about or hand back to the agent, and folded details.",
+      "repo": "https://github.com/bhekanik/t3-extensions",
+      "links": [
+        [
+          "Source",
+          "https://github.com/bhekanik/t3-extensions"
+        ],
+        [
+          "T3 Extensions",
+          "https://t3extensions.com"
+        ]
+      ],
+      "shot": "assets/shots/sorted-reply.webp",
+      "catalog": "T3 Extensions",
+      "tags": [
+        "productivity",
+        "triage",
+        "reading",
+        "ollama"
+      ]
+    },
+    {
+      "slug": "blood-code",
+      "title": "Blood Code",
+      "author": "@decocereus",
+      "kind": "frontend",
+      "desc": "Custom frontend for T3 Code, written in Blood and compiled to WebAssembly. Blood Code connects to your existing T3 Code server.",
+      "repo": "https://github.com/decocereus/blood-code",
+      "links": [
+        [
+          "Source",
+          "https://github.com/decocereus/blood-code"
+        ],
+        [
+          "T3 Extensions",
+          "https://t3extensions.com"
+        ]
+      ],
+      "shot": "assets/shots/blood-code.webp",
+      "catalog": "T3 Extensions",
+      "tags": [
+        "blood",
+        "wasm",
+        "theme",
+        "performance"
+      ]
+    },
+    {
+      "slug": "focus",
+      "title": "Focus",
+      "author": "@decocereus",
+      "kind": "frontend",
+      "desc": "A reading mode for long threads in T3 Code. Replies use larger text and shorter lines.",
+      "repo": "https://github.com/decocereus/t3-extensions",
+      "links": [
+        [
+          "Source",
+          "https://github.com/decocereus/t3-extensions"
+        ],
+        [
+          "T3 Extensions",
+          "https://t3extensions.com"
+        ]
+      ],
+      "shot": "assets/shots/focus.webp",
+      "catalog": "T3 Extensions",
+      "tags": [
+        "minimal",
+        "reading"
+      ]
+    },
+    {
+      "slug": "vi3code",
+      "title": "vi3code",
+      "author": "@MBA380",
+      "kind": "frontend",
+      "desc": "Keyboard-first, Vim-native custom frontend for T3 Code with split panes. A standalone, keyboard-first custom frontend for T3 Code with full Vim modal navigation, leader/which-key chords, vertical split workspaces, inline code-review comments, per-turn diffs, prompt stash, fuzzy switching, full slash command & skill discovery, and integrated diff/files/browser/terminal inspector panes—built directly against the upstream T3 Code protocol with no fork required.",
+      "repo": "https://github.com/MBA380/vi3code",
+      "links": [
+        [
+          "Source",
+          "https://github.com/MBA380/vi3code"
+        ],
+        [
+          "T3 Extensions",
+          "https://t3extensions.com"
+        ]
+      ],
+      "shot": "assets/shots/vi3code.webp",
+      "catalog": "T3 Extensions",
+      "tags": [
+        "vim",
+        "keyboard",
+        "split-panes",
+        "frontend"
+      ]
+    },
+    {
+      "slug": "agent-map",
+      "title": "Agent Map",
+      "author": "@tzachbon",
+      "kind": "frontend",
+      "desc": "See every session's side chats and subagents in the sidebar. Use the chevrons to open or close any session, subagent or group, or collapse everything at once.",
+      "repo": "https://github.com/tzachbon/t3code-custom-frontends",
+      "links": [
+        [
+          "Source",
+          "https://github.com/tzachbon/t3code-custom-frontends"
+        ],
+        [
+          "T3 Extensions",
+          "https://t3extensions.com"
+        ]
+      ],
+      "shot": "assets/shots/agent-map.webp",
+      "catalog": "T3 Extensions",
+      "tags": [
+        "sidebar",
+        "side-chats",
+        "subagents",
+        "workflows"
+      ]
+    },
+    {
+      "slug": "voice-call",
+      "title": "Voice Call",
+      "author": "@tzachbon",
+      "kind": "frontend",
+      "desc": "Talk to any chat out loud while its agent works. Click the sound wave in the message box and start talking, in a new chat or an open one.",
+      "repo": "https://github.com/tzachbon/t3code-custom-frontends",
+      "links": [
+        [
+          "Source",
+          "https://github.com/tzachbon/t3code-custom-frontends"
+        ],
+        [
+          "T3 Extensions",
+          "https://t3extensions.com"
+        ]
+      ],
+      "shot": "assets/shots/voice-call.jpg",
+      "catalog": "T3 Extensions",
+      "tags": [
+        "voice",
+        "calls",
+        "codex",
+        "claude"
+      ]
+    },
+    {
+      "slug": "project-shortcuts",
+      "title": "Project Shortcuts",
+      "author": "@thomasfevre",
+      "kind": "frontend",
+      "desc": "Filter chats by project and by what your agents are doing. Select one or more project icons, then toggle Working and Waiting independently.",
+      "repo": "https://github.com/thomasfevre/t3code/tree/da6ed34b2197d70ec9f4ce96a9f60d1792be1045",
+      "links": [
+        [
+          "Source",
+          "https://github.com/thomasfevre/t3code/tree/da6ed34b2197d70ec9f4ce96a9f60d1792be1045"
+        ],
+        [
+          "T3 Extensions",
+          "https://t3extensions.com"
+        ]
+      ],
+      "catalog": "T3 Extensions",
+      "tags": [
+        "sidebar",
+        "shortcuts",
+        "filters",
+        "projects",
+        "macos",
+        "linux"
+      ]
+    },
+    {
+      "slug": "quadrant-sidebar",
+      "title": "Quadrant Sidebar",
+      "author": "@qqz717",
+      "kind": "frontend",
+      "desc": "Sort threads into four Eisenhower quadrants with sections and subsections, across projects, with a filter per window.",
+      "repo": "https://github.com/qqz717/quadrant-sidebar",
+      "links": [
+        [
+          "Source",
+          "https://github.com/qqz717/quadrant-sidebar"
+        ]
+      ],
+      "shot": "assets/shots/quadrant-sidebar.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "voice-companion",
+      "title": "Voice Companion",
+      "author": "@erkamkavak",
+      "kind": "frontend",
+      "desc": "Talk to your coding agents by voice from inside T3 Code, using Soniox Omnio.",
+      "repo": "https://github.com/erkamkavak/voice-companion",
+      "links": [
+        [
+          "Source",
+          "https://github.com/erkamkavak/voice-companion"
+        ]
+      ],
+      "catalog": "Community"
+    },
+    {
+      "slug": "t3-captains-dashflynn",
+      "title": "T3 Captains",
+      "author": "@dashflynn",
+      "kind": "component",
+      "desc": "Captains with a name, role and profile photo at the top of the sidebar; give one a job and it starts and checks threads in your projects.",
+      "repo": "https://github.com/dashflynn/t3-captains",
+      "links": [
+        [
+          "Source",
+          "https://github.com/dashflynn/t3-captains"
+        ]
+      ],
+      "catalog": "Community"
+    },
+    {
+      "slug": "t3-usage-sidebar",
+      "title": "t3-usage-sidebar",
+      "author": "@AdiY00",
+      "kind": "component",
+      "desc": "Compact provider limits and reset timers in the sidebar, for Linux and Windows with WSL.",
+      "repo": "https://github.com/AdiY00/t3-usage-sidebar",
+      "links": [
+        [
+          "Source",
+          "https://github.com/AdiY00/t3-usage-sidebar"
+        ]
+      ],
+      "shot": "assets/shots/t3-usage-sidebar.png",
+      "catalog": "Community"
+    },
+    {
+      "slug": "dave93-themes",
+      "title": "Orbit, Pixel Quest, Canopy, Blueprint, Sage Paper",
+      "author": "@Dave93",
+      "kind": "theme",
+      "desc": "Five themes, each with a light and a dark palette and a little custom CSS.",
+      "repo": "https://github.com/Dave93/t3code-themes",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Dave93/t3code-themes"
+        ]
+      ],
+      "shot": "assets/shots/dave93-themes.jpg",
+      "catalog": "Community"
+    },
+    {
+      "slug": "pixel-quest",
+      "title": "Pixel Quest",
+      "author": "@Jonathon-Sherrouse",
+      "kind": "theme",
+      "desc": "A JRPG pixel-art night theme: deep violet palette and an animated 16-bit scene behind the chat.",
+      "repo": "https://github.com/Jonathon-Sherrouse/t3code-pixel-quest",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Jonathon-Sherrouse/t3code-pixel-quest"
+        ]
+      ],
+      "shot": "assets/shots/pixel-quest.png",
+      "catalog": "Community"
+    },
+    {
+      "slug": "acid-wave",
+      "title": "Acid Wave",
+      "author": "@matthewblack",
+      "kind": "theme",
+      "desc": "Colorful black, fluorescent lime and liquid chrome, inspired by Acid Design.",
+      "repo": "https://github.com/matthewblack/acid-wave-t3-theme",
+      "links": [
+        [
+          "Source",
+          "https://github.com/matthewblack/acid-wave-t3-theme"
+        ]
+      ],
+      "shot": "assets/shots/acid-wave.png",
+      "catalog": "Community"
+    },
+    {
+      "slug": "acid-01",
+      "title": "ACID-01 · Carbon Instrument",
+      "author": "@tsirbiladze",
+      "kind": "theme",
+      "desc": "A black carbon faceplate, one chartreuse signal lamp and an amber lamp for waiting agents, with a paper light mode.",
+      "repo": "https://github.com/tsirbiladze/t3code-theme-acid-01",
+      "links": [
+        [
+          "Source",
+          "https://github.com/tsirbiladze/t3code-theme-acid-01"
+        ]
+      ],
+      "shot": "assets/shots/acid-01.png",
+      "catalog": "Community"
+    },
+    {
+      "slug": "quiet-orbit",
+      "title": "Quiet Orbit",
+      "author": "@sea-gold",
+      "kind": "theme",
+      "desc": "A calm, reading-first paper and charcoal theme with a terracotta accent, light and dark. Docs in Chinese.",
+      "repo": "https://github.com/sea-gold/t3code-quiet-orbit",
+      "links": [
+        [
+          "Source",
+          "https://github.com/sea-gold/t3code-quiet-orbit"
+        ]
+      ],
+      "catalog": "Community"
+    },
+    {
+      "slug": "parley",
+      "title": "Parley",
+      "author": "@hcbille",
+      "kind": "theme",
+      "desc": "Calm chat themes with a messenger look per project, the work log on demand, 22 palettes, textures and wallpapers.",
+      "repo": "https://github.com/hcbille/parley",
+      "links": [
+        [
+          "Source",
+          "https://github.com/hcbille/parley"
+        ]
+      ],
+      "shot": "assets/shots/parley.png",
+      "catalog": "Community"
+    },
+    {
+      "slug": "summit-screensaver",
+      "title": "Summit (runs alongside T3 Code)",
+      "author": "@gazhenko",
+      "kind": "component",
+      "desc": "A pixel-art screensaver that shows your agents working, with CPU, memory and GPU graphs.",
+      "repo": "https://github.com/gazhenko/summit-screensaver",
+      "links": [
+        [
+          "Source",
+          "https://github.com/gazhenko/summit-screensaver"
+        ]
+      ],
+      "shot": "assets/shots/summit-screensaver.png",
+      "catalog": "Community"
+    },
+    {
+      "slug": "t3code-extensions",
+      "title": "T3 Code Extensions",
+      "author": "@ZiHao256",
+      "kind": "component",
+      "desc": "An unofficial extension host and marketplace inside T3 Code: install extensions from GitHub, a URL or a ZIP. Docs in Chinese.",
+      "repo": "https://github.com/ZiHao256/t3code-extensions",
+      "links": [
+        [
+          "Source",
+          "https://github.com/ZiHao256/t3code-extensions"
+        ]
+      ],
+      "shot": "assets/shots/t3code-extensions.png",
+      "catalog": "Community"
+    },
+    {
+      "slug": "t3x-desk-pets",
+      "title": "Desk pets",
+      "author": "@ZiHao256",
+      "kind": "component",
+      "desc": "Pets for the current agent stand on the composer and react to the thread; each subagent sends its own. For T3 Code Extensions.",
+      "repo": "https://github.com/ZiHao256/t3x-desk-pets",
+      "links": [
+        [
+          "Source",
+          "https://github.com/ZiHao256/t3x-desk-pets"
+        ]
+      ],
+      "shot": "assets/shots/t3x-desk-pets.png",
+      "catalog": "Community"
+    },
+    {
+      "slug": "t3x-edge-glow",
+      "title": "Edge glow",
+      "author": "@ZiHao256",
+      "kind": "component",
+      "desc": "The window edge lights up on approvals, questions, errors and finished background runs. For T3 Code Extensions.",
+      "repo": "https://github.com/ZiHao256/t3x-edge-glow",
+      "links": [
+        [
+          "Source",
+          "https://github.com/ZiHao256/t3x-edge-glow"
+        ]
+      ],
+      "shot": "assets/shots/t3x-edge-glow.png",
+      "catalog": "Community"
+    },
+    {
+      "slug": "t3x-effort-slider",
+      "title": "Effort slider",
+      "author": "@ZiHao256",
+      "kind": "component",
+      "desc": "The reasoning effort list becomes a stepped slider with stars that speed up at higher levels. For T3 Code Extensions.",
+      "repo": "https://github.com/ZiHao256/t3x-effort-slider",
+      "links": [
+        [
+          "Source",
+          "https://github.com/ZiHao256/t3x-effort-slider"
+        ]
+      ],
+      "shot": "assets/shots/t3x-effort-slider.png",
+      "catalog": "Community"
     }
   ],
   "spotted": [
@@ -2999,6 +5853,38 @@
       "shot": "assets/shots/spotted-slammede46.jpg",
       "date": "2026-12-19",
       "source": "reddit"
+    },
+    {
+      "handle": "jake11moran",
+      "title": "T3Tube, the 2011 YouTube look",
+      "caption": "A light page like 2011 YouTube: the session is a video page with a player, the chat is its comment section, and agent threads are suggested videos with thumbnails on the right.",
+      "url": "https://x.com/jake11moran/status/2135443209816047718",
+      "shot": "assets/shots/spotted-jake11moran.jpg",
+      "date": "2026-12-22"
+    },
+    {
+      "handle": "emilylai",
+      "title": "Home dashboard over a photo",
+      "caption": "A greeting and frosted message box over a full-window beach photo, with glass cards for inbox, recent work and site stats, a pastel sidebar, and a One, Compare or Swarm switch.",
+      "url": "https://x.com/emilylai/status/2135516570046874090",
+      "shot": "assets/shots/spotted-emilylai.jpg",
+      "date": "2026-12-22"
+    },
+    {
+      "handle": "jhsu",
+      "title": "Threads on a canvas",
+      "caption": "Whole threads sit as resizable cards on a pale dotted canvas you can zoom out of. The message box floats at the bottom, and the sidebar is a timeline of recently finished threads.",
+      "url": "https://x.com/jhsu/status/2130696161165979739",
+      "shot": "assets/shots/spotted-jhsu.jpg",
+      "date": "2026-12-09"
+    },
+    {
+      "handle": "samgoodwin89",
+      "title": "Coloured sections, one-line threads",
+      "caption": "Settled, Snoozed and Working sit at the top of a dark sidebar as green, brown and blue bars with counts. Each thread below is one row with its pull request, agent icon and age.",
+      "url": "https://x.com/samgoodwin89/status/2130057798704570801",
+      "shot": "assets/shots/spotted-samgoodwin89.jpg",
+      "date": "2026-12-07"
     }
   ]
 }
