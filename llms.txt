@@ -40,6 +40,12 @@
 - [Project Shortcuts](https://github.com/thomasfevre/t3code/tree/da6ed34b2197d70ec9f4ce96a9f60d1792be1045): by @thomasfevre. Filter chats by project and by what your agents are doing. Select one or more project icons, then toggle Working and Waiting independently.
 - [Quadrant Sidebar](https://github.com/qqz717/quadrant-sidebar): by @qqz717. Sort threads into four Eisenhower quadrants with sections and subsections, across projects, with a filter per window.
 - [Voice Companion](https://github.com/erkamkavak/voice-companion): by @erkamkavak. Talk to your coding agents by voice from inside T3 Code, using Soniox Omnio.
+- [dither-code (formerly t3+)](https://github.com/alextyhwang/t3plus): by @alextyhwang. A companion extension and custom frontend with a pixel-art glow, usage widgets, bot threads, sidebar profiles, screenshot mode and a floating browser preview. Browser and desktop. Noncommercial license.
+- [Overhaul](https://github.com/koryei/Overhaul): by @koryei. A calmer interface for the desktop app with permanent agents in the sidebar, drawing on refurnish, Captains and Better T3.
+- [Tidy T3](https://github.com/YasserDRIF/tidy-t3): by @YasserDRIF. A tidier look for the desktop app that leaves the server, chats and agents as they are, with a way back to the standard look.
+- [Refined T3Code](https://github.com/giovaborgogno/refined-t3code): by @giovaborgogno. A quieter interface for the desktop app, shipped as an unofficial fork that only replaces the frontend.
+- [T3 Infinity](https://github.com/ThomasMcFarlane/t3-infinity): by @ThomasMcFarlane. Custom frontend patches for T3 Desktop, including sidebar groups and hover menus, served by a signed asset server.
+- [Kiroshi](https://github.com/wyrd-company/kiroshi): by @wyrd-company. Brings your team's tools into T3 Code Desktop through plugins.
 
 ## Components and add-ons
 - [Recent models in the picker](https://github.com/nihar5hah/t3swap): by @nihar5hah. The Favorites tab of the model picker leads with your five most-used models from the last 14 days, under Recent and Favorites headings.
@@ -93,6 +99,12 @@
 - [Desk pets](https://github.com/ZiHao256/t3x-desk-pets): by @ZiHao256. Pets for the current agent stand on the composer and react to the thread; each subagent sends its own. For T3 Code Extensions.
 - [Edge glow](https://github.com/ZiHao256/t3x-edge-glow): by @ZiHao256. The window edge lights up on approvals, questions, errors and finished background runs. For T3 Code Extensions.
 - [Effort slider](https://github.com/ZiHao256/t3x-effort-slider): by @ZiHao256. The reasoning effort list becomes a stepped slider with stars that speed up at higher levels. For T3 Code Extensions.
+- [TokMeter](https://github.com/ahnafudin/tokmeter): by @ahnafudin. Live tokens per second, token usage and model history in T3 Code Desktop. Alpha.
+- [Japanese Immersion](https://github.com/avinson/t3code-japanese-immersion): by @avinson. Learn Japanese from the coding replies you already read: words are swapped in, with the English and romaji on hover.
+- [Mamie](https://github.com/guillaume-murat/mamie-t3code): by @guillaume-murat. A pixel-art grandmother at the bottom of the sidebar who gets you exercising while agents work. In French.
+- [T3 Code RTL Fix](https://github.com/ShlomiPorush/t3code-rtl-fix): by @ShlomiPorush. Right-to-left layout and message alignment for Hebrew and Arabic, keeping code and paths left to right.
+- [t3-patches](https://github.com/mateusfbsoares/t3-patches): by @mateusfbsoares. A collection of small desktop frontend patches for the composer, dictation, keyboard and reading.
+- [Thought Translate](https://github.com/earlydreamer/t3x-thought-translate): by @earlydreamer. Translate the reasoning bubbles in place. A T3 Code Extensions plugin, documented in Korean.
 
 ## Themes
 - [Project rail sidebar](https://github.com/AlexDemzz/t3code/tree/sidebar-rail): by @AlexDemzz. The sidebar split in two: a rail of large project monograms filters the thread column beside it, whose rows keep only the title and the time or status. The footer icons move to the foot of the rail. Monochrome, so any theme colors it.
@@ -234,6 +246,7 @@
 - [ACID-01 · Carbon Instrument](https://github.com/tsirbiladze/t3code-theme-acid-01): by @tsirbiladze. A black carbon faceplate, one chartreuse signal lamp and an amber lamp for waiting agents, with a paper light mode.
 - [Quiet Orbit](https://github.com/sea-gold/t3code-quiet-orbit): by @sea-gold. A calm, reading-first paper and charcoal theme with a terracotta accent, light and dark. Docs in Chinese.
 - [Parley](https://github.com/hcbille/parley): by @hcbille. Calm chat themes with a messenger look per project, the work log on demand, 22 palettes, textures and wallpapers.
+
 
 ## More projects without a screenshot yet
 - [Custom frontend starter (prod + frontend/* branches)](https://github.com/Mariolegar/t3code-custom-frontends/tree/prod): by @Mariolegar. A fork set up only to manage custom frontends: each UI change lives on its own frontend/* branch, and a prod branch merges the ones listed in frontends.txt on top of the installed version's tag. Today the only visible change is a small purple 'Frontend custom' badge in the bottom-right corner that proves the custom build loaded.

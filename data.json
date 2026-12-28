@@ -624,7 +624,7 @@
         "Language switch in Settings → General, so English stays one click away",
         "Kept in sync with upstream by a weekly merge script"
       ],
-      "stars": 2
+      "stars": 3
     },
     {
       "slug": "luna",
@@ -1764,7 +1764,7 @@
       "shot": "assets/shots/captains.jpg",
       "catalog": "T3 Swap",
       "tested": "0.1.17 and 0.1.18 nightlies 20261219.6491 to 20261222.6600",
-      "stars": 88
+      "stars": 90
     },
     {
       "slug": "t3-openbot",
@@ -1790,7 +1790,7 @@
       "shot": "assets/shots/t3-openbot.jpg",
       "catalog": "T3 Swap",
       "tested": "0.1.18-nightly.20261221.6574",
-      "stars": 129
+      "stars": 131
     },
     {
       "slug": "composer-hud",
@@ -2896,7 +2896,7 @@
       ],
       "shot": "assets/shots/refurnish.jpg",
       "catalog": "Community",
-      "stars": 154
+      "stars": 155
     },
     {
       "slug": "t3-clawd",
@@ -3643,7 +3643,7 @@
         "nature",
         "glass"
       ],
-      "stars": 49
+      "stars": 50
     },
     {
       "slug": "jh-pixel-worlds",
@@ -5233,7 +5233,7 @@
         "looks",
         "usage"
       ],
-      "stars": 8
+      "stars": 14
     },
     {
       "slug": "pinned-messages",
@@ -5483,7 +5483,7 @@
         "theme",
         "performance"
       ],
-      "stars": 27
+      "stars": 28
     },
     {
       "slug": "focus",
@@ -5508,7 +5508,7 @@
         "minimal",
         "reading"
       ],
-      "stars": 8
+      "stars": 9
     },
     {
       "slug": "vi3code",
@@ -5870,6 +5870,205 @@
       "shot": "assets/shots/t3x-effort-slider.png",
       "catalog": "Community",
       "stars": 3
+    },
+    {
+      "slug": "dither-code",
+      "title": "dither-code (formerly t3+)",
+      "author": "@alextyhwang",
+      "kind": "frontend",
+      "desc": "A companion extension and custom frontend with a pixel-art glow, usage widgets, bot threads, sidebar profiles, screenshot mode and a floating browser preview. Browser and desktop. Noncommercial license.",
+      "repo": "https://github.com/alextyhwang/t3plus",
+      "links": [
+        [
+          "Source",
+          "https://github.com/alextyhwang/t3plus"
+        ]
+      ],
+      "shot": "assets/shots/dither-code.jpg",
+      "catalog": "Community",
+      "stars": 50
+    },
+    {
+      "slug": "overhaul",
+      "title": "Overhaul",
+      "author": "@koryei",
+      "kind": "frontend",
+      "desc": "A calmer interface for the desktop app with permanent agents in the sidebar, drawing on refurnish, Captains and Better T3.",
+      "repo": "https://github.com/koryei/Overhaul",
+      "links": [
+        [
+          "Source",
+          "https://github.com/koryei/Overhaul"
+        ]
+      ],
+      "shot": "assets/shots/overhaul.webp",
+      "catalog": "Community",
+      "stars": 1
+    },
+    {
+      "slug": "tidy-t3",
+      "title": "Tidy T3",
+      "author": "@YasserDRIF",
+      "kind": "frontend",
+      "desc": "A tidier look for the desktop app that leaves the server, chats and agents as they are, with a way back to the standard look.",
+      "repo": "https://github.com/YasserDRIF/tidy-t3",
+      "links": [
+        [
+          "Source",
+          "https://github.com/YasserDRIF/tidy-t3"
+        ]
+      ],
+      "shot": "assets/shots/tidy-t3.png",
+      "catalog": "Community",
+      "stars": 0
+    },
+    {
+      "slug": "refined-t3code",
+      "title": "Refined T3Code",
+      "author": "@giovaborgogno",
+      "kind": "frontend",
+      "desc": "A quieter interface for the desktop app, shipped as an unofficial fork that only replaces the frontend.",
+      "repo": "https://github.com/giovaborgogno/refined-t3code",
+      "links": [
+        [
+          "Source",
+          "https://github.com/giovaborgogno/refined-t3code"
+        ]
+      ],
+      "shot": "assets/shots/refined-t3code.jpg",
+      "catalog": "Community",
+      "stars": 15
+    },
+    {
+      "slug": "t3-infinity",
+      "title": "T3 Infinity",
+      "author": "@ThomasMcFarlane",
+      "kind": "frontend",
+      "desc": "Custom frontend patches for T3 Desktop, including sidebar groups and hover menus, served by a signed asset server.",
+      "repo": "https://github.com/ThomasMcFarlane/t3-infinity",
+      "links": [
+        [
+          "Source",
+          "https://github.com/ThomasMcFarlane/t3-infinity"
+        ]
+      ],
+      "shot": "assets/shots/t3-infinity.png",
+      "catalog": "Community",
+      "stars": 0
+    },
+    {
+      "slug": "kiroshi",
+      "title": "Kiroshi",
+      "author": "@wyrd-company",
+      "kind": "frontend",
+      "desc": "Brings your team's tools into T3 Code Desktop through plugins.",
+      "repo": "https://github.com/wyrd-company/kiroshi",
+      "links": [
+        [
+          "Source",
+          "https://github.com/wyrd-company/kiroshi"
+        ]
+      ],
+      "catalog": "Community",
+      "stars": 0
+    },
+    {
+      "slug": "tokmeter",
+      "title": "TokMeter",
+      "author": "@ahnafudin",
+      "kind": "component",
+      "desc": "Live tokens per second, token usage and model history in T3 Code Desktop. Alpha.",
+      "repo": "https://github.com/ahnafudin/tokmeter",
+      "links": [
+        [
+          "Source",
+          "https://github.com/ahnafudin/tokmeter"
+        ]
+      ],
+      "catalog": "Community",
+      "stars": 0
+    },
+    {
+      "slug": "japanese-immersion",
+      "title": "Japanese Immersion",
+      "author": "@avinson",
+      "kind": "component",
+      "desc": "Learn Japanese from the coding replies you already read: words are swapped in, with the English and romaji on hover.",
+      "repo": "https://github.com/avinson/t3code-japanese-immersion",
+      "links": [
+        [
+          "Source",
+          "https://github.com/avinson/t3code-japanese-immersion"
+        ]
+      ],
+      "catalog": "Community",
+      "stars": 0
+    },
+    {
+      "slug": "mamie",
+      "title": "Mamie",
+      "author": "@guillaume-murat",
+      "kind": "component",
+      "desc": "A pixel-art grandmother at the bottom of the sidebar who gets you exercising while agents work. In French.",
+      "repo": "https://github.com/guillaume-murat/mamie-t3code",
+      "links": [
+        [
+          "Source",
+          "https://github.com/guillaume-murat/mamie-t3code"
+        ]
+      ],
+      "shot": "assets/shots/mamie.gif",
+      "catalog": "Community",
+      "stars": 0
+    },
+    {
+      "slug": "t3code-rtl-fix",
+      "title": "T3 Code RTL Fix",
+      "author": "@ShlomiPorush",
+      "kind": "component",
+      "desc": "Right-to-left layout and message alignment for Hebrew and Arabic, keeping code and paths left to right.",
+      "repo": "https://github.com/ShlomiPorush/t3code-rtl-fix",
+      "links": [
+        [
+          "Source",
+          "https://github.com/ShlomiPorush/t3code-rtl-fix"
+        ]
+      ],
+      "shot": "assets/shots/t3code-rtl-fix.jpg",
+      "catalog": "Community",
+      "stars": 2
+    },
+    {
+      "slug": "t3-patches",
+      "title": "t3-patches",
+      "author": "@mateusfbsoares",
+      "kind": "component",
+      "desc": "A collection of small desktop frontend patches for the composer, dictation, keyboard and reading.",
+      "repo": "https://github.com/mateusfbsoares/t3-patches",
+      "links": [
+        [
+          "Source",
+          "https://github.com/mateusfbsoares/t3-patches"
+        ]
+      ],
+      "catalog": "Community",
+      "stars": 0
+    },
+    {
+      "slug": "t3x-thought-translate",
+      "title": "Thought Translate",
+      "author": "@earlydreamer",
+      "kind": "component",
+      "desc": "Translate the reasoning bubbles in place. A T3 Code Extensions plugin, documented in Korean.",
+      "repo": "https://github.com/earlydreamer/t3x-thought-translate",
+      "links": [
+        [
+          "Source",
+          "https://github.com/earlydreamer/t3x-thought-translate"
+        ]
+      ],
+      "catalog": "Community",
+      "stars": 1
     }
   ],
   "spotted": [
