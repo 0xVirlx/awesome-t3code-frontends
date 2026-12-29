@@ -6075,7 +6075,7 @@
       "title": "Work Outline",
       "author": "@Meh-S-Eze",
       "kind": "frontend",
-      "desc": "Browse nested threads beside T3 chat. Click a group for its overview, or check threads across groups and draft one question in Master.",
+      "desc": "Check threads across groups and choose Draft in Master. Each checked thread becomes a link in one editable draft. Click a group name to open its overview.",
       "repo": "https://github.com/Meh-S-Eze/t3-work-outline",
       "links": [
         [
@@ -6094,7 +6094,7 @@
         "Collapsible sidebar with thread groups and status badges",
         "Focus on a branch or drag to reorder related threads",
         "Group overview chats and cross-project questions",
-        "Select threads to include as references in the T3 composer"
+        "Link checked threads in a Master draft and review before sending"
       ],
       "stars": 0
     }
