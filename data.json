@@ -6075,7 +6075,7 @@
       "title": "Work Outline",
       "author": "@Meh-S-Eze",
       "kind": "frontend",
-      "desc": "Check threads across groups and choose Draft in Master. Each checked thread becomes a link in one editable draft. Click a group name to open its overview.",
+      "desc": "Check threads across groups and choose Ask about selection. The Global Coordinator opens with the links in one editable draft. Click a group name for its Group Coordinator.",
       "repo": "https://github.com/Meh-S-Eze/t3-work-outline",
       "links": [
         [
@@ -6084,7 +6084,7 @@
         ],
         [
           "Desktop preview and setup",
-          "https://github.com/Meh-S-Eze/t3-work-outline/releases/tag/v0.1.1"
+          "https://github.com/Meh-S-Eze/t3-work-outline/releases/tag/v0.1.2"
         ]
       ],
       "shot": "assets/shots/work-outline.png",
@@ -6093,8 +6093,9 @@
       "tags": [
         "Collapsible sidebar with thread groups and status badges",
         "Focus on a branch or drag to reorder related threads",
-        "Group overview chats and cross-project questions",
-        "Link checked threads in a Master draft and review before sending"
+        "Open a Group Coordinator from its heading or ask across groups",
+        "Review checked thread links in the Global Coordinator before sending",
+        "Read and pin selected chats, or keep in-app notifications visible"
       ],
       "stars": 0
     }
