@@ -6069,6 +6069,34 @@
       ],
       "catalog": "Community",
       "stars": 1
+    },
+    {
+      "slug": "work-outline",
+      "title": "Work Outline",
+      "author": "@Meh-S-Eze",
+      "kind": "frontend",
+      "desc": "Browse nested threads beside the usual T3 chat. Open a group overview to catch up, or check a few conversations and ask one question across them.",
+      "repo": "https://github.com/Meh-S-Eze/t3-work-outline",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Meh-S-Eze/t3-work-outline"
+        ],
+        [
+          "Desktop preview and setup",
+          "https://github.com/Meh-S-Eze/t3-work-outline/releases/tag/v0.1.0"
+        ]
+      ],
+      "shot": "assets/shots/work-outline.png",
+      "tested": "0.1.18",
+      "catalog": "Community",
+      "tags": [
+        "Collapsible sidebar with thread groups and status badges",
+        "Focus on a branch or drag to reorder related threads",
+        "Group overview chats and cross-project questions",
+        "Select threads to include as references in the T3 composer"
+      ],
+      "stars": 0
     }
   ],
   "spotted": [
