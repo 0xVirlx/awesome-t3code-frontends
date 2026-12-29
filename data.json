@@ -1965,6 +1965,24 @@
       "stars": 1
     },
     {
+      "slug": "quadrant",
+      "title": "Quadrant: four threads at once",
+      "author": "@ozenalp22",
+      "kind": "frontend",
+      "desc": "Two, three or four live threads side by side. Drag them in from the sidebar, move and resize panes, and zoom with a shortcut. On a Mac it follows T3 Code's updates by itself.",
+      "repo": "https://github.com/ozenalp22/t3code-quadrant",
+      "links": [
+        [
+          "Source",
+          "https://github.com/ozenalp22/t3code-quadrant"
+        ]
+      ],
+      "shot": "assets/shots/quadrant.webp",
+      "tested": "0.1.18",
+      "catalog": "Community",
+      "stars": 0
+    },
+    {
       "slug": "mocha",
       "title": "Mocha",
       "author": "@maahirbr",
