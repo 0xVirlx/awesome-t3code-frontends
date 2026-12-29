@@ -6075,7 +6075,7 @@
       "title": "Work Outline",
       "author": "@Meh-S-Eze",
       "kind": "frontend",
-      "desc": "Browse nested threads beside the usual T3 chat. Open a group overview to catch up, or check a few conversations and ask one question across them.",
+      "desc": "Browse nested threads beside T3 chat. Click a group for its overview, or check threads across groups and draft one question in Master.",
       "repo": "https://github.com/Meh-S-Eze/t3-work-outline",
       "links": [
         [
@@ -6084,7 +6084,7 @@
         ],
         [
           "Desktop preview and setup",
-          "https://github.com/Meh-S-Eze/t3-work-outline/releases/tag/v0.1.0"
+          "https://github.com/Meh-S-Eze/t3-work-outline/releases/tag/v0.1.1"
         ]
       ],
       "shot": "assets/shots/work-outline.png",
