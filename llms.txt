@@ -46,6 +46,7 @@
 - [Refined T3Code](https://github.com/giovaborgogno/refined-t3code): by @giovaborgogno. A quieter interface for the desktop app, shipped as an unofficial fork that only replaces the frontend.
 - [T3 Infinity](https://github.com/ThomasMcFarlane/t3-infinity): by @ThomasMcFarlane. Custom frontend patches for T3 Desktop, including sidebar groups and hover menus, served by a signed asset server.
 - [Kiroshi](https://github.com/wyrd-company/kiroshi): by @wyrd-company. Brings your team's tools into T3 Code Desktop through plugins.
+- [Thread Roundup](https://github.com/Meh-S-Eze/t3-thread-roundup): by @Meh-S-Eze. Fold nested chats, reorder groups and open a coordinator for each group. Check chats across projects and choose Ask about selection to add their links to one draft.
 
 ## Components and add-ons
 - [Recent models in the picker](https://github.com/nihar5hah/t3swap): by @nihar5hah. The Favorites tab of the model picker leads with your five most-used models from the last 14 days, under Recent and Favorites headings.

@@ -6069,6 +6069,35 @@
       ],
       "catalog": "Community",
       "stars": 1
+    },
+    {
+      "slug": "work-outline",
+      "title": "Thread Roundup",
+      "author": "@Meh-S-Eze",
+      "kind": "frontend",
+      "desc": "Fold nested chats, reorder groups and open a coordinator for each group. Check chats across projects and choose Ask about selection to add their links to one draft.",
+      "repo": "https://github.com/Meh-S-Eze/t3-thread-roundup",
+      "links": [
+        [
+          "Source",
+          "https://github.com/Meh-S-Eze/t3-thread-roundup"
+        ],
+        [
+          "Desktop preview and setup",
+          "https://github.com/Meh-S-Eze/t3-thread-roundup/releases/tag/v0.1.4"
+        ]
+      ],
+      "shot": "assets/shots/work-outline.png",
+      "tested": "0.1.18",
+      "catalog": "Community",
+      "tags": [
+        "Collapsible sidebar with thread groups and status badges",
+        "Focus on a branch or drag to reorder groups and related threads",
+        "Open a Group Coordinator from its heading or ask across groups",
+        "Review checked thread links in the Global Coordinator before sending",
+        "Read and pin selected chats, or keep in-app notifications visible"
+      ],
+      "stars": 0
     }
   ],
   "spotted": [

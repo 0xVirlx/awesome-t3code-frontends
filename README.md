@@ -10,7 +10,7 @@
   <a href="https://swapui.com"><img alt="swapUI" src="https://img.shields.io/badge/catalog-swapUI-111111?style=flat-square"></a>
 </p>
 
-**267** projects compiled · **39** full-interface frontends · **49** components · **103** themes · **76** more without a screenshot yet · **29** community designs spotted on X and Reddit.
+**268** projects compiled · **40** full-interface frontends · **49** components · **103** themes · **76** more without a screenshot yet · **29** community designs spotted on X and Reddit.
 
 > [!WARNING]
 > A custom frontend has full access to your T3 Code desktop app. It can read your
@@ -87,6 +87,7 @@ Some projects combine several entries or provide an installer/CLI. Keep a versio
 | <img src="assets/shots/quadrant-sidebar.jpg" alt="Quadrant Sidebar" width="360"> | **[Quadrant Sidebar](https://github.com/qqz717/quadrant-sidebar)**<br>by @qqz717<br><sub>Community</sub><br><br>Sort threads into four Eisenhower quadrants with sections and subsections, across projects, with a filter per window.<br><br>[GitHub source](https://github.com/qqz717/quadrant-sidebar) |
 | <img src="assets/shots/tidy-t3.png" alt="Tidy T3" width="360"> | **[Tidy T3](https://github.com/YasserDRIF/tidy-t3)**<br>by @YasserDRIF<br><sub>Community</sub><br><br>A tidier look for the desktop app that leaves the server, chats and agents as they are, with a way back to the standard look.<br><br>[GitHub source](https://github.com/YasserDRIF/tidy-t3) |
 | <img src="assets/shots/t3-infinity.png" alt="T3 Infinity" width="360"> | **[T3 Infinity](https://github.com/ThomasMcFarlane/t3-infinity)**<br>by @ThomasMcFarlane<br><sub>Community</sub><br><br>Custom frontend patches for T3 Desktop, including sidebar groups and hover menus, served by a signed asset server.<br><br>[GitHub source](https://github.com/ThomasMcFarlane/t3-infinity) |
+| <img src="assets/shots/work-outline.png" alt="A recorder app lists nested tests and a bookshop lists separate issues. Two chats are checked for a follow-up in the Global Coordinator." width="360"> | **[Thread Roundup](https://github.com/Meh-S-Eze/t3-thread-roundup)**<br>by @Meh-S-Eze<br><sub>tested on `0.1.18` · Community</sub><br><br>Fold nested chats, reorder groups and open a coordinator for each group. Check chats across projects and choose Ask about selection to add their links to one draft.<br><br>[GitHub source](https://github.com/Meh-S-Eze/t3-thread-roundup) · [Desktop preview and setup](https://github.com/Meh-S-Eze/t3-thread-roundup/releases/tag/v0.1.4) |
 
 ## Components and add-ons
 
