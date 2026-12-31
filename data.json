@@ -305,7 +305,7 @@
         "Hover shows what is left and when it resets; a click opens the Usage page",
         "Providers without reported limits get no ring, and the usual Usage button stays if none report any"
       ],
-      "stars": 18
+      "stars": 19
     },
     {
       "slug": "glide-and-graphite",
@@ -522,7 +522,7 @@
         "Thread details show the provider pool and what the thread has cost",
         "Settings → t3+ with previews, per profile and device"
       ],
-      "stars": 17
+      "stars": 19
     },
     {
       "slug": "repo-pages",
@@ -592,7 +592,7 @@
         "Home, Live and 7d views, project frames and a machine filter",
         "Bells on finished threads you have not opened, and a Needs input view"
       ],
-      "stars": 78
+      "stars": 83
     },
     {
       "slug": "arabic-rtl",
@@ -763,7 +763,7 @@
         "Two separate switches in Settings → Labs, with a live preview of the sidebar",
         "A G3code wordmark replaces the T3 Code name in the titlebar"
       ],
-      "stars": 0
+      "stars": 1
     },
     {
       "slug": "bot2bot-inbox",
@@ -1275,7 +1275,7 @@
       "tested": "0.1.16",
       "catalog": "Community",
       "tags": [],
-      "stars": 5
+      "stars": 6
     },
     {
       "slug": "working-overview",
@@ -1332,7 +1332,7 @@
       "tested": "0.1.16",
       "catalog": "Community",
       "tags": [],
-      "stars": 52
+      "stars": 53
     },
     {
       "slug": "homebrew-theme",
@@ -1550,7 +1550,7 @@
         "Four sidebar positions and four tile appearances",
         "Zero core changes: loads through View > Use Custom Frontend"
       ],
-      "stars": 0
+      "stars": 5
     },
     {
       "slug": "composed-plugin-frontend",
@@ -1764,7 +1764,7 @@
       "shot": "assets/shots/captains.jpg",
       "catalog": "T3 Swap",
       "tested": "0.1.17 and 0.1.18 nightlies 20261219.6491 to 20261222.6600",
-      "stars": 90
+      "stars": 104
     },
     {
       "slug": "t3-openbot",
@@ -1790,7 +1790,7 @@
       "shot": "assets/shots/t3-openbot.jpg",
       "catalog": "T3 Swap",
       "tested": "0.1.18-nightly.20261221.6574",
-      "stars": 131
+      "stars": 155
     },
     {
       "slug": "composer-hud",
@@ -2098,7 +2098,7 @@
       ],
       "shot": null,
       "catalog": "Community",
-      "stars": 22
+      "stars": 32
     },
     {
       "slug": "t3code-extras",
@@ -2896,7 +2896,7 @@
       ],
       "shot": "assets/shots/refurnish.jpg",
       "catalog": "Community",
-      "stars": 155
+      "stars": 161
     },
     {
       "slug": "t3-clawd",
@@ -2921,7 +2921,7 @@
         "app",
         "minimal"
       ],
-      "stars": 189
+      "stars": 188
     },
     {
       "slug": "moonlit-sands",
@@ -3643,7 +3643,7 @@
         "nature",
         "glass"
       ],
-      "stars": 50
+      "stars": 53
     },
     {
       "slug": "jh-pixel-worlds",
@@ -4434,7 +4434,7 @@
         "art",
         "animated"
       ],
-      "stars": 8
+      "stars": 10
     },
     {
       "slug": "grain-green",
@@ -4878,7 +4878,7 @@
         "app",
         "minimal"
       ],
-      "stars": 0
+      "stars": 1
     },
     {
       "slug": "pastel-tether-theme",
@@ -5233,7 +5233,7 @@
         "looks",
         "usage"
       ],
-      "stars": 14
+      "stars": 34
     },
     {
       "slug": "pinned-messages",
@@ -5456,7 +5456,7 @@
         "reading",
         "ollama"
       ],
-      "stars": 0
+      "stars": 1
     },
     {
       "slug": "blood-code",
@@ -5483,7 +5483,7 @@
         "theme",
         "performance"
       ],
-      "stars": 28
+      "stars": 42
     },
     {
       "slug": "focus",
@@ -5508,7 +5508,7 @@
         "minimal",
         "reading"
       ],
-      "stars": 9
+      "stars": 13
     },
     {
       "slug": "vi3code",
@@ -5562,7 +5562,7 @@
         "subagents",
         "workflows"
       ],
-      "stars": 4
+      "stars": 6
     },
     {
       "slug": "voice-call",
@@ -5589,7 +5589,7 @@
         "codex",
         "claude"
       ],
-      "stars": 4
+      "stars": 6
     },
     {
       "slug": "project-shortcuts",
@@ -5634,7 +5634,7 @@
       ],
       "shot": "assets/shots/quadrant-sidebar.jpg",
       "catalog": "Community",
-      "stars": 0
+      "stars": 1
     },
     {
       "slug": "voice-companion",
@@ -5818,7 +5818,7 @@
       ],
       "shot": "assets/shots/t3code-extensions.png",
       "catalog": "Community",
-      "stars": 26
+      "stars": 28
     },
     {
       "slug": "t3x-desk-pets",
@@ -5886,7 +5886,7 @@
       ],
       "shot": "assets/shots/dither-code.jpg",
       "catalog": "Community",
-      "stars": 50
+      "stars": 98
     },
     {
       "slug": "overhaul",
@@ -5937,7 +5937,7 @@
       ],
       "shot": "assets/shots/refined-t3code.jpg",
       "catalog": "Community",
-      "stars": 15
+      "stars": 16
     },
     {
       "slug": "t3-infinity",
@@ -6069,6 +6069,980 @@
       ],
       "catalog": "Community",
       "stars": 1
+    },
+    {
+      "slug": "quadrant",
+      "title": "Quadrant: four threads at once",
+      "author": "@ozenalp22",
+      "kind": "frontend",
+      "desc": "Two, three or four live threads side by side. Drag them in from the sidebar, move and resize panes, and zoom with a shortcut. On a Mac it follows T3 Code's updates by itself.",
+      "repo": "https://github.com/ozenalp22/t3code-quadrant",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/ozenalp22/t3code-quadrant"
+        ],
+        [
+          "T3 Swap",
+          "https://t3swap.vercel.app/f/quadrant-up-to-four-threads-side-by-side"
+        ],
+        [
+          "swapUI",
+          "https://swapui.com/f/quadrant"
+        ],
+        [
+          "T3 Extensions",
+          "https://t3extensions.com"
+        ]
+      ],
+      "shot": "assets/shots/quadrant.webp",
+      "tested": "0.1.18 and 0.1.19-nightly",
+      "catalog": "T3 Swap",
+      "tags": [
+        "split view",
+        "panes",
+        "layout",
+        "keyboard"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "work-outline",
+      "title": "Thread Roundup",
+      "author": "@Meh-S-Eze",
+      "kind": "frontend",
+      "desc": "Fold nested chats, reorder groups and open a coordinator for each group. Check chats across projects and choose Ask about selection to add their links to one draft.",
+      "repo": "https://github.com/Meh-S-Eze/t3-thread-roundup",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/Meh-S-Eze/t3-thread-roundup"
+        ],
+        [
+          "Desktop preview and setup",
+          "https://github.com/Meh-S-Eze/t3-thread-roundup/releases/tag/v0.1.4"
+        ]
+      ],
+      "shot": "assets/shots/work-outline.png",
+      "tested": "0.1.18",
+      "catalog": "Community",
+      "tags": [
+        "sidebar",
+        "groups",
+        "coordinator",
+        "multi-agent"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "yoyo",
+      "title": "Yoyo",
+      "author": "@kenxcomp",
+      "kind": "frontend",
+      "desc": "One page that collects open questions and progress from all your coding agents across projects, with multi-model retries, role routing and six light/dark themes. English and Simplified Chinese. macOS.",
+      "repo": "https://github.com/kenxcomp/yoyo-t3-frontend",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/kenxcomp/yoyo-t3-frontend"
+        ],
+        [
+          "T3 Extensions",
+          "https://t3extensions.com"
+        ]
+      ],
+      "shot": "assets/shots/yoyo.webp",
+      "tested": "0.1.18",
+      "catalog": "T3 Extensions",
+      "tags": [
+        "multi-agent",
+        "workflow",
+        "themes",
+        "macos"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "threadwall",
+      "title": "Threadwall",
+      "author": "@carlosrudriguez",
+      "kind": "frontend",
+      "desc": "Turns the T3 Code home screen into a board of coding agent threads so you can check every session at a glance, with three optional themes.",
+      "repo": "https://github.com/carlosrudriguez/threadwall",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/carlosrudriguez/threadwall"
+        ]
+      ],
+      "shot": "assets/shots/threadwall.webp",
+      "catalog": "Community",
+      "tags": [
+        "board",
+        "home",
+        "themes",
+        "multi-agent"
+      ],
+      "stars": 48
+    },
+    {
+      "slug": "keshav-t3code",
+      "title": "T3 Code custom frontend (keshav-exe)",
+      "author": "@keshav-exe",
+      "kind": "frontend",
+      "desc": "An unofficial redesign of the T3 Code desktop app installed as a custom frontend, refreshing the main window, new thread view, sidebar and settings.",
+      "repo": "https://github.com/keshav-exe/t3code-custom-frontend",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/keshav-exe/t3code-custom-frontend"
+        ]
+      ],
+      "shot": "assets/shots/keshav-t3code.jpg",
+      "catalog": "Community",
+      "tags": [
+        "redesign",
+        "sidebar",
+        "settings"
+      ],
+      "stars": 8
+    },
+    {
+      "slug": "t3-foyer",
+      "title": "Foyer",
+      "author": "@git-pi-e",
+      "kind": "frontend",
+      "desc": "A configurable, opinionated custom frontend (not a fork) built as one calm home for all your coding agents, with light and dark themes.",
+      "repo": "https://github.com/git-pi-e/t3-foyer",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/git-pi-e/t3-foyer"
+        ]
+      ],
+      "shot": "assets/shots/t3-foyer.jpg",
+      "catalog": "Community",
+      "tags": [
+        "home",
+        "minimal",
+        "themes"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "calmer-t3code",
+      "title": "Calmer",
+      "author": "@aymendn",
+      "kind": "frontend",
+      "desc": "A quieter, minimal interface for the T3 Code desktop app with profiles, refined approvals and a cleaner sidebar.",
+      "repo": "https://github.com/aymendn/calmer-t3code",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/aymendn/calmer-t3code"
+        ]
+      ],
+      "shot": "assets/shots/calmer-t3code.webp",
+      "catalog": "Community",
+      "tags": [
+        "minimal",
+        "profiles",
+        "sidebar"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "t3-studio",
+      "title": "T3 Studio",
+      "author": "@panduka56",
+      "kind": "frontend",
+      "desc": "Studio custom frontend with a Kanban agent board, split-pane chat drawer, card branching, Dark and SETO Light themes, MCP tool packs and a multi-machine feed.",
+      "repo": "https://github.com/panduka56/t3-studio",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/panduka56/t3-studio"
+        ]
+      ],
+      "shot": "assets/shots/t3-studio.png",
+      "catalog": "Community",
+      "tags": [
+        "kanban",
+        "split view",
+        "themes",
+        "multi-agent"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "black-squadron",
+      "title": "Black Squadron 1",
+      "author": "@adv-11",
+      "kind": "frontend",
+      "desc": "An unofficial custom frontend for following agent handoffs, inspecting tool calls and catching up quickly on long runs.",
+      "repo": "https://github.com/adv-11/black-squadron",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/adv-11/black-squadron"
+        ]
+      ],
+      "shot": "assets/shots/black-squadron.png",
+      "catalog": "Community",
+      "tags": [
+        "multi-agent",
+        "handoffs",
+        "tool calls"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "t3-sift",
+      "title": "Sift",
+      "author": "@greglum",
+      "kind": "frontend",
+      "desc": "Custom frontend (not a fork) with an urgency-sorted queue across projects, a 2.5D Fleet map, bulk triage, local notifications and an optional GitHub cockpit.",
+      "repo": "https://github.com/greglum/t3-sift",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/greglum/t3-sift"
+        ]
+      ],
+      "shot": "assets/shots/t3-sift.webp",
+      "catalog": "Community",
+      "tags": [
+        "queue",
+        "fleet",
+        "triage",
+        "github"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "adhd-plus",
+      "title": "ADHD+",
+      "author": "@jagrat7",
+      "kind": "frontend",
+      "desc": "A workspace-first custom frontend for the T3 Code desktop app that keeps your threads, agents, projects and settings intact.",
+      "repo": "https://github.com/jagrat7/ADHD-plus",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/jagrat7/ADHD-plus"
+        ]
+      ],
+      "shot": "assets/shots/adhd-plus.png",
+      "catalog": "Community",
+      "tags": [
+        "workspace",
+        "focus",
+        "layout"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "nerv-console",
+      "title": "NERV console",
+      "author": "@DanielOu1208",
+      "kind": "frontend",
+      "desc": "An unofficial custom frontend that restyles the T3 Code desktop app as the MAGI terminal from Neon Genesis Evangelion.",
+      "repo": "https://github.com/DanielOu1208/nerv-console",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/DanielOu1208/nerv-console"
+        ]
+      ],
+      "shot": "assets/shots/nerv-console.png",
+      "catalog": "Community",
+      "tags": [
+        "retro",
+        "terminal",
+        "anime"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "lucky-star-console",
+      "title": "Lucky Star console",
+      "author": "@DanielOu1208",
+      "kind": "frontend",
+      "desc": "An unofficial custom frontend that restyles the T3 Code desktop app as a 2007 Lucky Star fansite.",
+      "repo": "https://github.com/DanielOu1208/lucky-star-console",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/DanielOu1208/lucky-star-console"
+        ]
+      ],
+      "shot": "assets/shots/lucky-star-console.png",
+      "catalog": "Community",
+      "tags": [
+        "retro",
+        "anime",
+        "novelty"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "t3-docs-console",
+      "title": "T3 Docs console",
+      "author": "@DanielOu1208",
+      "kind": "frontend",
+      "desc": "An unofficial custom frontend that disguises the T3 Code desktop app as a Google Docs tab, turning agent steps into document suggestions.",
+      "repo": "https://github.com/DanielOu1208/t3-docs-console",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/DanielOu1208/t3-docs-console"
+        ]
+      ],
+      "shot": "assets/shots/t3-docs-console.png",
+      "catalog": "Community",
+      "tags": [
+        "disguise",
+        "novelty"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "t3-prism",
+      "title": "T3 Prism",
+      "author": "@nsxdd66",
+      "kind": "frontend",
+      "desc": "Custom frontend visual suite with agent-aware pixel and humanoid mascots for T3 Code Beta 0.1.18 on macOS and Windows. Docs in Chinese.",
+      "repo": "https://github.com/nsxdd66/t3-prism",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/nsxdd66/t3-prism"
+        ]
+      ],
+      "shot": "assets/shots/t3-prism.png",
+      "tested": "0.1.18",
+      "catalog": "Community",
+      "tags": [
+        "mascots",
+        "themes",
+        "pixel art"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "t3-companion",
+      "title": "t3-companion",
+      "author": "@NiroulaSunam",
+      "kind": "frontend",
+      "desc": "Companion sidebar, animated AI-agent companions and the Alpine Horizon theme for T3 Code 0.1.18.",
+      "repo": "https://github.com/NiroulaSunam/t3-companion",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/NiroulaSunam/t3-companion"
+        ]
+      ],
+      "shot": "assets/shots/t3-companion.png",
+      "tested": "0.1.18",
+      "catalog": "Community",
+      "tags": [
+        "sidebar",
+        "companions",
+        "themes"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "rust-t3deck",
+      "title": "t3deck",
+      "author": "@conao3",
+      "kind": "frontend",
+      "desc": "Multi-tier nested sidebar deck for T3 Code.",
+      "repo": "https://github.com/conao3/rust-t3deck",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/conao3/rust-t3deck"
+        ]
+      ],
+      "shot": "assets/shots/rust-t3deck.png",
+      "catalog": "Community",
+      "tags": [
+        "sidebar",
+        "nested",
+        "layout"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "plugins",
+      "title": "Plugins",
+      "author": "@ChrisLally",
+      "kind": "component",
+      "desc": "Adds Settings → Plugins to T3 Code Desktop so you can review and install plugins from GitHub, a folder or an environment.",
+      "repo": "https://github.com/ChrisLally/t3code-plugins",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/ChrisLally/t3code-plugins"
+        ],
+        [
+          "swapUI",
+          "https://swapui.com/f/plugins"
+        ]
+      ],
+      "shot": "assets/shots/plugins.png",
+      "catalog": "swapUI",
+      "tags": [
+        "plugins",
+        "settings"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "cli-ergonomics",
+      "title": "CLI Ergonomics",
+      "author": "@bmundt",
+      "kind": "component",
+      "desc": "Terminal-agent workflows for T3 Code: ! shell commands in a shared thread terminal, Vim composer mode, selection copy and keyboard-first composer chat.",
+      "repo": "https://github.com/bmundt/t3code/tree/cli-ergonomics",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/bmundt/t3code/tree/cli-ergonomics"
+        ],
+        [
+          "T3 Extensions",
+          "https://t3extensions.com"
+        ]
+      ],
+      "shot": "assets/shots/cli-ergonomics.webp",
+      "tested": "0.1.18",
+      "catalog": "T3 Extensions",
+      "tags": [
+        "vim",
+        "terminal",
+        "shell",
+        "keyboard"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "orchestration-presets",
+      "title": "Orchestration Presets",
+      "author": "@chuichui6",
+      "kind": "component",
+      "desc": "Pure-frontend multi-model orchestration manager: switch Lead, Plan, Build and Review presets, cap parallel workers (1–5) and toggle Single-Agent Lock right from the composer bar.",
+      "repo": "https://github.com/chuichui6/t3-orchestration-presets",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/chuichui6/t3-orchestration-presets"
+        ],
+        [
+          "T3 Extensions",
+          "https://t3extensions.com"
+        ]
+      ],
+      "shot": "assets/shots/orchestration-presets.webp",
+      "tested": "0.1.18",
+      "catalog": "T3 Extensions",
+      "tags": [
+        "orchestration",
+        "presets",
+        "multi-agent",
+        "composer"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "t3-reset-watch",
+      "title": "T3 Reset Watch",
+      "author": "@pyushjain",
+      "kind": "component",
+      "desc": "Adds a Reset Watch card below your Codex quota bars in Usage → Limits with countdowns for announced resets and community forecasts from codex-resets.com.",
+      "repo": "https://github.com/pyushjain/t3-reset-watch",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/pyushjain/t3-reset-watch"
+        ],
+        [
+          "T3 Extensions",
+          "https://t3extensions.com"
+        ]
+      ],
+      "shot": "assets/shots/t3-reset-watch.jpg",
+      "tested": "0.1.18 and 0.1.16",
+      "catalog": "T3 Extensions",
+      "tags": [
+        "codex",
+        "usage",
+        "limits"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "t3-3d-studio",
+      "title": "3D Studio",
+      "author": "@MateuszJuszczyk",
+      "kind": "component",
+      "desc": "Make and change 3D models inside T3 Code without a fork: describe an object, click a part and say what to change right next to your thread.",
+      "repo": "https://github.com/MateuszJuszczyk/t3-3d-studio",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/MateuszJuszczyk/t3-3d-studio"
+        ]
+      ],
+      "shot": "assets/shots/t3-3d-studio.webp",
+      "catalog": "Community",
+      "tags": [
+        "3d",
+        "preview",
+        "panel"
+      ],
+      "stars": 1
+    },
+    {
+      "slug": "t3-busy-clawd",
+      "title": "Busy Clawd",
+      "author": "@Moriz82",
+      "kind": "component",
+      "desc": "A pixel-art Clawd perched on T3 Code's message box who acts out what your agent is doing, with a native theme, wardrobe CLI and optional live watcher.",
+      "repo": "https://github.com/Moriz82/t3-busy-clawd",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/Moriz82/t3-busy-clawd"
+        ]
+      ],
+      "shot": "assets/shots/t3-busy-clawd.png",
+      "catalog": "Community",
+      "tags": [
+        "pet",
+        "pixel art",
+        "composer"
+      ],
+      "stars": 2
+    },
+    {
+      "slug": "eddie318-tokmeter",
+      "title": "Tokmeter (Eddie318)",
+      "author": "@Eddie318",
+      "kind": "component",
+      "desc": "Per-turn token speed estimates as an unofficial custom frontend patch, with reasoning included and known tool waits excluded.",
+      "repo": "https://github.com/Eddie318/tokmeter",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/Eddie318/tokmeter"
+        ]
+      ],
+      "shot": "assets/shots/eddie318-tokmeter.gif",
+      "catalog": "Community",
+      "tags": [
+        "tokens",
+        "speed",
+        "usage"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "t3code-prism-ui",
+      "title": "t3code-prism-ui",
+      "author": "@AlexLIAOPOLY",
+      "kind": "component",
+      "desc": "UI overlay adding a Claude Desktop–style context window meter, throughput popover, multi-pool quota rings, auto-compact and /usage view.",
+      "repo": "https://github.com/AlexLIAOPOLY/t3code-prism-ui",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/AlexLIAOPOLY/t3code-prism-ui"
+        ]
+      ],
+      "shot": "assets/shots/t3code-prism-ui.png",
+      "catalog": "Community",
+      "tags": [
+        "usage",
+        "context",
+        "quota",
+        "tokens"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "t3code-seasonal-scenery",
+      "title": "T3 Seasonal Scenery",
+      "author": "@grammhny",
+      "kind": "component",
+      "desc": "Canvas 2D seasonal scenery patch (winter, spring, summer and fall) and custom frontend package for T3 Code Desktop.",
+      "repo": "https://github.com/grammhny/t3code-seasonal-scenery",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/grammhny/t3code-seasonal-scenery"
+        ]
+      ],
+      "shot": "assets/shots/t3code-seasonal-scenery.png",
+      "tested": "0.1.17-nightly.20261218.6431",
+      "catalog": "Community",
+      "tags": [
+        "canvas",
+        "background",
+        "seasons"
+      ],
+      "stars": 1
+    },
+    {
+      "slug": "t3code-usage-profile",
+      "title": "Usage Profile",
+      "author": "@techparamveer",
+      "kind": "component",
+      "desc": "A profile page for your AI coding stats with a token heatmap, favourite models and a shareable grainy stats card.",
+      "repo": "https://github.com/techparamveer/t3code-usage-profile",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/techparamveer/t3code-usage-profile"
+        ]
+      ],
+      "shot": "assets/shots/t3code-usage-profile.png",
+      "catalog": "Community",
+      "tags": [
+        "usage",
+        "stats",
+        "heatmap"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "paper-and-ink-workspace",
+      "title": "Paper & Ink",
+      "author": "@linyushuo0818",
+      "kind": "theme",
+      "desc": "Warm editorial Paper & Ink theme pack with hand-drawn SVGs and wallpapers for T3 Code, Obsidian and Antigravity.",
+      "repo": "https://github.com/linyushuo0818/paper-and-ink-workspace",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/linyushuo0818/paper-and-ink-workspace"
+        ]
+      ],
+      "shot": "assets/shots/paper-and-ink-workspace.png",
+      "catalog": "Community",
+      "tags": [
+        "light",
+        "editorial",
+        "warm"
+      ],
+      "stars": 2
+    },
+    {
+      "slug": "claude-paper-themes",
+      "title": "Claude Paper (Warm Paper & Warm Night)",
+      "author": "@Fanghj256",
+      "kind": "theme",
+      "desc": "Warm Paper and Warm Night themes with 455 Paper Fold file icons and 4 bundled fonts for Tern and T3 Code.",
+      "repo": "https://github.com/Fanghj256/claude-paper-themes",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/Fanghj256/claude-paper-themes"
+        ]
+      ],
+      "shot": "assets/shots/claude-paper-themes.png",
+      "catalog": "Community",
+      "tags": [
+        "light",
+        "dark",
+        "warm",
+        "icons"
+      ],
+      "stars": 1
+    },
+    {
+      "slug": "t3code-zed-themes",
+      "title": "Zed themes for T3 Code",
+      "author": "@Muhammad-Owais-Warsi",
+      "kind": "theme",
+      "desc": "Zed's One, Ayu and Gruvbox light and dark themes converted for T3 Code using Zed's exact colors.",
+      "repo": "https://github.com/Muhammad-Owais-Warsi/t3code-zed-themes",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/Muhammad-Owais-Warsi/t3code-zed-themes"
+        ]
+      ],
+      "shot": "assets/shots/t3code-zed-themes.png",
+      "catalog": "Community",
+      "tags": [
+        "dark",
+        "light",
+        "zed",
+        "gruvbox"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "talos",
+      "title": "Talos",
+      "author": "@Kaysuto",
+      "kind": "theme",
+      "desc": "A graphite and copper dark theme for T3 Code on desktop, web and mobile. Docs in French.",
+      "repo": "https://github.com/Kaysuto/talos",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/Kaysuto/talos"
+        ]
+      ],
+      "shot": "assets/shots/talos.png",
+      "catalog": "Community",
+      "tags": [
+        "dark",
+        "copper",
+        "graphite"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "pseudoseed-t3themes",
+      "title": "t3Themes (Gibson '95)",
+      "author": "@pseudoseed",
+      "kind": "theme",
+      "desc": "Custom light and dark themes for T3 Code web and desktop inspired by Hackers (1995).",
+      "repo": "https://github.com/pseudoseed/t3Themes",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/pseudoseed/t3Themes"
+        ]
+      ],
+      "shot": "assets/shots/pseudoseed-t3themes.webp",
+      "catalog": "Community",
+      "tags": [
+        "retro",
+        "cyberpunk",
+        "dark",
+        "light"
+      ],
+      "stars": 1
+    },
+    {
+      "slug": "blood-theme",
+      "title": "blood-theme",
+      "author": "@orls0xF",
+      "kind": "theme",
+      "desc": "Unofficial color themes based on blood-lang.org, including T3 Code JSON themes alongside editors, terminals and other coding agents.",
+      "repo": "https://github.com/orls0xF/blood-theme",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/orls0xF/blood-theme"
+        ]
+      ],
+      "catalog": "Community",
+      "tags": [
+        "dark",
+        "light",
+        "theme"
+      ],
+      "stars": 9
+    },
+    {
+      "slug": "t3-goals",
+      "title": "t3-goals",
+      "author": "@joshp123",
+      "kind": "component",
+      "desc": "Goal-driven project and thread primitives for multi-agent work, with a drop-in T3 Code Custom Frontend overlay.",
+      "repo": "https://github.com/joshp123/t3-goals",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/joshp123/t3-goals"
+        ]
+      ],
+      "catalog": "Community",
+      "tags": [
+        "goals",
+        "multi-agent",
+        "overlay"
+      ],
+      "stars": 4
+    },
+    {
+      "slug": "devhe4d-t3code-themes",
+      "title": "T3 Code Themes (devhe4d)",
+      "author": "@devhe4d",
+      "kind": "theme",
+      "desc": "17 light and dark themes for T3 Code with a live gallery and individual or full-pack installation.",
+      "repo": "https://github.com/devhe4d/t3code-themes",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/devhe4d/t3code-themes"
+        ],
+        [
+          "Live gallery",
+          "https://devhe4d.github.io/t3code-themes/"
+        ]
+      ],
+      "catalog": "Community",
+      "tags": [
+        "dark",
+        "light",
+        "pack"
+      ],
+      "stars": 1
+    },
+    {
+      "slug": "t3-theme-match",
+      "title": "t3-theme-match",
+      "author": "@diip3sh",
+      "kind": "component",
+      "desc": "Theme colors, sticky notes and agent activity add-ons for the refurnish custom frontend of T3 Code.",
+      "repo": "https://github.com/diip3sh/t3-theme-match",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/diip3sh/t3-theme-match"
+        ]
+      ],
+      "catalog": "Community",
+      "tags": [
+        "refurnish",
+        "notes",
+        "activity",
+        "themes"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "t3-argus",
+      "title": "t3-argus",
+      "author": "@deanjstone",
+      "kind": "component",
+      "desc": "Standalone custom frontend overlay and patch harness for T3 Code.",
+      "repo": "https://github.com/deanjstone/t3-argus",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/deanjstone/t3-argus"
+        ]
+      ],
+      "catalog": "Community",
+      "tags": [
+        "overlay",
+        "patches"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "t3-initiatives",
+      "title": "T3 Initiatives",
+      "author": "@PaulAshraf",
+      "kind": "frontend",
+      "desc": "Claude Projects–style custom frontend overlay for T3 Code Desktop with a persistent Lead Orchestrator.",
+      "repo": "https://github.com/PaulAshraf/t3-initiatives",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/PaulAshraf/t3-initiatives"
+        ]
+      ],
+      "catalog": "Community",
+      "tags": [
+        "projects",
+        "orchestration",
+        "overlay"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "t3code-devin-frontend",
+      "title": "Devin-style frontend",
+      "author": "@subhanmahmood",
+      "kind": "frontend",
+      "desc": "An unofficial Devin-style custom frontend for the T3 Code desktop app.",
+      "repo": "https://github.com/subhanmahmood/t3code-devin-frontend",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/subhanmahmood/t3code-devin-frontend"
+        ]
+      ],
+      "catalog": "Community",
+      "tags": [
+        "layout",
+        "redesign"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "t3-slack",
+      "title": "Side Inbox (t3-slack)",
+      "author": "@benglewis",
+      "kind": "frontend",
+      "desc": "An unofficial desktop frontend overlay for T3 Code v0.1.18 that puts Slack conversations alongside agent threads.",
+      "repo": "https://github.com/benglewis/t3-slack",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/benglewis/t3-slack"
+        ]
+      ],
+      "tested": "0.1.18",
+      "catalog": "Community",
+      "tags": [
+        "slack",
+        "inbox",
+        "sidebar"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "t3code-liquid-glass-realms",
+      "title": "Liquid Glass + Realms",
+      "author": "@yuzh2001",
+      "kind": "frontend",
+      "desc": "Web-UI-only custom frontend fusing Liquid Glass, Realms and Virtual Folders, nested GTD shelves and per-thread speed/cache stats.",
+      "repo": "https://github.com/yuzh2001/t3code-liquid-glass-realms",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/yuzh2001/t3code-liquid-glass-realms"
+        ]
+      ],
+      "catalog": "Community",
+      "tags": [
+        "glass",
+        "folders",
+        "gtd",
+        "stats"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "t3code-usage-mod",
+      "title": "T3 Code usage mod",
+      "author": "@dsbelda",
+      "kind": "component",
+      "desc": "Frontend-only mod showing per-model usage per response and thread, plus a weekly quota estimate, via Custom Frontend.",
+      "repo": "https://github.com/dsbelda/t3code-usage-mod",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/dsbelda/t3code-usage-mod"
+        ]
+      ],
+      "catalog": "Community",
+      "tags": [
+        "usage",
+        "tokens",
+        "quota"
+      ],
+      "stars": 0
     }
   ],
   "spotted": [

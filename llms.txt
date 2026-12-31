@@ -46,6 +46,23 @@
 - [Refined T3Code](https://github.com/giovaborgogno/refined-t3code): by @giovaborgogno. A quieter interface for the desktop app, shipped as an unofficial fork that only replaces the frontend.
 - [T3 Infinity](https://github.com/ThomasMcFarlane/t3-infinity): by @ThomasMcFarlane. Custom frontend patches for T3 Desktop, including sidebar groups and hover menus, served by a signed asset server.
 - [Kiroshi](https://github.com/wyrd-company/kiroshi): by @wyrd-company. Brings your team's tools into T3 Code Desktop through plugins.
+- [Quadrant: four threads at once](https://github.com/ozenalp22/t3code-quadrant): by @ozenalp22. Two, three or four live threads side by side. Drag them in from the sidebar, move and resize panes, and zoom with a shortcut. On a Mac it follows T3 Code's updates by itself.
+- [Thread Roundup](https://github.com/Meh-S-Eze/t3-thread-roundup): by @Meh-S-Eze. Fold nested chats, reorder groups and open a coordinator for each group. Check chats across projects and choose Ask about selection to add their links to one draft.
+- [Yoyo](https://github.com/kenxcomp/yoyo-t3-frontend): by @kenxcomp. One page that collects open questions and progress from all your coding agents across projects, with multi-model retries, role routing and six light/dark themes. English and Simplified Chinese. macOS.
+- [Threadwall](https://github.com/carlosrudriguez/threadwall): by @carlosrudriguez. Turns the T3 Code home screen into a board of coding agent threads so you can check every session at a glance, with three optional themes.
+- [T3 Code custom frontend (keshav-exe)](https://github.com/keshav-exe/t3code-custom-frontend): by @keshav-exe. An unofficial redesign of the T3 Code desktop app installed as a custom frontend, refreshing the main window, new thread view, sidebar and settings.
+- [Foyer](https://github.com/git-pi-e/t3-foyer): by @git-pi-e. A configurable, opinionated custom frontend (not a fork) built as one calm home for all your coding agents, with light and dark themes.
+- [Calmer](https://github.com/aymendn/calmer-t3code): by @aymendn. A quieter, minimal interface for the T3 Code desktop app with profiles, refined approvals and a cleaner sidebar.
+- [T3 Studio](https://github.com/panduka56/t3-studio): by @panduka56. Studio custom frontend with a Kanban agent board, split-pane chat drawer, card branching, Dark and SETO Light themes, MCP tool packs and a multi-machine feed.
+- [Black Squadron 1](https://github.com/adv-11/black-squadron): by @adv-11. An unofficial custom frontend for following agent handoffs, inspecting tool calls and catching up quickly on long runs.
+- [Sift](https://github.com/greglum/t3-sift): by @greglum. Custom frontend (not a fork) with an urgency-sorted queue across projects, a 2.5D Fleet map, bulk triage, local notifications and an optional GitHub cockpit.
+- [ADHD+](https://github.com/jagrat7/ADHD-plus): by @jagrat7. A workspace-first custom frontend for the T3 Code desktop app that keeps your threads, agents, projects and settings intact.
+- [NERV console](https://github.com/DanielOu1208/nerv-console): by @DanielOu1208. An unofficial custom frontend that restyles the T3 Code desktop app as the MAGI terminal from Neon Genesis Evangelion.
+- [Lucky Star console](https://github.com/DanielOu1208/lucky-star-console): by @DanielOu1208. An unofficial custom frontend that restyles the T3 Code desktop app as a 2007 Lucky Star fansite.
+- [T3 Docs console](https://github.com/DanielOu1208/t3-docs-console): by @DanielOu1208. An unofficial custom frontend that disguises the T3 Code desktop app as a Google Docs tab, turning agent steps into document suggestions.
+- [T3 Prism](https://github.com/nsxdd66/t3-prism): by @nsxdd66. Custom frontend visual suite with agent-aware pixel and humanoid mascots for T3 Code Beta 0.1.18 on macOS and Windows. Docs in Chinese.
+- [t3-companion](https://github.com/NiroulaSunam/t3-companion): by @NiroulaSunam. Companion sidebar, animated AI-agent companions and the Alpine Horizon theme for T3 Code 0.1.18.
+- [t3deck](https://github.com/conao3/rust-t3deck): by @conao3. Multi-tier nested sidebar deck for T3 Code.
 
 ## Components and add-ons
 - [Recent models in the picker](https://github.com/nihar5hah/t3swap): by @nihar5hah. The Favorites tab of the model picker leads with your five most-used models from the last 14 days, under Recent and Favorites headings.
@@ -105,6 +122,16 @@
 - [T3 Code RTL Fix](https://github.com/ShlomiPorush/t3code-rtl-fix): by @ShlomiPorush. Right-to-left layout and message alignment for Hebrew and Arabic, keeping code and paths left to right.
 - [t3-patches](https://github.com/mateusfbsoares/t3-patches): by @mateusfbsoares. A collection of small desktop frontend patches for the composer, dictation, keyboard and reading.
 - [Thought Translate](https://github.com/earlydreamer/t3x-thought-translate): by @earlydreamer. Translate the reasoning bubbles in place. A T3 Code Extensions plugin, documented in Korean.
+- [Plugins](https://github.com/ChrisLally/t3code-plugins): by @ChrisLally. Adds Settings → Plugins to T3 Code Desktop so you can review and install plugins from GitHub, a folder or an environment.
+- [CLI Ergonomics](https://github.com/bmundt/t3code/tree/cli-ergonomics): by @bmundt. Terminal-agent workflows for T3 Code: ! shell commands in a shared thread terminal, Vim composer mode, selection copy and keyboard-first composer chat.
+- [Orchestration Presets](https://github.com/chuichui6/t3-orchestration-presets): by @chuichui6. Pure-frontend multi-model orchestration manager: switch Lead, Plan, Build and Review presets, cap parallel workers (1–5) and toggle Single-Agent Lock right from the composer bar.
+- [T3 Reset Watch](https://github.com/pyushjain/t3-reset-watch): by @pyushjain. Adds a Reset Watch card below your Codex quota bars in Usage → Limits with countdowns for announced resets and community forecasts from codex-resets.com.
+- [3D Studio](https://github.com/MateuszJuszczyk/t3-3d-studio): by @MateuszJuszczyk. Make and change 3D models inside T3 Code without a fork: describe an object, click a part and say what to change right next to your thread.
+- [Busy Clawd](https://github.com/Moriz82/t3-busy-clawd): by @Moriz82. A pixel-art Clawd perched on T3 Code's message box who acts out what your agent is doing, with a native theme, wardrobe CLI and optional live watcher.
+- [Tokmeter (Eddie318)](https://github.com/Eddie318/tokmeter): by @Eddie318. Per-turn token speed estimates as an unofficial custom frontend patch, with reasoning included and known tool waits excluded.
+- [t3code-prism-ui](https://github.com/AlexLIAOPOLY/t3code-prism-ui): by @AlexLIAOPOLY. UI overlay adding a Claude Desktop–style context window meter, throughput popover, multi-pool quota rings, auto-compact and /usage view.
+- [T3 Seasonal Scenery](https://github.com/grammhny/t3code-seasonal-scenery): by @grammhny. Canvas 2D seasonal scenery patch (winter, spring, summer and fall) and custom frontend package for T3 Code Desktop.
+- [Usage Profile](https://github.com/techparamveer/t3code-usage-profile): by @techparamveer. A profile page for your AI coding stats with a token heatmap, favourite models and a shareable grainy stats card.
 
 ## Themes
 - [Project rail sidebar](https://github.com/AlexDemzz/t3code/tree/sidebar-rail): by @AlexDemzz. The sidebar split in two: a rail of large project monograms filters the thread column beside it, whose rows keep only the title and the time or status. The footer icons move to the foot of the rail. Monochrome, so any theme colors it.
@@ -247,6 +274,11 @@
 - [Quiet Orbit](https://github.com/sea-gold/t3code-quiet-orbit): by @sea-gold. A calm, reading-first paper and charcoal theme with a terracotta accent, light and dark. Docs in Chinese.
 - [Parley](https://github.com/hcbille/parley): by @hcbille. Calm chat themes with a messenger look per project, the work log on demand, 22 palettes, textures and wallpapers.
 
+- [Paper & Ink](https://github.com/linyushuo0818/paper-and-ink-workspace): by @linyushuo0818. Warm editorial Paper & Ink theme pack with hand-drawn SVGs and wallpapers for T3 Code, Obsidian and Antigravity.
+- [Claude Paper (Warm Paper & Warm Night)](https://github.com/Fanghj256/claude-paper-themes): by @Fanghj256. Warm Paper and Warm Night themes with 455 Paper Fold file icons and 4 bundled fonts for Tern and T3 Code.
+- [Zed themes for T3 Code](https://github.com/Muhammad-Owais-Warsi/t3code-zed-themes): by @Muhammad-Owais-Warsi. Zed's One, Ayu and Gruvbox light and dark themes converted for T3 Code using Zed's exact colors.
+- [Talos](https://github.com/Kaysuto/talos): by @Kaysuto. A graphite and copper dark theme for T3 Code on desktop, web and mobile. Docs in French.
+- [t3Themes (Gibson '95)](https://github.com/pseudoseed/t3Themes): by @pseudoseed. Custom light and dark themes for T3 Code web and desktop inspired by Hackers (1995).
 
 ## More projects without a screenshot yet
 - [Custom frontend starter (prod + frontend/* branches)](https://github.com/Mariolegar/t3code-custom-frontends/tree/prod): by @Mariolegar. A fork set up only to manage custom frontends: each UI change lives on its own frontend/* branch, and a prod branch merges the ones listed in frontends.txt on top of the installed version's tag. Today the only visible change is a small purple 'Frontend custom' badge in the bottom-right corner that proves the custom build loaded.
@@ -277,6 +309,16 @@
 - [Ad Astra](https://github.com/Apollyonin/astra-theme-t3code): by @Apollyonin. A NASA-punk theme built on T3 Code environment themes. In Chinese.
 - [Antigravity](https://github.com/defNickTCys/antigravity-t3-theme): by @defNickTCys. Dark, light and high-contrast monochrome family.
 - [Terminal-style themes](https://github.com/peerasak-u/t3code-themes): by @peerasak-u. Monospace, square corners, 1px lines and a pixel-dot strip on the sidebar.
+- [blood-theme](https://github.com/orls0xF/blood-theme): by @orls0xF. Unofficial color themes based on blood-lang.org, including T3 Code JSON themes alongside editors, terminals and other coding agents.
+- [t3-goals](https://github.com/joshp123/t3-goals): by @joshp123. Goal-driven project and thread primitives for multi-agent work, with a drop-in T3 Code Custom Frontend overlay.
+- [T3 Code Themes (devhe4d)](https://github.com/devhe4d/t3code-themes): by @devhe4d. 17 light and dark themes for T3 Code with a live gallery and individual or full-pack installation.
+- [t3-theme-match](https://github.com/diip3sh/t3-theme-match): by @diip3sh. Theme colors, sticky notes and agent activity add-ons for the refurnish custom frontend of T3 Code.
+- [t3-argus](https://github.com/deanjstone/t3-argus): by @deanjstone. Standalone custom frontend overlay and patch harness for T3 Code.
+- [T3 Initiatives](https://github.com/PaulAshraf/t3-initiatives): by @PaulAshraf. Claude Projects–style custom frontend overlay for T3 Code Desktop with a persistent Lead Orchestrator.
+- [Devin-style frontend](https://github.com/subhanmahmood/t3code-devin-frontend): by @subhanmahmood. An unofficial Devin-style custom frontend for the T3 Code desktop app.
+- [Side Inbox (t3-slack)](https://github.com/benglewis/t3-slack): by @benglewis. An unofficial desktop frontend overlay for T3 Code v0.1.18 that puts Slack conversations alongside agent threads.
+- [Liquid Glass + Realms](https://github.com/yuzh2001/t3code-liquid-glass-realms): by @yuzh2001. Web-UI-only custom frontend fusing Liquid Glass, Realms and Virtual Folders, nested GTD shelves and per-thread speed/cache stats.
+- [T3 Code usage mod](https://github.com/dsbelda/t3code-usage-mod): by @dsbelda. Frontend-only mod showing per-model usage per response and thread, plus a weekly quota estimate, via Custom Frontend.
 
 ## Catalogs and official links
 - Official docs: https://t3.codes/docs/custom-frontends
