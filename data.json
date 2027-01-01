@@ -522,7 +522,7 @@
         "Thread details show the provider pool and what the thread has cost",
         "Settings → t3+ with previews, per profile and device"
       ],
-      "stars": 19
+      "stars": 18
     },
     {
       "slug": "repo-pages",
@@ -1764,7 +1764,7 @@
       "shot": "assets/shots/captains.jpg",
       "catalog": "T3 Swap",
       "tested": "0.1.17 and 0.1.18 nightlies 20261219.6491 to 20261222.6600",
-      "stars": 104
+      "stars": 107
     },
     {
       "slug": "t3-openbot",
@@ -1790,7 +1790,7 @@
       "shot": "assets/shots/t3-openbot.jpg",
       "catalog": "T3 Swap",
       "tested": "0.1.18-nightly.20261221.6574",
-      "stars": 155
+      "stars": 156
     },
     {
       "slug": "composer-hud",
@@ -1962,7 +1962,7 @@
       ],
       "shot": "assets/shots/t3code-panes.jpg",
       "catalog": "Community",
-      "stars": 1
+      "stars": 2
     },
     {
       "slug": "mocha",
@@ -2098,7 +2098,7 @@
       ],
       "shot": null,
       "catalog": "Community",
-      "stars": 32
+      "stars": 33
     },
     {
       "slug": "t3code-extras",
@@ -3618,7 +3618,7 @@
         "glass",
         "seasonal"
       ],
-      "stars": 124
+      "stars": 125
     },
     {
       "slug": "cloudbreaker",
@@ -5233,7 +5233,7 @@
         "looks",
         "usage"
       ],
-      "stars": 34
+      "stars": 36
     },
     {
       "slug": "pinned-messages",
@@ -5483,7 +5483,7 @@
         "theme",
         "performance"
       ],
-      "stars": 42
+      "stars": 43
     },
     {
       "slug": "focus",
@@ -5508,7 +5508,7 @@
         "minimal",
         "reading"
       ],
-      "stars": 13
+      "stars": 15
     },
     {
       "slug": "vi3code",
@@ -5886,7 +5886,7 @@
       ],
       "shot": "assets/shots/dither-code.jpg",
       "catalog": "Community",
-      "stars": 98
+      "stars": 99
     },
     {
       "slug": "overhaul",
@@ -6183,7 +6183,7 @@
         "themes",
         "multi-agent"
       ],
-      "stars": 48
+      "stars": 49
     },
     {
       "slug": "keshav-t3code",
@@ -6210,7 +6210,7 @@
     {
       "slug": "t3-foyer",
       "title": "Foyer",
-      "author": "@git-pi-e",
+      "author": "@_spacepi",
       "kind": "frontend",
       "desc": "A configurable, opinionated custom frontend (not a fork) built as one calm home for all your coding agents, with light and dark themes.",
       "repo": "https://github.com/git-pi-e/t3-foyer",
@@ -6218,6 +6218,10 @@
         [
           "GitHub source",
           "https://github.com/git-pi-e/t3-foyer"
+        ],
+        [
+          "Announcement on X",
+          "https://x.com/_spacepi/status/2138711609396941103"
         ]
       ],
       "shot": "assets/shots/t3-foyer.jpg",
@@ -6227,7 +6231,7 @@
         "minimal",
         "themes"
       ],
-      "stars": 0
+      "stars": 30
     },
     {
       "slug": "calmer-t3code",
@@ -7041,6 +7045,296 @@
         "usage",
         "tokens",
         "quota"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "m3",
+      "title": "M3",
+      "author": "@GreatAlaskaCo-Dev",
+      "kind": "frontend",
+      "desc": "Unofficial J3-style sidebar with nested chats, usage meters and a glass theme for the T3 Code desktop app on Windows.",
+      "repo": "https://github.com/GreatAlaskaCo-Dev/m3",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/GreatAlaskaCo-Dev/m3"
+        ]
+      ],
+      "shot": "assets/shots/m3.jpg",
+      "catalog": "Community",
+      "tags": [
+        "sidebar",
+        "glass",
+        "usage",
+        "windows"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "starcode",
+      "title": "Starcode",
+      "author": "@masonxxyz",
+      "kind": "frontend",
+      "desc": "A calmer, denser custom frontend for the T3 Code desktop app, built on T3 Code and J3 Code.",
+      "repo": "https://github.com/masonxxyz/starcode",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/masonxxyz/starcode"
+        ]
+      ],
+      "shot": "assets/shots/starcode.webp",
+      "catalog": "Community",
+      "tags": [
+        "minimal",
+        "dense",
+        "redesign"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "k3code",
+      "title": "K3 Code",
+      "author": "@kinocode-jp",
+      "kind": "frontend",
+      "desc": "Open-source T3 Code fork with multi-pane workspaces, persistent Bots, E2E mobile/remote access, External Code MCP and spend limits.",
+      "repo": "https://github.com/kinocode-jp/k3code",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/kinocode-jp/k3code"
+        ],
+        [
+          "Website",
+          "https://k3code.kinocode.jp"
+        ]
+      ],
+      "shot": "assets/shots/k3code.webp",
+      "catalog": "Community",
+      "tags": [
+        "fork",
+        "panes",
+        "bots",
+        "mobile"
+      ],
+      "stars": 1
+    },
+    {
+      "slug": "yotile",
+      "title": "Yotile",
+      "author": "@wloops",
+      "kind": "component",
+      "desc": "Persistent AI Bots, multi-bot rooms and shared memory as an unofficial frontend overlay and local companion daemon for T3 Code Desktop.",
+      "repo": "https://github.com/wloops/yotile",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/wloops/yotile"
+        ]
+      ],
+      "shot": "assets/shots/yotile.png",
+      "catalog": "Community",
+      "tags": [
+        "bots",
+        "multi-agent",
+        "overlay"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "t3-usage-rings",
+      "title": "T3 Usage Rings",
+      "author": "@wiltrus",
+      "kind": "component",
+      "desc": "Shows Claude and Codex usage limits and Higgsfield credits as one usage ring per account in T3 Code's sidebar. macOS.",
+      "repo": "https://github.com/wiltrus/t3-usage-rings",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/wiltrus/t3-usage-rings"
+        ]
+      ],
+      "shot": "assets/shots/t3-usage-rings.png",
+      "catalog": "Community",
+      "tags": [
+        "usage",
+        "limits",
+        "sidebar",
+        "macos"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "t3code-compact-themes",
+      "title": "Compact Themes (Basic, Visa, Pane, Fruit, Garden, Fusion)",
+      "author": "@pgchenu",
+      "kind": "theme",
+      "desc": "Six compact, utility-first light and dark themes for T3 Code: Basic, Visa, Pane, Fruit, Garden and Fusion.",
+      "repo": "https://github.com/pgchenu/t3code-compact-themes",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/pgchenu/t3code-compact-themes"
+        ]
+      ],
+      "shot": "assets/shots/t3code-compact-themes.png",
+      "catalog": "Community",
+      "tags": [
+        "compact",
+        "light",
+        "dark",
+        "pack"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "waterline",
+      "title": "Waterline",
+      "author": "@zexorion",
+      "kind": "theme",
+      "desc": "Minimal monochrome dark theme for T3 Code (#121212 and #e3e2e2) with a living underwater composer.",
+      "repo": "https://github.com/zexorion/waterline",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/zexorion/waterline"
+        ]
+      ],
+      "shot": "assets/shots/waterline.png",
+      "catalog": "Community",
+      "tags": [
+        "dark",
+        "minimal",
+        "monochrome",
+        "animated"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "t3code-amp",
+      "title": "t3code-amp",
+      "author": "@entity",
+      "kind": "frontend",
+      "desc": "Unofficial custom desktop frontend with Amp-inspired styling, compact sidebar navigation, quieter chat layout and inline thread details.",
+      "repo": "https://github.com/entity/t3code-amp",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/entity/t3code-amp"
+        ]
+      ],
+      "catalog": "Community",
+      "tags": [
+        "amp",
+        "compact",
+        "sidebar"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "my-t3code-plugins",
+      "title": "my-t3code-plugins",
+      "author": "@tomatofqy",
+      "kind": "component",
+      "desc": "Plugin collection and Nothing-inspired browser microkernel plugin system (t3.ui.v1) for T3 Code.",
+      "repo": "https://github.com/tomatofqy/my-t3code-plugins",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/tomatofqy/my-t3code-plugins"
+        ]
+      ],
+      "catalog": "Community",
+      "tags": [
+        "plugins",
+        "nothing"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "t3code-details-shift",
+      "title": "t3code-details-shift",
+      "author": "@Sunne927",
+      "kind": "theme",
+      "desc": "Update-safe theme package that keeps T3 Code chat centered in the remaining space when the right thread details panel opens. Light and dark.",
+      "repo": "https://github.com/Sunne927/t3code-details-shift",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/Sunne927/t3code-details-shift"
+        ]
+      ],
+      "catalog": "Community",
+      "tags": [
+        "layout",
+        "theme",
+        "details"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "t3-code-liquid-glass-theme",
+      "title": "Liquid Glass CSS Theme",
+      "author": "@lingmulongtai",
+      "kind": "theme",
+      "desc": "Monochrome Liquid Glass CSS theme for T3 Code web and desktop, in dark and light modes.",
+      "repo": "https://github.com/lingmulongtai/t3-code-liquid-glass-theme",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/lingmulongtai/t3-code-liquid-glass-theme"
+        ]
+      ],
+      "catalog": "Community",
+      "tags": [
+        "glass",
+        "monochrome",
+        "dark",
+        "light"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "t3-codes-feature-github-actions",
+      "title": "GitHub Actions panel",
+      "author": "@astound-pl",
+      "kind": "component",
+      "desc": "Unofficial Windows desktop prototype based on T3 Code v0.1.18 adding a GitHub Actions panel.",
+      "repo": "https://github.com/astound-pl/t3-codes-feature-github-actions",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/astound-pl/t3-codes-feature-github-actions"
+        ]
+      ],
+      "tested": "0.1.18",
+      "catalog": "Community",
+      "tags": [
+        "github",
+        "ci",
+        "windows"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "t3-sidebar-activity",
+      "title": "T3 Sidebar Activity",
+      "author": "@vandershalan",
+      "kind": "component",
+      "desc": "macOS custom frontend modification adding activity sorting, project grouping and resizable pinned threads. Docs in Polish.",
+      "repo": "https://github.com/vandershalan/t3-sidebar-activity",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/vandershalan/t3-sidebar-activity"
+        ]
+      ],
+      "catalog": "Community",
+      "tags": [
+        "sidebar",
+        "sorting",
+        "macos"
       ],
       "stars": 0
     }
