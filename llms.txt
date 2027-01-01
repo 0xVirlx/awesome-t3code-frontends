@@ -55,7 +55,7 @@
 - [Calmer](https://github.com/aymendn/calmer-t3code): by @aymendn. A quieter, minimal interface for the T3 Code desktop app with profiles, refined approvals and a cleaner sidebar.
 - [T3 Studio](https://github.com/panduka56/t3-studio): by @panduka56. Studio custom frontend with a Kanban agent board, split-pane chat drawer, card branching, Dark and SETO Light themes, MCP tool packs and a multi-machine feed.
 - [Black Squadron 1](https://github.com/adv-11/black-squadron): by @adv-11. An unofficial custom frontend for following agent handoffs, inspecting tool calls and catching up quickly on long runs.
-- [Sift](https://github.com/greglum/t3-sift): by @greglum. Custom frontend (not a fork) with an urgency-sorted queue across projects, a 2.5D Fleet map, bulk triage, local notifications and an optional GitHub cockpit.
+- [Comb](https://github.com/greglum/comb): by @greglum. Custom frontend (not a fork) that lets you filter threads and group them by urgency, project, account or family, with a Fleet map from account to thread, local notifications and optional GitHub cards.
 - [ADHD+](https://github.com/jagrat7/ADHD-plus): by @jagrat7. A workspace-first custom frontend for the T3 Code desktop app that keeps your threads, agents, projects and settings intact.
 - [NERV console](https://github.com/DanielOu1208/nerv-console): by @DanielOu1208. An unofficial custom frontend that restyles the T3 Code desktop app as the MAGI terminal from Neon Genesis Evangelion.
 - [Lucky Star console](https://github.com/DanielOu1208/lucky-star-console): by @DanielOu1208. An unofficial custom frontend that restyles the T3 Code desktop app as a 2007 Lucky Star fansite.
