@@ -6310,19 +6310,19 @@
       "stars": 0
     },
     {
-      "slug": "t3-sift",
-      "title": "Sift",
+      "slug": "comb",
+      "title": "Comb",
       "author": "@greglum",
       "kind": "frontend",
-      "desc": "Custom frontend (not a fork) with an urgency-sorted queue across projects, a 2.5D Fleet map, bulk triage, local notifications and an optional GitHub cockpit.",
-      "repo": "https://github.com/greglum/t3-sift",
+      "desc": "Custom frontend (not a fork) that lets you filter threads and group them by urgency, project, account or family, with a Fleet map from account to thread, local notifications and optional GitHub cards.",
+      "repo": "https://github.com/greglum/comb",
       "links": [
         [
           "GitHub source",
-          "https://github.com/greglum/t3-sift"
+          "https://github.com/greglum/comb"
         ]
       ],
-      "shot": "assets/shots/t3-sift.webp",
+      "shot": "assets/shots/comb.webp",
       "catalog": "Community",
       "tags": [
         "queue",
