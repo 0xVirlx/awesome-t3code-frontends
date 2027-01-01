@@ -1952,17 +1952,26 @@
       "title": "Split panes and groups",
       "author": "@cebeuq",
       "kind": "frontend",
-      "desc": "Several chats side by side, grouped and color coded, with live speed, step times and computer load.",
+      "desc": "Up to four color-coded chats side by side, foldable and nested sidebar groups, optional multi-agent group chats (@name), collapsed chats, live tok/s speed, step times, thinking tokens and CPU/memory graphs per computer.",
       "repo": "https://github.com/cebeuq/t3code-panes",
       "links": [
         [
-          "Source",
+          "GitHub source",
           "https://github.com/cebeuq/t3code-panes"
         ]
       ],
-      "shot": "assets/shots/t3code-panes.jpg",
+      "shot": "assets/shots/t3code-panes.png",
       "catalog": "Community",
-      "stars": 2
+      "stars": 2,
+      "tested": "0.1.17+",
+      "tags": [
+        "split view",
+        "panes",
+        "groups",
+        "group chat",
+        "speed",
+        "stats"
+      ]
     },
     {
       "slug": "mocha",
@@ -5429,7 +5438,7 @@
         "theme",
         "drag-and-drop"
       ],
-      "stars": 1
+      "stars": 2
     },
     {
       "slug": "sorted-reply",
@@ -5562,7 +5571,7 @@
         "subagents",
         "workflows"
       ],
-      "stars": 6
+      "stars": 7
     },
     {
       "slug": "voice-call",
@@ -5589,7 +5598,7 @@
         "codex",
         "claude"
       ],
-      "stars": 6
+      "stars": 7
     },
     {
       "slug": "project-shortcuts",
@@ -5886,7 +5895,7 @@
       ],
       "shot": "assets/shots/dither-code.jpg",
       "catalog": "Community",
-      "stars": 99
+      "stars": 100
     },
     {
       "slug": "overhaul",
@@ -6231,7 +6240,7 @@
         "minimal",
         "themes"
       ],
-      "stars": 30
+      "stars": 35
     },
     {
       "slug": "calmer-t3code",
@@ -7337,6 +7346,338 @@
         "macos"
       ],
       "stars": 0
+    },
+    {
+      "slug": "t3board",
+      "title": "T3 Board",
+      "author": "@atuttle",
+      "kind": "frontend",
+      "desc": "A Kanban-inspired custom frontend for T3 Code with columns for Suggested tasks, Needs my attention, Working and Needs coworker attention.",
+      "repo": "https://github.com/atuttle/t3board",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/atuttle/t3board"
+        ]
+      ],
+      "shot": "assets/shots/t3board.jpg",
+      "catalog": "Community",
+      "tags": [
+        "kanban",
+        "board",
+        "layout"
+      ],
+      "stars": 1
+    },
+    {
+      "slug": "t3cockpit",
+      "title": "T3 Cockpit",
+      "author": "@bradvin",
+      "kind": "frontend",
+      "desc": "A mission-control project dashboard for T3 Code desktop to catch up on questions, approvals, unread replies and running swarms.",
+      "repo": "https://github.com/bradvin/t3cockpit",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/bradvin/t3cockpit"
+        ]
+      ],
+      "shot": "assets/shots/t3cockpit.png",
+      "catalog": "Community",
+      "tags": [
+        "cockpit",
+        "dashboard",
+        "multi-agent"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "angellindo-t3code-frontend",
+      "title": "Custom Frontend Modules",
+      "author": "@angellindo",
+      "kind": "frontend",
+      "desc": "Modular, toggleable custom frontend enhancements for T3 Code including a collapsed icon rail and layout tweaks.",
+      "repo": "https://github.com/angellindo/t3code-frontend",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/angellindo/t3code-frontend"
+        ]
+      ],
+      "shot": "assets/shots/angellindo-t3code-frontend.png",
+      "catalog": "Community",
+      "tags": [
+        "modular",
+        "sidebar",
+        "layout"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "obsidian-prism-t3code",
+      "title": "Obsidian Prism",
+      "author": "@875211883",
+      "kind": "frontend",
+      "desc": "Optical UI with dynamic effects, palettes, companions/mascots and an isolated Pulse quota panel for T3 Code. Docs in Chinese.",
+      "repo": "https://github.com/875211883/obsidian-prism-t3code",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/875211883/obsidian-prism-t3code"
+        ]
+      ],
+      "shot": "assets/shots/obsidian-prism-t3code.webp",
+      "catalog": "Community",
+      "tags": [
+        "themes",
+        "mascots",
+        "quota",
+        "optical"
+      ],
+      "stars": 1
+    },
+    {
+      "slug": "t3code-bar",
+      "title": "T3 Code Bar",
+      "author": "@eliophan",
+      "kind": "component",
+      "desc": "Menu bar companion app for T3 Code showing live thread status, replies and usage limits from macOS.",
+      "repo": "https://github.com/eliophan/t3code-bar",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/eliophan/t3code-bar"
+        ]
+      ],
+      "shot": "assets/shots/t3code-bar.png",
+      "catalog": "Community",
+      "tags": [
+        "menu bar",
+        "companion",
+        "usage",
+        "macos"
+      ],
+      "stars": 58
+    },
+    {
+      "slug": "t3code-rtl",
+      "title": "t3code-rtl",
+      "author": "@farhadeidi",
+      "kind": "component",
+      "desc": "Right-to-left (RTL) support CLI patcher so Persian (Farsi) and Arabic chat messages, queued messages and thread titles read right to left, with a bundled Persian font.",
+      "repo": "https://github.com/farhadeidi/t3code-rtl",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/farhadeidi/t3code-rtl"
+        ]
+      ],
+      "shot": "assets/shots/t3code-rtl.png",
+      "catalog": "Community",
+      "tags": [
+        "rtl",
+        "persian",
+        "arabic",
+        "typography"
+      ],
+      "stars": 2
+    },
+    {
+      "slug": "t3-usage-plugin",
+      "title": "T3 Usage Monitor",
+      "author": "@cl4uneck",
+      "kind": "component",
+      "desc": "Account quotas, forecasts, usage history and agent activity plugin for T3 Code Extensions.",
+      "repo": "https://github.com/cl4uneck/t3-usage-plugin",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/cl4uneck/t3-usage-plugin"
+        ]
+      ],
+      "shot": "assets/shots/t3-usage-plugin.png",
+      "catalog": "T3 Extensions",
+      "tags": [
+        "usage",
+        "quota",
+        "history",
+        "activity"
+      ],
+      "stars": 3
+    },
+    {
+      "slug": "t3x-agy-usage",
+      "title": "Antigravity Official Usage",
+      "author": "@ZiHao256",
+      "kind": "component",
+      "desc": "Reads Antigravity limits per instance for T3's usage panel using the official CLI's /usage command without sending messages or spending tokens. T3 Extensions.",
+      "repo": "https://github.com/ZiHao256/t3x-agy-usage",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/ZiHao256/t3x-agy-usage"
+        ]
+      ],
+      "shot": "assets/shots/t3x-agy-usage.png",
+      "catalog": "T3 Extensions",
+      "tags": [
+        "usage",
+        "antigravity",
+        "limits"
+      ],
+      "stars": 2
+    },
+    {
+      "slug": "t3x-menubar",
+      "title": "t3x-menubar",
+      "author": "@ZiHao256",
+      "kind": "component",
+      "desc": "Threads panel in the macOS menu bar (or Windows tray) with status dots, hover previews, cost, tokens and limits. T3 Extensions.",
+      "repo": "https://github.com/ZiHao256/t3x-menubar",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/ZiHao256/t3x-menubar"
+        ]
+      ],
+      "shot": "assets/shots/t3x-menubar.png",
+      "catalog": "T3 Extensions",
+      "tags": [
+        "menu bar",
+        "usage",
+        "status"
+      ],
+      "stars": 2
+    },
+    {
+      "slug": "t3x-bot",
+      "title": "t3x-bot",
+      "author": "@ZiHao256",
+      "kind": "component",
+      "desc": "Always-on T3 Code assistant: delegate tasks, approve actions and get results inside T3 or from Telegram and Discord. T3 Extensions.",
+      "repo": "https://github.com/ZiHao256/t3x-bot",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/ZiHao256/t3x-bot"
+        ]
+      ],
+      "shot": "assets/shots/t3x-bot.png",
+      "catalog": "T3 Extensions",
+      "tags": [
+        "bots",
+        "telegram",
+        "discord",
+        "multi-agent"
+      ],
+      "stars": 0
+    },
+    {
+      "slug": "gemini-chan-theme",
+      "title": "Gemini-chan Theme",
+      "author": "@xuhao1",
+      "kind": "theme",
+      "desc": "Anime AI-chan themes for T3 Code (plus DeepSeek Harness, Antigravity, Codex and Claude) with four characters that follow the model, chat portraits and bubbles.",
+      "repo": "https://github.com/xuhao1/gemini-chan-theme",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/xuhao1/gemini-chan-theme"
+        ]
+      ],
+      "shot": "assets/shots/gemini-chan-theme.webp",
+      "catalog": "Community",
+      "tags": [
+        "anime",
+        "characters",
+        "dark",
+        "light"
+      ],
+      "stars": 4
+    },
+    {
+      "slug": "t3code-system24-theme",
+      "title": "T3 Code // system24",
+      "author": "@ShadowGrey000",
+      "kind": "theme",
+      "desc": "Two system24-inspired themes with square labeled frames, dark neutral greys and a customizable accent color. Windows, macOS and Linux.",
+      "repo": "https://github.com/ShadowGrey000/T3-Code-system24-Theme",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/ShadowGrey000/T3-Code-system24-Theme"
+        ]
+      ],
+      "shot": "assets/shots/t3code-system24-theme.png",
+      "catalog": "Community",
+      "tags": [
+        "dark",
+        "minimal",
+        "frames"
+      ],
+      "stars": 1
+    },
+    {
+      "slug": "preview-canvas",
+      "title": "Preview Canvas",
+      "author": "@zqkra",
+      "kind": "frontend",
+      "desc": "Unofficial T3 Code web fork to compare responsive HTML variants, annotate UI elements and ask your coding agent for changes.",
+      "repo": "https://github.com/zqkra/preview-canvas",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/zqkra/preview-canvas"
+        ]
+      ],
+      "catalog": "Community",
+      "tags": [
+        "canvas",
+        "preview",
+        "html",
+        "fork"
+      ],
+      "stars": 11
+    },
+    {
+      "slug": "t3-theme-leoj",
+      "title": "t3-theme-leoj",
+      "author": "@radiantjade",
+      "kind": "theme",
+      "desc": "Custom T3 Code color theme (config.json).",
+      "repo": "https://github.com/radiantjade/t3-theme-leoj",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/radiantjade/t3-theme-leoj"
+        ]
+      ],
+      "catalog": "Community",
+      "tags": [
+        "theme"
+      ],
+      "stars": 2
+    },
+    {
+      "slug": "t3code-captains-plus",
+      "title": "Captains Plus",
+      "author": "@raymondnguyen1707-collab",
+      "kind": "frontend",
+      "desc": "Prebuilt custom T3 Code frontend adding Captains, Observatory, Calendar, News and a usage clock.",
+      "repo": "https://github.com/raymondnguyen1707-collab/t3code-captains-plus",
+      "links": [
+        [
+          "GitHub source",
+          "https://github.com/raymondnguyen1707-collab/t3code-captains-plus"
+        ]
+      ],
+      "catalog": "Community",
+      "tags": [
+        "captains",
+        "calendar",
+        "usage"
+      ],
+      "stars": 1
     }
   ],
   "spotted": [

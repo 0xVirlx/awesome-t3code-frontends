@@ -20,7 +20,7 @@
 - [Hematite](https://github.com/frasergriffiths/t3code-hematite): by @frasergriffiths. A near-black shell with one deep red accent that keeps T3 Code's behaviour and turns threads, side panels and pages into aligned rows.
 - [Black hole background with Captains](https://github.com/enzimo/t3-custom-ui): by @enzimo. A live black hole behind your conversations, Captains in the sidebar and T3 Code's own thread list as it ships. Built on SoulSniper-V2/captains.
 - [Agent Horizon: profiles, pixel bots and a dithered horizon](https://github.com/augustinbegue/agent-horizon): by @augustinbegue. Profiles, pixel role bots and a dithered horizon, as a fork of the T3 Code web frontend.
-- [Split panes and groups](https://github.com/cebeuq/t3code-panes): by @cebeuq. Several chats side by side, grouped and color coded, with live speed, step times and computer load.
+- [Split panes and groups](https://github.com/cebeuq/t3code-panes): by @cebeuq. Up to four color-coded chats side by side, foldable and nested sidebar groups, optional multi-agent group chats (@name), collapsed chats, live tok/s speed, step times, thinking tokens and CPU/memory graphs per computer.
 - [Mocha](https://github.com/maahirbr/t3code): by @maahirbr. A Home page showing which threads need you, a box to start a thread and three skins, for running many agents.
 - [Copper Code](https://github.com/collinrijock/copper-code-t3-fork): by @collinrijock. Browser tabs and agent threads in one sidebar, with color-coded Spaces and Cmd+K across tabs.
 - [T3 Code, but :wq](https://github.com/dancorreia-swe/t3code-frontend): by @dancorreia-swe. Vim keys for drafts, chats, diffs and approvals, a plush pet that shows the current mode, pane focus and usage rings.
@@ -66,6 +66,10 @@
 - [M3](https://github.com/GreatAlaskaCo-Dev/m3): by @GreatAlaskaCo-Dev. Unofficial J3-style sidebar with nested chats, usage meters and a glass theme for the T3 Code desktop app on Windows.
 - [Starcode](https://github.com/masonxxyz/starcode): by @masonxxyz. A calmer, denser custom frontend for the T3 Code desktop app, built on T3 Code and J3 Code.
 - [K3 Code](https://github.com/kinocode-jp/k3code): by @kinocode-jp. Open-source T3 Code fork with multi-pane workspaces, persistent Bots, E2E mobile/remote access, External Code MCP and spend limits.
+- [T3 Board](https://github.com/atuttle/t3board): by @atuttle. A Kanban-inspired custom frontend for T3 Code with columns for Suggested tasks, Needs my attention, Working and Needs coworker attention.
+- [T3 Cockpit](https://github.com/bradvin/t3cockpit): by @bradvin. A mission-control project dashboard for T3 Code desktop to catch up on questions, approvals, unread replies and running swarms.
+- [Custom Frontend Modules](https://github.com/angellindo/t3code-frontend): by @angellindo. Modular, toggleable custom frontend enhancements for T3 Code including a collapsed icon rail and layout tweaks.
+- [Obsidian Prism](https://github.com/875211883/obsidian-prism-t3code): by @875211883. Optical UI with dynamic effects, palettes, companions/mascots and an isolated Pulse quota panel for T3 Code. Docs in Chinese.
 
 ## Components and add-ons
 - [Recent models in the picker](https://github.com/nihar5hah/t3swap): by @nihar5hah. The Favorites tab of the model picker leads with your five most-used models from the last 14 days, under Recent and Favorites headings.
@@ -137,6 +141,12 @@
 - [Usage Profile](https://github.com/techparamveer/t3code-usage-profile): by @techparamveer. A profile page for your AI coding stats with a token heatmap, favourite models and a shareable grainy stats card.
 - [Yotile](https://github.com/wloops/yotile): by @wloops. Persistent AI Bots, multi-bot rooms and shared memory as an unofficial frontend overlay and local companion daemon for T3 Code Desktop.
 - [T3 Usage Rings](https://github.com/wiltrus/t3-usage-rings): by @wiltrus. Shows Claude and Codex usage limits and Higgsfield credits as one usage ring per account in T3 Code's sidebar. macOS.
+- [T3 Code Bar](https://github.com/eliophan/t3code-bar): by @eliophan. Menu bar companion app for T3 Code showing live thread status, replies and usage limits from macOS.
+- [t3code-rtl](https://github.com/farhadeidi/t3code-rtl): by @farhadeidi. Right-to-left (RTL) support CLI patcher so Persian (Farsi) and Arabic chat messages, queued messages and thread titles read right to left, with a bundled Persian font.
+- [T3 Usage Monitor](https://github.com/cl4uneck/t3-usage-plugin): by @cl4uneck. Account quotas, forecasts, usage history and agent activity plugin for T3 Code Extensions.
+- [Antigravity Official Usage](https://github.com/ZiHao256/t3x-agy-usage): by @ZiHao256. Reads Antigravity limits per instance for T3's usage panel using the official CLI's /usage command without sending messages or spending tokens. T3 Extensions.
+- [t3x-menubar](https://github.com/ZiHao256/t3x-menubar): by @ZiHao256. Threads panel in the macOS menu bar (or Windows tray) with status dots, hover previews, cost, tokens and limits. T3 Extensions.
+- [t3x-bot](https://github.com/ZiHao256/t3x-bot): by @ZiHao256. Always-on T3 Code assistant: delegate tasks, approve actions and get results inside T3 or from Telegram and Discord. T3 Extensions.
 
 ## Themes
 - [Project rail sidebar](https://github.com/AlexDemzz/t3code/tree/sidebar-rail): by @AlexDemzz. The sidebar split in two: a rail of large project monograms filters the thread column beside it, whose rows keep only the title and the time or status. The footer icons move to the foot of the rail. Monochrome, so any theme colors it.
@@ -286,6 +296,8 @@
 - [t3Themes (Gibson '95)](https://github.com/pseudoseed/t3Themes): by @pseudoseed. Custom light and dark themes for T3 Code web and desktop inspired by Hackers (1995).
 - [Compact Themes (Basic, Visa, Pane, Fruit, Garden, Fusion)](https://github.com/pgchenu/t3code-compact-themes): by @pgchenu. Six compact, utility-first light and dark themes for T3 Code: Basic, Visa, Pane, Fruit, Garden and Fusion.
 - [Waterline](https://github.com/zexorion/waterline): by @zexorion. Minimal monochrome dark theme for T3 Code (#121212 and #e3e2e2) with a living underwater composer.
+- [Gemini-chan Theme](https://github.com/xuhao1/gemini-chan-theme): by @xuhao1. Anime AI-chan themes for T3 Code (plus DeepSeek Harness, Antigravity, Codex and Claude) with four characters that follow the model, chat portraits and bubbles.
+- [T3 Code // system24](https://github.com/ShadowGrey000/T3-Code-system24-Theme): by @ShadowGrey000. Two system24-inspired themes with square labeled frames, dark neutral greys and a customizable accent color. Windows, macOS and Linux.
 
 ## More projects without a screenshot yet
 - [Custom frontend starter (prod + frontend/* branches)](https://github.com/Mariolegar/t3code-custom-frontends/tree/prod): by @Mariolegar. A fork set up only to manage custom frontends: each UI change lives on its own frontend/* branch, and a prod branch merges the ones listed in frontends.txt on top of the installed version's tag. Today the only visible change is a small purple 'Frontend custom' badge in the bottom-right corner that proves the custom build loaded.
@@ -332,6 +344,9 @@
 - [Liquid Glass CSS Theme](https://github.com/lingmulongtai/t3-code-liquid-glass-theme): by @lingmulongtai. Monochrome Liquid Glass CSS theme for T3 Code web and desktop, in dark and light modes.
 - [GitHub Actions panel](https://github.com/astound-pl/t3-codes-feature-github-actions): by @astound-pl. Unofficial Windows desktop prototype based on T3 Code v0.1.18 adding a GitHub Actions panel.
 - [T3 Sidebar Activity](https://github.com/vandershalan/t3-sidebar-activity): by @vandershalan. macOS custom frontend modification adding activity sorting, project grouping and resizable pinned threads. Docs in Polish.
+- [Preview Canvas](https://github.com/zqkra/preview-canvas): by @zqkra. Unofficial T3 Code web fork to compare responsive HTML variants, annotate UI elements and ask your coding agent for changes.
+- [t3-theme-leoj](https://github.com/radiantjade/t3-theme-leoj): by @radiantjade. Custom T3 Code color theme (config.json).
+- [Captains Plus](https://github.com/raymondnguyen1707-collab/t3code-captains-plus): by @raymondnguyen1707-collab. Prebuilt custom T3 Code frontend adding Captains, Observatory, Calendar, News and a usage clock.
 
 ## Catalogs and official links
 - Official docs: https://t3.codes/docs/custom-frontends
