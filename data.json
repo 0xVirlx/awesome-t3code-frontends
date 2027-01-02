@@ -3608,7 +3608,7 @@
       "title": "Nyx night sky themes",
       "author": "@Deepusleepy",
       "kind": "theme",
-      "desc": "A dark night sky with a purple aurora drawn in tiny glowing LED dots, behind see-through panels. Includes a snowy Christmas version.",
+      "desc": "Pixel sky themes for T3 Code in both light mode (lavender aurora over gold-edged clouds) and dark mode (purple LED-dot aurora night sky), behind glass panels. Includes Nyx Plus (title-first sidebar rows and compact model picker) and seasonal Nyxmas.",
       "repo": "https://github.com/Deepusleepy/t3-nyx-theme",
       "links": [
         [
@@ -3618,16 +3618,21 @@
         [
           "T3 Swap listing",
           "https://t3swap.vercel.app/f/nyx-night-sky-themes"
+        ],
+        [
+          "Light mode announcement on X",
+          "https://x.com/Deepusleepy/status/2139056518666596416"
         ]
       ],
-      "shot": "assets/shots/nyx-night-sky-themes.webp",
+      "shot": "assets/shots/nyx-night-sky-themes.png",
       "catalog": "T3 Swap",
       "tags": [
         "space",
         "glass",
-        "seasonal"
+        "seasonal",
+        "light"
       ],
-      "stars": 125
+      "stars": 128
     },
     {
       "slug": "cloudbreaker",
