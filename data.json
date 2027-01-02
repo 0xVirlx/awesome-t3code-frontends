@@ -6668,26 +6668,40 @@
     },
     {
       "slug": "t3code-prism-ui",
-      "title": "t3code-prism-ui",
+      "title": "T3Code Prism UI",
       "author": "@AlexLIAOPOLY",
       "kind": "component",
-      "desc": "UI overlay adding a Claude Desktop–style context window meter, throughput popover, multi-pool quota rings, auto-compact and /usage view.",
+      "desc": "Theme-aware UI overlay for T3 Code: Claude Desktop-style context meter, multi-pool quota rings, live TTFT/tok/s, Liquid Glass settings & Dock, Canvas prism rim, WebGL2 glyph ripple, 11 themes, 31 vendored Obsidian Prism engines and interactive desk pets.",
       "repo": "https://github.com/AlexLIAOPOLY/t3code-prism-ui",
       "links": [
         [
           "GitHub source",
           "https://github.com/AlexLIAOPOLY/t3code-prism-ui"
+        ],
+        [
+          "Website",
+          "https://alexliaopoly.github.io/t3code-prism-ui/"
+        ],
+        [
+          "AI install guide",
+          "https://github.com/AlexLIAOPOLY/t3code-prism-ui/blob/main/docs/ai-install.md"
+        ],
+        [
+          "Latest release",
+          "https://github.com/AlexLIAOPOLY/t3code-prism-ui/releases/latest"
         ]
       ],
-      "shot": "assets/shots/t3code-prism-ui.png",
+      "shot": "assets/shots/t3code-prism-ui.jpg",
+      "tested": "0.1.18",
       "catalog": "Community",
       "tags": [
-        "usage",
-        "context",
-        "quota",
-        "tokens"
+        "Context breakdown, multi-pool quota rings, live TTFT/tok/s and auto-compact",
+        "Liquid Glass settings toolbar & theme-native Dock, Canvas prism rim, WebGL2 glyph ripple",
+        "11 themes, 31 vendored Obsidian Prism engines, share card studio and screenshot annotation",
+        "Desk pets with bouncy head-hugging bubbles, quick action bar and 9 slash-command micro-theatres",
+        "Scroll-stability fixes for Settings and chat timeline; one-prompt AI installer"
       ],
-      "stars": 0
+      "stars": 4
     },
     {
       "slug": "t3code-seasonal-scenery",
